@@ -1,6 +1,6 @@
 //Maya ASCII 2026 scene
 //Name: Scientist_Rig_V1.ma
-//Last modified: Wed, Dec 09, 2026 08:33:27 PM
+//Last modified: Fri, Dec 11, 2026 03:18:26 PM
 //Codeset: 1252
 file -rdi 1 -ns "Scientist_V2_m" -rfn "Scientist_V2_mRN" -op "v=0;" -typ "mayaAscii"
 		 "C:/Users/evely/UVU/Limbo/Limbo-Main-Repo/Limbo//assets/characters/Scientist_V2_m.ma";
@@ -19,17 +19,17 @@ fileInfo "product" "Maya 2026";
 fileInfo "version" "2026";
 fileInfo "cutIdentifier" "202510291147-60ec9eda33";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26300)";
-fileInfo "UUID" "6B379A10-4707-B6E8-88BA-FEB4C6D1A967";
+fileInfo "UUID" "2FD154E7-4C82-FB95-F059-E5B697BD990E";
 createNode transform -s -n "persp";
 	rename -uid "E0676BC8-40C8-50F5-A30B-1BB2573F5E4E";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 0.2454897081038514 8.5123372578467134 16.0871830693115 ;
-	setAttr ".r" -type "double3" -11.738352660161071 1797.7999999994161 4.9732824146418708e-17 ;
+	setAttr ".t" -type "double3" 2.2614464537038508 10.842229450899676 20.239852811148943 ;
+	setAttr ".r" -type "double3" 10786.461647235756 -1796.1999999997602 2.9883399740599809e-16 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "4A97E8A1-4BDF-9D36-9734-4CA24545BC67";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999979;
-	setAttr ".coi" 14.761658309503391;
+	setAttr ".coi" 22.005326205931922;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -242,7 +242,7 @@ createNode transform -n "Hip_FK_Ctrl" -p "Hip_FK_Ctrl_Grp";
 	addAttr -ci true -sn "FollowRotate" -ln "FollowRotate" -dv 1 -min 0 -max 1 -at "double";
 	setAttr -l on -k off ".v";
 	setAttr ".rp" -type "double3" -4.4408920985006262e-15 3.3306690738754696e-16 -1.3877787807814457e-17 ;
-	setAttr ".rpt" -type "double3" 9.9790904510457993e-29 -1.8143800820083272e-29 -3.2756216494138107e-30 ;
+	setAttr ".rpt" -type "double3" 1.2464002302491987e-28 -1.8143800820083272e-29 -3.2756216494138107e-30 ;
 	setAttr ".sp" -type "double3" -4.4408920985006262e-15 3.3306690738754696e-16 -1.3877787807814457e-17 ;
 	setAttr -k on ".FollowTranslate";
 	setAttr -k on ".FollowRotate";
@@ -1027,6 +1027,7 @@ createNode transform -n "L_Arm_01_FK_Ctrl" -p "L_Arm_01_FK_Ctrl_Grp";
 	addAttr -ci true -sn "FollowRotate" -ln "FollowRotate" -dv 1 -min 0 -max 1 -at "double";
 	setAttr -l on -k off ".v";
 	setAttr ".rp" -type "double3" 1.9984014443252818e-15 -2.7755575615628914e-17 0 ;
+	setAttr ".rpt" -type "double3" 1.5777218104420236e-30 -1.7256332301709633e-30 -1.9385640448224161e-29 ;
 	setAttr ".sp" -type "double3" 1.9984014443252818e-15 -2.7755575615628914e-17 0 ;
 	setAttr -k on ".FollowTranslate";
 	setAttr -k on ".FollowRotate";
@@ -1124,6 +1125,7 @@ createNode transform -n "L_Arm_02_FK_Ctrl" -p "L_Arm_02_FK_Ctrl_Grp";
 	addAttr -ci true -sn "FollowRotate" -ln "FollowRotate" -dv 1 -min 0 -max 1 -at "double";
 	setAttr -l on -k off ".v";
 	setAttr ".rp" -type "double3" -8.8817841970012523e-16 -5.5511151231257827e-17 -1.7763568394002505e-14 ;
+	setAttr ".rpt" -type "double3" 4.2401273655629385e-29 5.9164567891575885e-31 0 ;
 	setAttr ".sp" -type "double3" -8.8817841970012523e-16 -5.5511151231257827e-17 -1.7763568394002505e-14 ;
 	setAttr -k on ".FollowTranslate";
 	setAttr -k on ".FollowRotate";
@@ -1222,6 +1224,7 @@ createNode transform -n "L_Arm_03_FK_Ctrl" -p "L_Arm_03_FK_Ctrl_Grp";
 	addAttr -ci true -sn "FollowRotate" -ln "FollowRotate" -dv 1 -min 0 -max 1 -at "double";
 	setAttr -l on -k off ".v";
 	setAttr ".rp" -type "double3" -1.3322676295501878e-15 1.6653345369377348e-16 -8.8817841970012523e-15 ;
+	setAttr ".rpt" -type "double3" 9.8607613152626476e-29 -1.7749370367472766e-30 3.3013828883499344e-28 ;
 	setAttr ".sp" -type "double3" -1.3322676295501878e-15 1.6653345369377348e-16 -8.8817841970012523e-15 ;
 	setAttr -k on ".FollowTranslate";
 	setAttr -k on ".FollowRotate";
@@ -1419,7 +1422,6 @@ createNode transform -n "L_Arm_03_IK_Ctrl" -p "L_Arm_03_IK_Ctrl_Grp";
 	addAttr -ci true -sn "UpperArmLength" -ln "UpperArmLength" -min -9.9 -max 20 -at "double";
 	addAttr -ci true -sn "LowerArmLength" -ln "LowerArmLength" -min -9.9 -max 20 -at "double";
 	setAttr -l on -k off ".v";
-	setAttr ".t" -type "double3" 0 0 5.5511151231257827e-17 ;
 	setAttr -l on -k off ".sx";
 	setAttr -l on -k off ".sy";
 	setAttr -l on -k off ".sz";
@@ -2359,6 +2361,7 @@ createNode transform -n "L_Hand_FK_Ctrl" -p "L_Hand_FK_Ctrl_Grp";
 	addAttr -ci true -sn "FollowRotate" -ln "FollowRotate" -dv 1 -min 0 -max 1 -at "double";
 	setAttr -l on -k off ".v";
 	setAttr ".rp" -type "double3" 0 -2.7755575615628914e-16 0 ;
+	setAttr ".rpt" -type "double3" 1.4298103907130839e-30 2.2630447218527776e-29 -7.2723114700062026e-31 ;
 	setAttr ".sp" -type "double3" 0 -2.7755575615628914e-16 0 ;
 	setAttr -k on ".FollowTranslate";
 	setAttr -k on ".FollowRotate";
@@ -2432,6 +2435,7 @@ createNode transform -n "L_Finger_02_Knuclke_01_FK_Ctrl" -p "L_Finger_02_Knuclke
 	addAttr -ci true -sn "FollowRotate" -ln "FollowRotate" -dv 1 -min 0 -max 1 -at "double";
 	setAttr -l on -k off ".v";
 	setAttr ".rp" -type "double3" 7.9936057773011271e-15 0 7.7715611723760958e-16 ;
+	setAttr ".rpt" -type "double3" -3.5656512915989734e-28 -4.8909376123702732e-29 0 ;
 	setAttr ".sp" -type "double3" 7.9936057773011271e-15 0 7.7715611723760958e-16 ;
 	setAttr -k on ".FollowTranslate";
 	setAttr -k on ".FollowRotate";
@@ -2528,6 +2532,7 @@ createNode transform -n "L_Finger_02_Knuclke_02_FK_Ctrl" -p "L_Finger_02_Knuclke
 	addAttr -ci true -sn "FollowRotate" -ln "FollowRotate" -dv 1 -min 0 -max 1 -at "double";
 	setAttr -l on -k off ".v";
 	setAttr ".rp" -type "double3" 2.6645352591003757e-15 -8.8817841970012523e-15 -8.3266726846886741e-17 ;
+	setAttr ".rpt" -type "double3" -1.4988357199199224e-28 5.0171553572056351e-28 0 ;
 	setAttr ".sp" -type "double3" 2.6645352591003757e-15 -8.8817841970012523e-15 -8.3266726846886741e-17 ;
 	setAttr -k on ".FollowTranslate";
 	setAttr -k on ".FollowRotate";
@@ -2631,6 +2636,7 @@ createNode transform -n "L_Finger_02_Knuclke_03_FK_Ctrl" -p "L_Finger_02_Knuclke
 	addAttr -ci true -sn "FollowRotate" -ln "FollowRotate" -dv 1 -min 0 -max 1 -at "double";
 	setAttr -l on -k off ".v";
 	setAttr ".rp" -type "double3" -4.4408920985006262e-15 0 -8.6042284408449632e-16 ;
+	setAttr ".rpt" -type "double3" 1.2779546664580391e-28 -2.2088105346188331e-29 0 ;
 	setAttr ".sp" -type "double3" -4.4408920985006262e-15 0 -8.6042284408449632e-16 ;
 	setAttr -k on ".FollowTranslate";
 	setAttr -k on ".FollowRotate";
@@ -2734,6 +2740,7 @@ createNode transform -n "L_Finger_03_Knuclke_01_FK_Ctrl" -p "L_Finger_03_Knuclke
 	addAttr -ci true -sn "FollowRotate" -ln "FollowRotate" -dv 1 -min 0 -max 1 -at "double";
 	setAttr -l on -k off ".v";
 	setAttr ".rp" -type "double3" 4.4408920985006262e-15 -8.8817841970012523e-15 8.3266726846886741e-17 ;
+	setAttr ".rpt" -type "double3" -6.3897733322901956e-29 1.2306230121447784e-28 0 ;
 	setAttr ".sp" -type "double3" 4.4408920985006262e-15 -8.8817841970012523e-15 8.3266726846886741e-17 ;
 	setAttr -k on ".FollowTranslate";
 	setAttr -k on ".FollowRotate";
@@ -2830,6 +2837,7 @@ createNode transform -n "L_Finger_03_Knuclke_02_FK_Ctrl" -p "L_Finger_03_Knuclke
 	addAttr -ci true -sn "FollowRotate" -ln "FollowRotate" -dv 1 -min 0 -max 1 -at "double";
 	setAttr -l on -k off ".v";
 	setAttr ".rp" -type "double3" 0 8.8817841970012523e-15 1.3877787807814457e-17 ;
+	setAttr ".rpt" -type "double3" -2.3665827156630354e-29 -6.3108872417680944e-30 0 ;
 	setAttr ".sp" -type "double3" 0 8.8817841970012523e-15 1.3877787807814457e-17 ;
 	setAttr -k on ".FollowTranslate";
 	setAttr -k on ".FollowRotate";
@@ -3034,6 +3042,7 @@ createNode transform -n "L_Finger_04_Knuclke_01_FK_Ctrl" -p "L_Finger_04_Knuclke
 	addAttr -ci true -sn "FollowRotate" -ln "FollowRotate" -dv 1 -min 0 -max 1 -at "double";
 	setAttr -l on -k off ".v";
 	setAttr ".rp" -type "double3" 0 8.8817841970012523e-15 0 ;
+	setAttr ".rpt" -type "double3" 0 -1.2621774483536189e-29 0 ;
 	setAttr ".sp" -type "double3" 0 8.8817841970012523e-15 0 ;
 	setAttr -k on ".FollowTranslate";
 	setAttr -k on ".FollowRotate";
@@ -3130,6 +3139,7 @@ createNode transform -n "L_Finger_04_Knuclke_02_FK_Ctrl" -p "L_Finger_04_Knuclke
 	addAttr -ci true -sn "FollowRotate" -ln "FollowRotate" -dv 1 -min 0 -max 1 -at "double";
 	setAttr -l on -k off ".v";
 	setAttr ".rp" -type "double3" 4.4408920985006262e-15 -8.8817841970012523e-15 -6.6613381477509392e-16 ;
+	setAttr ".rpt" -type "double3" -1.2621774483536189e-29 3.3132158019282496e-29 0 ;
 	setAttr ".sp" -type "double3" 4.4408920985006262e-15 -8.8817841970012523e-15 -6.6613381477509392e-16 ;
 	setAttr -k on ".FollowTranslate";
 	setAttr -k on ".FollowRotate";
@@ -3233,6 +3243,7 @@ createNode transform -n "L_Finger_04_Knuclke_03_FK_Ctrl" -p "L_Finger_04_Knuclke
 	addAttr -ci true -sn "FollowRotate" -ln "FollowRotate" -dv 1 -min 0 -max 1 -at "double";
 	setAttr -l on -k off ".v";
 	setAttr ".rp" -type "double3" 0 8.8817841970012523e-15 -5.5511151231257827e-16 ;
+	setAttr ".rpt" -type "double3" -7.8886090522101181e-30 -3.7865323450608567e-29 0 ;
 	setAttr ".sp" -type "double3" 0 8.8817841970012523e-15 -5.5511151231257827e-16 ;
 	setAttr -k on ".FollowTranslate";
 	setAttr -k on ".FollowRotate";
@@ -3336,6 +3347,7 @@ createNode transform -n "L_Finger_05_Knuclke_01_FK_Ctrl" -p "L_Finger_05_Knuclke
 	addAttr -ci true -sn "FollowRotate" -ln "FollowRotate" -dv 1 -min 0 -max 1 -at "double";
 	setAttr -l on -k off ".v";
 	setAttr ".rp" -type "double3" -7.9936057773011271e-15 8.8817841970012523e-15 -2.2204460492503131e-16 ;
+	setAttr ".rpt" -type "double3" 5.8178491760049621e-29 -3.7865323450608567e-29 0 ;
 	setAttr ".sp" -type "double3" -7.9936057773011271e-15 8.8817841970012523e-15 -2.2204460492503131e-16 ;
 	setAttr -k on ".FollowTranslate";
 	setAttr -k on ".FollowRotate";
@@ -3432,6 +3444,7 @@ createNode transform -n "L_Finger_05_Knuclke_02_FK_Ctrl" -p "L_Finger_05_Knuclke
 	addAttr -ci true -sn "FollowRotate" -ln "FollowRotate" -dv 1 -min 0 -max 1 -at "double";
 	setAttr -l on -k off ".v";
 	setAttr ".rp" -type "double3" -1.1546319456101628e-14 3.5527136788005009e-15 -2.2204460492503131e-16 ;
+	setAttr ".rpt" -type "double3" 6.9419759659449039e-29 -9.4663308626521417e-30 0 ;
 	setAttr ".sp" -type "double3" -1.1546319456101628e-14 3.5527136788005009e-15 -2.2204460492503131e-16 ;
 	setAttr -k on ".FollowTranslate";
 	setAttr -k on ".FollowRotate";
@@ -3533,6 +3546,7 @@ createNode transform -n "L_Finger_05_Knuclke_03_FK_Ctrl" -p "L_Finger_05_Knuclke
 	addAttr -ci true -sn "FollowRotate" -ln "FollowRotate" -dv 1 -min 0 -max 1 -at "double";
 	setAttr -l on -k off ".v";
 	setAttr ".rp" -type "double3" -7.9936057773011271e-15 8.8817841970012523e-15 1.1102230246251565e-15 ;
+	setAttr ".rpt" -type "double3" 5.5220263365470826e-29 -3.944304526105059e-29 0 ;
 	setAttr ".sp" -type "double3" -7.9936057773011271e-15 8.8817841970012523e-15 1.1102230246251565e-15 ;
 	setAttr -k on ".FollowTranslate";
 	setAttr -k on ".FollowRotate";
@@ -3635,6 +3649,7 @@ createNode transform -n "L_Finger_01_Knuclke_01_FK_Ctrl" -p "L_Finger_01_Knuclke
 		1 -at "double";
 	addAttr -ci true -sn "FollowRotate" -ln "FollowRotate" -dv 1 -min 0 -max 1 -at "double";
 	setAttr -l on -k off ".v";
+	setAttr ".t" -type "double3" 0 3.2501202622835593e-29 7.2929539322561386e-16 ;
 	setAttr -k on ".FollowTranslate";
 	setAttr -k on ".FollowRotate";
 createNode nurbsCurve -n "L_Finger_01_Knuclke_01_FK_CtrlShape" -p "L_Finger_01_Knuclke_01_FK_Ctrl";
@@ -3730,6 +3745,7 @@ createNode transform -n "L_Finger_01_Knuclke_02_FK_Ctrl" -p "L_Finger_01_Knuclke
 	addAttr -ci true -sn "FollowRotate" -ln "FollowRotate" -dv 1 -min 0 -max 1 -at "double";
 	setAttr -l on -k off ".v";
 	setAttr ".rp" -type "double3" -4.4408920985006262e-16 8.8817841970012523e-16 8.8817841970012523e-16 ;
+	setAttr ".rpt" -type "double3" 1.8242408433235898e-29 -2.2482535798798836e-29 0 ;
 	setAttr ".sp" -type "double3" -4.4408920985006262e-16 8.8817841970012523e-16 8.8817841970012523e-16 ;
 	setAttr -k on ".FollowTranslate";
 	setAttr -k on ".FollowRotate";
@@ -3829,6 +3845,7 @@ createNode transform -n "L_Finger_01_Knuclke_03_FK_Ctrl" -p "L_Finger_01_Knuclke
 	addAttr -ci true -sn "FollowRotate" -ln "FollowRotate" -dv 1 -min 0 -max 1 -at "double";
 	setAttr -l on -k off ".v";
 	setAttr ".rp" -type "double3" 1.7763568394002505e-15 1.3322676295501878e-15 -8.8817841970012523e-15 ;
+	setAttr ".rpt" -type "double3" -3.8654184355829578e-29 -3.3329373245587749e-29 0 ;
 	setAttr ".sp" -type "double3" 1.7763568394002505e-15 1.3322676295501878e-15 -8.8817841970012523e-15 ;
 	setAttr -k on ".FollowTranslate";
 	setAttr -k on ".FollowRotate";
@@ -11534,10 +11551,10 @@ createNode joint -n "L_Foot_03_RK_Jnt" -p "L_Foot_02_RK_Jnt";
 		 0.94855474367481607 0.26442462205885947 1.1567182815000723 1;
 	setAttr ".radi" 0.2;
 createNode parentConstraint -n "L_Foot_03_RK_Jnt_parentConstraint1" -p "L_Foot_03_RK_Jnt";
-	rename -uid "BAF76D63-416E-320B-0D75-B381CF097951";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Foot_03_FK_JntW0" -dv 1 -min 0 
+	rename -uid "614287B9-4BD3-E1F7-D4A1-B4896DDF1B97";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Foot_03_IK_JntW0" -dv 1 -min 0 
 		-at "double";
-	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "L_Foot_03_IK_JntW1" -dv 1 -min 0 -at "double";
+	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "L_Foot_03_FK_JntW1" -dv 1 -min 0 -at "double";
 	setAttr -k on ".nds";
 	setAttr -k off ".v";
 	setAttr -k off ".tx";
@@ -11551,19 +11568,14 @@ createNode parentConstraint -n "L_Foot_03_RK_Jnt_parentConstraint1" -p "L_Foot_0
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr -s 2 ".tg";
-	setAttr ".tg[0].tot" -type "double3" -5.1070259132757201e-15 2.3314683517128287e-15 
-		-1.1102230246251565e-16 ;
-	setAttr ".tg[1].tot" -type "double3" 1.0717200904508672e-08 -8.7810198851068222e-07 
-		-3.8588039208420355e-08 ;
-	setAttr ".rst" -type "double3" 0.72982218622421757 3.1641356201816961e-15 5.5511151231257827e-16 ;
-	setAttr ".int" 2;
+	setAttr ".rst" -type "double3" 0.72982218086560113 4.3905099261776215e-07 1.9294020048299387e-08 ;
 	setAttr -k on ".w0";
 	setAttr -k on ".w1";
 createNode scaleConstraint -n "L_Foot_03_RK_Jnt_scaleConstraint1" -p "L_Foot_03_RK_Jnt";
-	rename -uid "FB24357C-414A-ADBE-9C84-90B7BB8690C8";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Foot_03_FK_JntW0" -dv 1 -min 0 
+	rename -uid "E67E27BC-40C1-3423-B02B-259251AB8082";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Foot_03_IK_JntW0" -dv 1 -min 0 
 		-at "double";
-	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "L_Foot_03_IK_JntW1" -dv 1 -min 0 -at "double";
+	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "L_Foot_03_FK_JntW1" -dv 1 -min 0 -at "double";
 	setAttr -k on ".nds";
 	setAttr -k off ".v";
 	setAttr -k off ".tx";
@@ -11579,12 +11591,11 @@ createNode scaleConstraint -n "L_Foot_03_RK_Jnt_scaleConstraint1" -p "L_Foot_03_
 	setAttr -s 2 ".tg";
 	setAttr -k on ".w0";
 	setAttr -k on ".w1";
-createNode parentConstraint -n "L_Foot_02_RK_Jnt_parentConstraint2" -p "L_Foot_02_RK_Jnt";
-	rename -uid "C7A2E0B1-466F-76F2-9123-54BA178E8289";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Foot_IK_Toe_Tap_CtrlW0" -dv 1 -min 
-		0 -at "double";
+createNode parentConstraint -n "L_Foot_02_RK_Jnt_parentConstraint1" -p "L_Foot_02_RK_Jnt";
+	rename -uid "D19C714D-4F7F-C48C-5889-A78B1125C4C0";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Foot_02_IK_JntW0" -dv 1 -min 0 
+		-at "double";
 	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "L_Foot_02_FK_JntW1" -dv 1 -min 0 -at "double";
-	addAttr -dcb 0 -ci true -k true -sn "w2" -ln "L_Foot_02_IK_JntW2" -dv 1 -min 0 -at "double";
 	setAttr -k on ".nds";
 	setAttr -k off ".v";
 	setAttr -k off ".tx";
@@ -11597,30 +11608,15 @@ createNode parentConstraint -n "L_Foot_02_RK_Jnt_parentConstraint2" -p "L_Foot_0
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr -s 3 ".tg";
-	setAttr ".tg[0].tot" -type "double3" 3.219646771412954e-15 -1.0103029524088925e-14 
-		3.5527136788005009e-15 ;
-	setAttr ".tg[0].tor" -type "double3" -179.99999913436952 -89.999999169213709 0 ;
-	setAttr ".tg[1].tot" -type "double3" 2.7755575615628914e-15 3.219646771412954e-15 
-		-5.5511151231257827e-16 ;
-	setAttr ".tg[1].tor" -type "double3" 0 0 -3.180554681463516e-15 ;
-	setAttr ".tg[2].tot" -type "double3" 1.0717213949629212e-08 -8.781019877335261e-07 
-		-3.8588039097398052e-08 ;
-	setAttr ".tg[2].tor" -type "double3" 0 0 -3.180554681463516e-15 ;
-	setAttr ".lr" -type "double3" -6.4749160894203693e-15 -1.3132715366950073e-14 -1.2722218725854065e-14 ;
-	setAttr ".rst" -type "double3" 0.74758122561045204 -2.3314683517128287e-15 -5.5511151231257827e-16 ;
-	setAttr ".rsrr" -type "double3" -4.3166107262802459e-15 -8.7551435779667148e-15 
-		-6.3611093629270335e-15 ;
-	setAttr ".int" 2;
+	setAttr -s 2 ".tg";
+	setAttr ".rst" -type "double3" 0.74758153866580557 3.0788119825819749e-07 1.929401927114327e-08 ;
 	setAttr -k on ".w0";
 	setAttr -k on ".w1";
-	setAttr -k on ".w2";
-createNode scaleConstraint -n "L_Foot_02_RK_Jnt_scaleConstraint2" -p "L_Foot_02_RK_Jnt";
-	rename -uid "8A203FC4-49AE-0970-1F67-C7BF45037E63";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Foot_IK_Toe_Tap_CtrlW0" -dv 1 -min 
-		0 -at "double";
+createNode scaleConstraint -n "L_Foot_02_RK_Jnt_scaleConstraint1" -p "L_Foot_02_RK_Jnt";
+	rename -uid "A0978925-4E90-5405-6134-97B21AD27270";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Foot_02_IK_JntW0" -dv 1 -min 0 
+		-at "double";
 	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "L_Foot_02_FK_JntW1" -dv 1 -min 0 -at "double";
-	addAttr -dcb 0 -ci true -k true -sn "w2" -ln "L_Foot_02_IK_JntW2" -dv 1 -min 0 -at "double";
 	setAttr -k on ".nds";
 	setAttr -k off ".v";
 	setAttr -k off ".tx";
@@ -11633,10 +11629,9 @@ createNode scaleConstraint -n "L_Foot_02_RK_Jnt_scaleConstraint2" -p "L_Foot_02_
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr -s 3 ".tg";
+	setAttr -s 2 ".tg";
 	setAttr -k on ".w0";
 	setAttr -k on ".w1";
-	setAttr -k on ".w2";
 createNode parentConstraint -n "L_Foot_01_RK_Jnt_parentConstraint1" -p "L_Foot_01_RK_Jnt";
 	rename -uid "77A3DE0B-4283-2FAA-23BC-A1AB08029461";
 	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Leg_03_IK_CtrlW0" -dv 1 -min 0 
@@ -12797,7 +12792,7 @@ createNode parentConstraint -n "R_Lower_Leg_Twist_01_Jnt_parentConstraint1" -p "
 	setAttr ".erp" yes;
 	setAttr ".lr" -type "double3" 0.00020618519480742776 -2.5381710289157274e-05 -2.5536919408464506e-05 ;
 	setAttr ".rst" -type "double3" 1.3018724122248102 -5.2873432430933232e-07 1.5764932183026659e-06 ;
-	setAttr ".rsrr" -type "double3" 0.00020618519480742779 -2.5381710289157308e-05 -2.5536919408464547e-05 ;
+	setAttr ".rsrr" -type "double3" 0.00020618519480742779 -2.5381710289157311e-05 -2.5536919408464547e-05 ;
 	setAttr -k on ".w0";
 createNode joint -n "R_Lower_Leg_Twist_02_Jnt" -p "R_Leg_02_RK_Jnt";
 	rename -uid "602A074D-4FFC-2D6F-B6E2-F280EECE5CD2";
@@ -12835,7 +12830,7 @@ createNode parentConstraint -n "R_Lower_Leg_Twist_02_Jnt_parentConstraint1" -p "
 	setAttr ".erp" yes;
 	setAttr ".lr" -type "double3" 0.00020618519480742776 -2.5381710289157274e-05 -2.5536919408464506e-05 ;
 	setAttr ".rst" -type "double3" 2.6037446690959163 -1.1009407069606514e-06 2.1305462317711132e-06 ;
-	setAttr ".rsrr" -type "double3" 0.00020618519480742779 -2.5381710289157308e-05 -2.5536919408464547e-05 ;
+	setAttr ".rsrr" -type "double3" 0.00020618519480742779 -2.5381710289157311e-05 -2.5536919408464547e-05 ;
 	setAttr -k on ".w0";
 createNode parentConstraint -n "R_Leg_02_RK_Jnt_parentConstraint1" -p "R_Leg_02_RK_Jnt";
 	rename -uid "6F2D7B7A-4535-32EC-16D5-70ACF20DFA46";
@@ -12914,7 +12909,7 @@ createNode parentConstraint -n "R_Upper_Leg_Twist_02_Jnt_parentConstraint1" -p "
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -45.000030517578125 0 0 ;
+	setAttr ".lr" -type "double3" -89.999946594238281 0 0 ;
 	setAttr ".rst" -type "double3" -0.95601677068828117 0 3.3306690738754696e-16 ;
 	setAttr -k on ".w0";
 createNode joint -n "R_Upper_Leg_Twist_01_Jnt" -p "R_Leg_01_RK_Jnt";
@@ -12952,7 +12947,7 @@ createNode parentConstraint -n "R_Upper_Leg_Twist_01_Jnt_parentConstraint1" -p "
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 90.000063322603637 0 0 ;
+	setAttr ".lr" -type "double3" 179.99989666164177 0 0 ;
 	setAttr ".rsrr" -type "double3" 0 0 179.99999999999994 ;
 	setAttr -k on ".w0";
 createNode joint -n "R_Upper_Leg_Twist_Corrective_Jnt" -p "R_Upper_Leg_Twist_01_Jnt";
@@ -12961,7 +12956,7 @@ createNode joint -n "R_Upper_Leg_Twist_Corrective_Jnt" -p "R_Upper_Leg_Twist_01_
 	setAttr ".ove" yes;
 	setAttr ".ovc" 16;
 	setAttr ".t" -type "double3" 0 -6.9388939039072284e-18 1.1102230246251565e-16 ;
-	setAttr ".r" -type "double3" -9.0000066757202148 0 179.99999999999994 ;
+	setAttr ".r" -type "double3" -17.999990463256836 0 179.99999999999994 ;
 	setAttr ".s" -type "double3" 1.0000000000000004 0.99999999999999867 1 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
@@ -13034,7 +13029,7 @@ createNode joint -n "R_Leg_01_IK_Jnt" -p "R_Leg_Clav_Jnt";
 	setAttr ".radi" 0.2;
 createNode joint -n "R_Leg_02_IK_Jnt" -p "R_Leg_01_IK_Jnt";
 	rename -uid "B923D71A-4DEB-B9AC-24BD-159F89C65C86";
-	setAttr ".r" -type "double3" -2.7339248923781496e-12 -1.2666712513356842e-10 2.5536844141855443e-05 ;
+	setAttr ".r" -type "double3" -2.7339248923781492e-12 -1.2666712513356837e-10 2.5536844141855443e-05 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr -k on ".dla";
@@ -14443,7 +14438,7 @@ createNode locator -n "L_Upper_Arm_Twist_PV_LocShape" -p "L_Upper_Arm_Twist_PV_L
 createNode transform -n "L_Upper_Arm_Twist_IK_Jnt_Grp" -p "|Scientist_Rig|Deformers|Limb_Twist_Loc_Grp|L_Upper_Arm_Twist_Aim_Grp|L_Upper_Arm_Twist_IK_Jnt_Grp";
 	rename -uid "609D315C-4797-CF18-F8A8-209C6B3AC271";
 	setAttr ".t" -type "double3" 1.2771840786491917 9.0847054933263323 -1.4 ;
-	setAttr ".r" -type "double3" 186.305654 -40.485205542498832 -9.6590366685192741 ;
+	setAttr ".r" -type "double3" 186.305654 -40.485205542498832 -9.6590366685192759 ;
 	setAttr ".s" -type "double3" 1 0.99999999999999978 1.0000000000000002 ;
 createNode joint -n "L_Upper_Arm_Twist_IK_01_Jnt" -p "|Scientist_Rig|Deformers|Limb_Twist_Loc_Grp|L_Upper_Arm_Twist_Aim_Grp|L_Upper_Arm_Twist_IK_Jnt_Grp|L_Upper_Arm_Twist_IK_Jnt_Grp";
 	rename -uid "11EABC6A-45A4-B55E-A6CD-EF9F74BEEE24";
@@ -14593,8 +14588,8 @@ createNode parentConstraint -n "L_Upper_Arm_Twist_Up_Loc_parentConstraint1" -p "
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 1.2034405872040053 0.1155823391420725 1.1956819293162615 ;
-	setAttr ".tg[0].tor" -type "double3" -97.228404927130455 -36.533667090462927 4.6959005370103197 ;
-	setAttr ".lr" -type "double3" 2.3854160110976127e-15 -2.5444437451708134e-14 1.1131941385122308e-13 ;
+	setAttr ".tg[0].tor" -type "double3" -97.22840492713047 -36.533667090462927 4.6959005370103197 ;
+	setAttr ".lr" -type "double3" -4.7708320221953036e-15 -2.8624992133171648e-14 1.1449996853268662e-13 ;
 	setAttr ".rst" -type "double3" 1.6018723080953239 -1.5000000000000004 -3.8306069427562761e-07 ;
 	setAttr ".rsrr" -type "double3" 1.3517357396219947e-14 0 0 ;
 	setAttr -k on ".w0";
@@ -14730,7 +14725,7 @@ createNode joint -n "R_Upper_Arm_Twist_IK_01_Jnt" -p "|Scientist_Rig|Deformers|L
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr -k on ".dla";
 	setAttr ".jot" -type "string" "xzy";
-	setAttr ".jo" -type "double3" 1.3517357396219944e-14 3.578124016646456e-15 0 ;
+	setAttr ".jo" -type "double3" 1.3517357396219944e-14 3.5781240166464568e-15 0 ;
 	setAttr -k on ".jox";
 	setAttr -k on ".joy";
 	setAttr -k on ".joz";
@@ -15012,7 +15007,7 @@ createNode parentConstraint -n "R_Upper_Leg_Twist_Up_Loc_parentConstraint1" -p "
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 1.9120336350450615 0.999999999999999 -9.9920072216264089e-16 ;
 	setAttr ".tg[0].tor" -type "double3" 0 180.00000000000006 0 ;
-	setAttr ".lr" -type "double3" 89.999896657557215 -179.99999999996223 -2.0930518219796005e-05 ;
+	setAttr ".lr" -type "double3" 179.99989665755726 -3.7795533780443371e-11 179.99997906948181 ;
 	setAttr ".rst" -type "double3" -1.9120336350450535 1.0000000000000002 -5.5511151231257827e-16 ;
 	setAttr ".rsrr" -type "double3" 0 -2.6223979339225574e-15 0 ;
 	setAttr -k on ".w0";
@@ -15090,7 +15085,7 @@ createNode joint -n "R_Upper_Leg_Twist_IK_01_Jnt" -p "R_Upper_Leg_Twist_Ik_Jnt_G
 	rename -uid "726D15F8-4435-AE9B-DA00-638B0EBFB6D8";
 	setAttr ".ove" yes;
 	setAttr ".ovc" 14;
-	setAttr ".r" -type "double3" -1.4033418597069752e-14 -1.0185619083822656e-31 4.8890971602349072e-30 ;
+	setAttr ".r" -type "double3" 89.999999999999957 2.0377113444251957e-14 -1.9545394528160055e-14 ;
 	setAttr ".s" -type "double3" 1.0000000000000004 0.99999999999999922 1 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
@@ -15123,7 +15118,7 @@ createNode ikEffector -n "effector12" -p "R_Upper_Leg_Twist_IK_01_Jnt";
 	setAttr ".hd" yes;
 createNode ikHandle -n "R_Upper_Leg_Twist_IK_Handle" -p "R_Upper_Leg_Twist_Ik_Jnt_Grp";
 	rename -uid "F91CD954-47EC-EEE8-8E31-20B77B251EC2";
-	setAttr ".r" -type "double3" 90.000000000001748 87.483745832067356 -179.99999999999855 ;
+	setAttr ".r" -type "double3" 90.000000000001762 87.483745832067356 -179.99999999999855 ;
 	setAttr ".s" -type "double3" 1 0.99999999999999967 1.0000000000000002 ;
 	setAttr ".pv" -type "double3" 9.7483281215899327e-17 -2.0000000000000004 1.264873898472987e-15 ;
 	setAttr ".roc" yes;
@@ -15269,7 +15264,7 @@ createNode parentConstraint -n "L_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1" 
 	setAttr ".tg[0].tot" -type "double3" 0.36170798150051464 -7.8409501114151681e-16 
 		0 ;
 	setAttr ".tg[0].tor" -type "double3" -2.640811278623096e-14 -2.0276036094329924e-14 
-		1.282161105964981e-14 ;
+		1.2821611059649808e-14 ;
 	setAttr ".lr" -type "double3" -89.999999999999972 -1.9083328088781094e-14 -87.483766762585603 ;
 	setAttr ".rst" -type "double3" 0.75032758083477025 5.3146098017976229 -0.034571745151155457 ;
 	setAttr ".rsrr" -type "double3" -89.999999999999972 -1.9083328088781094e-14 -87.483766762585603 ;
@@ -15363,9 +15358,9 @@ createNode parentConstraint -n "L_Upper_Leg_Twist_Up_Loc_parentConstraint1" -p "
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 1.9120366134598501 -0.99999999861319422 7.1055601291725168e-08 ;
-	setAttr ".tg[0].tor" -type "double3" -1.5443429434946988e-15 -2.1292406454949229e-06 
+	setAttr ".tg[0].tor" -type "double3" -1.5443429434946988e-15 -2.1292406454949233e-06 
 		4.1556755442496971e-08 ;
-	setAttr ".lr" -type "double3" 9.0396800984067305e-29 -2.1292406454949229e-06 4.2500437049040177e-05 ;
+	setAttr ".lr" -type "double3" 9.0396800984067305e-29 -2.1292406454949233e-06 4.2500437049040177e-05 ;
 	setAttr ".rst" -type "double3" 1.9120366127345445 -1 -1.1102230246251565e-16 ;
 	setAttr ".rsrr" -type "double3" -8.4915605016675833e-26 -3.7915237761947455e-22 
 		-4.1556755392800754e-08 ;
@@ -25502,16 +25497,16 @@ createNode mesh -n "Scientist_Body_Geo_ProxyShapeOrig" -p "Scientist_Body_Geo_Pr
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode lightLinker -s -n "lightLinker1";
-	rename -uid "6F241FB8-495D-97AF-3A3F-00AA3707CB79";
+	rename -uid "D2BEA795-4A3F-1A55-F5CE-A79A42102EF7";
 	setAttr -s 3 ".lnk";
 	setAttr -s 3 ".slnk";
 createNode shapeEditorManager -n "shapeEditorManager";
-	rename -uid "FE8ED93E-4BE6-16E1-1A6C-C3950E059C7B";
+	rename -uid "56A05BF4-4463-23EE-DB75-74BA2E59772D";
 	setAttr ".bsdt[0].bscd" -type "Int32Array" 1 0 ;
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
-	rename -uid "5BAADC7E-46BC-E8D4-914E-03B15D25FD06";
+	rename -uid "A17E98C6-464E-500E-46A0-4C8F695424E1";
 createNode displayLayerManager -n "layerManager";
-	rename -uid "A5B1F30F-40D8-3C68-CD0B-C4949B41F3AD";
+	rename -uid "DD41D47C-488B-5A5D-86EE-9D9607A1714A";
 	setAttr ".cdl" 3;
 	setAttr -s 4 ".dli[1:3]"  1 2 3;
 	setAttr -s 4 ".dli";
@@ -25519,7 +25514,7 @@ createNode displayLayer -n "defaultLayer";
 	rename -uid "D451CB19-46E3-A06E-6B74-AF8CD858E4D1";
 	setAttr ".ufem" -type "stringArray" 0  ;
 createNode renderLayerManager -n "renderLayerManager";
-	rename -uid "1C146CAA-4A6C-62F1-0C8B-6C8167CE80BB";
+	rename -uid "D46E707F-4701-5D51-D5A0-039E4DD4F3B9";
 createNode renderLayer -n "defaultRenderLayer";
 	rename -uid "856312A5-4902-BD69-DB3A-F38DBF5C0EBB";
 	setAttr ".g" yes;
@@ -25544,17 +25539,17 @@ createNode script -n "uiConfigurationScriptNode";
 		"// Maya Mel UI Configuration File.\n//\n//  This script is machine generated.  Edit at your own risk.\n//\n//\n\nglobal string $gMainPane;\nif (`paneLayout -exists $gMainPane`) {\n\n\tglobal int $gUseScenePanelConfig;\n\tint    $useSceneConfig = $gUseScenePanelConfig;\n\tint    $nodeEditorPanelVisible = stringArrayContains(\"nodeEditorPanel1\", `getPanel -vis`);\n\tint    $nodeEditorWorkspaceControlOpen = (`workspaceControl -exists nodeEditorPanel1Window` && `workspaceControl -q -visible nodeEditorPanel1Window`);\n\tint    $menusOkayInPanels = `optionVar -q allowMenusInPanels`;\n\tint    $nVisPanes = `paneLayout -q -nvp $gMainPane`;\n\tint    $nPanes = 0;\n\tstring $editorName;\n\tstring $panelName;\n\tstring $itemFilterName;\n\tstring $panelConfig;\n\n\t//\n\t//  get current state of the UI\n\t//\n\tsceneUIReplacement -update $gMainPane;\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Top View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Top View\")) -mbv $menusOkayInPanels  $panelName;\n"
 		+ "\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|top\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 1\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 1\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n"
 		+ "            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n"
-		+ "            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 542\n            -height 488\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n"
+		+ "            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n"
 		+ "\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Side View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Side View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|side\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n"
 		+ "            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n"
 		+ "            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n"
-		+ "            -shadows 0\n            -captureSequenceNumber -1\n            -width 542\n            -height 488\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Front View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Front View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|front\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n"
+		+ "            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Front View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Front View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|front\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n"
 		+ "            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 1\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n"
 		+ "            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n"
-		+ "            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 542\n            -height 488\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Persp View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Persp View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n"
-		+ "        modelEditor -e \n            -camera \"|persp\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 1\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n"
+		+ "            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Persp View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Persp View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n"
+		+ "            -camera \"|persp\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 1\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n"
 		+ "            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n"
-		+ "            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1092\n            -height 1043\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n"
+		+ "            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1048\n            -height 1043\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n"
 		+ "\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"ToggledOutliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"ToggledOutliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n            -docTag \"isolOutln_fromSeln\" \n            -showShapes 0\n            -showAssignedMaterials 0\n            -showTimeEditor 1\n            -showReferenceNodes 1\n            -showReferenceMembers 1\n            -showAttributes 0\n            -showConnected 0\n            -showAnimCurvesOnly 0\n            -showMuteInfo 0\n            -organizeByLayer 1\n            -organizeByClip 1\n            -showAnimLayerWeight 1\n            -autoExpandLayers 1\n            -autoExpand 0\n            -showDagOnly 1\n            -showAssets 1\n            -showContainedOnly 1\n            -showPublishedAsConnected 0\n            -showParentContainers 0\n            -showContainerContents 1\n"
 		+ "            -ignoreDagHierarchy 0\n            -expandConnections 0\n            -showUpstreamCurves 1\n            -showUnitlessCurves 1\n            -showCompounds 1\n            -showLeafs 1\n            -showNumericAttrsOnly 0\n            -highlightActive 1\n            -autoSelectNewObjects 0\n            -doNotSelectNewObjects 0\n            -dropIsParent 1\n            -transmitFilters 0\n            -setFilter \"defaultSetFilter\" \n            -showSetMembers 1\n            -allowMultiSelection 1\n            -alwaysToggleSelect 0\n            -directSelect 0\n            -isSet 0\n            -isSetMember 0\n            -showUfeItems 1\n            -displayMode \"DAG\" \n            -expandObjects 0\n            -setsIgnoreFilters 1\n            -containersIgnoreFilters 0\n            -editAttrName 0\n            -showAttrValues 0\n            -highlightSecondary 0\n            -showUVAttrsOnly 0\n            -showTextureNodesOnly 0\n            -attrAlphaOrder \"default\" \n            -animLayerFilterOptions \"allAffecting\" \n            -sortOrder \"none\" \n"
 		+ "            -longNames 0\n            -niceNames 1\n            -selectCommand \"print(\\\"\\\")\" \n            -showNamespace 1\n            -showPinIcons 0\n            -mapMotionTrails 0\n            -ignoreHiddenAttribute 0\n            -ignoreOutlinerColor 0\n            -renderFilterVisible 0\n            -renderFilterIndex 0\n            -selectionOrder \"chronological\" \n            -expandAttribute 0\n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"Outliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"Outliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n            -showShapes 0\n            -showAssignedMaterials 0\n            -showTimeEditor 1\n            -showReferenceNodes 0\n            -showReferenceMembers 0\n            -showAttributes 0\n            -showConnected 0\n"
@@ -25570,20 +25565,20 @@ createNode script -n "uiConfigurationScriptNode";
 		+ "\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Camera Sequencer\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = sequenceEditorNameFromPanel($panelName);\n            clipEditor -e \n                -displayValues 0\n                -snapTime \"none\" \n                -snapValue \"none\" \n                -initialized 0\n                -manageSequencer 1 \n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"hyperGraphPanel\" (localizedPanelLabel(\"Hypergraph Hierarchy\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Hypergraph Hierarchy\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = ($panelName+\"HyperGraphEd\");\n            hyperGraph -e \n                -graphLayoutStyle \"hierarchicalLayout\" \n                -orientation \"horiz\" \n                -mergeConnections 0\n                -zoom 1\n                -animateTransition 0\n                -showRelationships 1\n"
 		+ "                -showShapes 0\n                -showDeformers 0\n                -showExpressions 0\n                -showConstraints 0\n                -showConnectionFromSelected 0\n                -showConnectionToSelected 0\n                -showConstraintLabels 0\n                -showUnderworld 0\n                -showInvisible 0\n                -transitionFrames 1\n                -opaqueContainers 0\n                -freeform 0\n                -imagePosition 0 0 \n                -imageScale 1\n                -imageEnabled 0\n                -graphType \"DAG\" \n                -heatMapDisplay 0\n                -updateSelection 1\n                -updateNodeAdded 1\n                -useDrawOverrideColor 0\n                -limitGraphTraversal -1\n                -range 0 0 \n                -iconSize \"smallIcons\" \n                -showCachedConnections 0\n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"hyperShadePanel\" (localizedPanelLabel(\"Hypershade\")) `;\n"
 		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Hypershade\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"visorPanel\" (localizedPanelLabel(\"Visor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Visor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"nodeEditorPanel\" (localizedPanelLabel(\"Node Editor\")) `;\n\tif ($nodeEditorPanelVisible || $nodeEditorWorkspaceControlOpen) {\n\t\tif (\"\" == $panelName) {\n\t\t\tif ($useSceneConfig) {\n\t\t\t\t$panelName = `scriptedPanel -unParent  -type \"nodeEditorPanel\" -l (localizedPanelLabel(\"Node Editor\")) -mbv $menusOkayInPanels `;\n\n\t\t\t$editorName = ($panelName+\"NodeEditorEd\");\n            nodeEditor -e \n                -allAttributes 0\n"
-		+ "                -allNodes 0\n                -autoSizeNodes 1\n                -consistentNameSize 1\n                -createNodeCommand \"nodeEdCreateNodeCommand\" \n                -connectNodeOnCreation 0\n                -connectOnDrop 0\n                -copyConnectionsOnPaste 0\n                -connectionStyle \"bezier\" \n                -defaultPinnedState 0\n                -additiveGraphingMode 0\n                -connectedGraphingMode 1\n                -settingsChangedCallback \"nodeEdSyncControls\" \n                -traversalDepthLimit -1\n                -keyPressCommand \"nodeEdKeyPressCommand\" \n                -nodeTitleMode \"name\" \n                -gridSnap 0\n                -gridVisibility 1\n                -crosshairOnEdgeDragging 0\n                -popupMenuScript \"nodeEdBuildPanelMenus\" \n                -showNamespace 1\n                -showShapes 1\n                -showSGShapes 0\n                -showTransforms 1\n                -useAssets 1\n                -syncedSelection 1\n                -extendToShapes 1\n"
-		+ "                -showUnitConversions 0\n                -editorMode \"default\" \n                -hasWatchpoint 0\n                $editorName;\n\t\t\t}\n\t\t} else {\n\t\t\t$label = `panel -q -label $panelName`;\n\t\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Node Editor\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = ($panelName+\"NodeEditorEd\");\n            nodeEditor -e \n                -allAttributes 0\n                -allNodes 0\n                -autoSizeNodes 1\n                -consistentNameSize 1\n                -createNodeCommand \"nodeEdCreateNodeCommand\" \n                -connectNodeOnCreation 0\n                -connectOnDrop 0\n                -copyConnectionsOnPaste 0\n                -connectionStyle \"bezier\" \n                -defaultPinnedState 0\n                -additiveGraphingMode 0\n                -connectedGraphingMode 1\n                -settingsChangedCallback \"nodeEdSyncControls\" \n                -traversalDepthLimit -1\n                -keyPressCommand \"nodeEdKeyPressCommand\" \n                -nodeTitleMode \"name\" \n"
-		+ "                -gridSnap 0\n                -gridVisibility 1\n                -crosshairOnEdgeDragging 0\n                -popupMenuScript \"nodeEdBuildPanelMenus\" \n                -showNamespace 1\n                -showShapes 1\n                -showSGShapes 0\n                -showTransforms 1\n                -useAssets 1\n                -syncedSelection 1\n                -extendToShapes 1\n                -showUnitConversions 0\n                -editorMode \"default\" \n                -hasWatchpoint 0\n                $editorName;\n\t\t\tif (!$useSceneConfig) {\n\t\t\t\tpanel -e -l $label $panelName;\n\t\t\t}\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"createNodePanel\" (localizedPanelLabel(\"Create Node\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Create Node\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"polyTexturePlacementPanel\" (localizedPanelLabel(\"UV Editor\")) `;\n"
-		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"UV Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"renderWindowPanel\" (localizedPanelLabel(\"Render View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Render View\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"shapePanel\" (localizedPanelLabel(\"Shape Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tshapePanel -edit -l (localizedPanelLabel(\"Shape Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"posePanel\" (localizedPanelLabel(\"Pose Editor\")) `;\n\tif (\"\" != $panelName) {\n"
-		+ "\t\t$label = `panel -q -label $panelName`;\n\t\tposePanel -edit -l (localizedPanelLabel(\"Pose Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"dynRelEdPanel\" (localizedPanelLabel(\"Dynamic Relationships\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Dynamic Relationships\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"relationshipPanel\" (localizedPanelLabel(\"Relationship Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Relationship Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"referenceEditorPanel\" (localizedPanelLabel(\"Reference Editor\")) `;\n"
-		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Reference Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"dynPaintScriptedPanelType\" (localizedPanelLabel(\"Paint Effects\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Paint Effects\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"scriptEditorPanel\" (localizedPanelLabel(\"Script Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Script Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"profilerPanel\" (localizedPanelLabel(\"Profiler Tool\")) `;\n"
-		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Profiler Tool\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"motionMakerEditorPanel\" (localizedPanelLabel(\"MotionMaker Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"MotionMaker Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"contentBrowserPanel\" (localizedPanelLabel(\"Content Browser\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Content Browser\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"Stereo\" (localizedPanelLabel(\"Stereo\")) `;\n"
-		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Stereo\")) -mbv $menusOkayInPanels  $panelName;\n{ string $editorName = ($panelName+\"Editor\");\n            stereoCameraView -e \n                -camera \"|persp\" \n                -useInteractiveMode 0\n                -displayLights \"default\" \n                -displayAppearance \"wireframe\" \n                -activeOnly 0\n                -ignorePanZoom 0\n                -wireframeOnShaded 0\n                -headsUpDisplay 1\n                -holdOuts 1\n                -selectionHiliteDisplay 1\n                -useDefaultMaterial 0\n                -bufferMode \"double\" \n                -twoSidedLighting 1\n                -backfaceCulling 0\n                -xray 0\n                -jointXray 0\n                -activeComponentsXray 0\n                -displayTextures 0\n                -smoothWireframe 0\n                -lineWidth 1\n                -textureAnisotropic 0\n                -textureHilight 1\n                -textureSampling 2\n"
-		+ "                -textureDisplay \"modulate\" \n                -textureMaxSize 32768\n                -fogging 0\n                -fogSource \"fragment\" \n                -fogMode \"linear\" \n                -fogStart 0\n                -fogEnd 100\n                -fogDensity 0.1\n                -fogColor 0.5 0.5 0.5 1 \n                -depthOfFieldPreview 1\n                -maxConstantTransparency 1\n                -objectFilterShowInHUD 1\n                -isFiltered 0\n                -colorResolution 4 4 \n                -bumpResolution 4 4 \n                -textureCompression 0\n                -transparencyAlgorithm \"frontAndBackCull\" \n                -transpInShadows 0\n                -cullingOverride \"none\" \n                -lowQualityLighting 0\n                -maximumNumHardwareLights 0\n                -occlusionCulling 0\n                -shadingModel 0\n                -useBaseRenderer 0\n                -useReducedRenderer 0\n                -smallObjectCulling 0\n                -smallObjectThreshold -1 \n                -interactiveDisableShadows 0\n"
-		+ "                -interactiveBackFaceCull 0\n                -sortTransparent 1\n                -controllers 1\n                -nurbsCurves 1\n                -nurbsSurfaces 1\n                -polymeshes 1\n                -subdivSurfaces 1\n                -planes 1\n                -lights 1\n                -cameras 1\n                -controlVertices 1\n                -hulls 1\n                -grid 1\n                -imagePlane 1\n                -joints 1\n                -ikHandles 1\n                -deformers 1\n                -dynamics 1\n                -particleInstancers 1\n                -fluids 1\n                -hairSystems 1\n                -follicles 1\n                -nCloths 1\n                -nParticles 1\n                -nRigids 1\n                -dynamicConstraints 1\n                -locators 1\n                -manipulators 1\n                -pluginShapes 1\n                -dimensions 1\n                -handles 1\n                -pivots 1\n                -textures 1\n                -strokes 1\n                -motionTrails 1\n"
-		+ "                -clipGhosts 1\n                -bluePencil 1\n                -greasePencils 0\n                -shadows 0\n                -captureSequenceNumber -1\n                -width 0\n                -height 0\n                -sceneRenderFilter 0\n                -displayMode \"centerEye\" \n                -viewColor 0 0 0 1 \n                -useCustomBackground 1\n                $editorName;\n            stereoCameraView -e -viewSelected 0 $editorName;\n            stereoCameraView -e \n                -pluginObjects \"gpuCacheDisplayFilter\" 1 \n                $editorName; };\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\tif ($useSceneConfig) {\n        string $configName = `getPanel -cwl (localizedPanelLabel(\"Current Layout\"))`;\n        if (\"\" != $configName) {\n\t\t\tpanelConfiguration -edit -label (localizedPanelLabel(\"Current Layout\")) \n\t\t\t\t-userCreated false\n\t\t\t\t-defaultImage \"vacantCell.xP:/\"\n\t\t\t\t-image \"\"\n\t\t\t\t-sc false\n\t\t\t\t-configString \"global string $gMainPane; paneLayout -e -cn \\\"single\\\" -ps 1 100 100 $gMainPane;\"\n"
-		+ "\t\t\t\t-removeAllPanels\n\t\t\t\t-ap false\n\t\t\t\t\t(localizedPanelLabel(\"Persp View\")) \n\t\t\t\t\t\"modelPanel\"\n"
-		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 1\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1092\\n    -height 1043\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
-		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 1\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1092\\n    -height 1043\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "                -allNodes 0\n                -autoSizeNodes 1\n                -consistentNameSize 1\n                -createNodeCommand \"nodeEdCreateNodeCommand\" \n                -connectNodeOnCreation 0\n                -connectOnDrop 0\n                -copyConnectionsOnPaste 0\n                -connectionStyle \"bezier\" \n                -connectionMinSegment 0.03\n                -connectionOffset 0.03\n                -connectionRoundness 0.8\n                -connectionTension -100\n                -defaultPinnedState 0\n                -additiveGraphingMode 0\n                -connectedGraphingMode 1\n                -settingsChangedCallback \"nodeEdSyncControls\" \n                -traversalDepthLimit -1\n                -keyPressCommand \"nodeEdKeyPressCommand\" \n                -nodeTitleMode \"name\" \n                -gridSnap 0\n                -gridVisibility 1\n                -crosshairOnEdgeDragging 0\n                -popupMenuScript \"nodeEdBuildPanelMenus\" \n                -showNamespace 1\n                -showShapes 1\n"
+		+ "                -showSGShapes 0\n                -showTransforms 1\n                -useAssets 1\n                -syncedSelection 1\n                -extendToShapes 1\n                -showUnitConversions 0\n                -editorMode \"default\" \n                -hasWatchpoint 0\n                $editorName;\n\t\t\t}\n\t\t} else {\n\t\t\t$label = `panel -q -label $panelName`;\n\t\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Node Editor\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = ($panelName+\"NodeEditorEd\");\n            nodeEditor -e \n                -allAttributes 0\n                -allNodes 0\n                -autoSizeNodes 1\n                -consistentNameSize 1\n                -createNodeCommand \"nodeEdCreateNodeCommand\" \n                -connectNodeOnCreation 0\n                -connectOnDrop 0\n                -copyConnectionsOnPaste 0\n                -connectionStyle \"bezier\" \n                -connectionMinSegment 0.03\n                -connectionOffset 0.03\n                -connectionRoundness 0.8\n                -connectionTension -100\n"
+		+ "                -defaultPinnedState 0\n                -additiveGraphingMode 0\n                -connectedGraphingMode 1\n                -settingsChangedCallback \"nodeEdSyncControls\" \n                -traversalDepthLimit -1\n                -keyPressCommand \"nodeEdKeyPressCommand\" \n                -nodeTitleMode \"name\" \n                -gridSnap 0\n                -gridVisibility 1\n                -crosshairOnEdgeDragging 0\n                -popupMenuScript \"nodeEdBuildPanelMenus\" \n                -showNamespace 1\n                -showShapes 1\n                -showSGShapes 0\n                -showTransforms 1\n                -useAssets 1\n                -syncedSelection 1\n                -extendToShapes 1\n                -showUnitConversions 0\n                -editorMode \"default\" \n                -hasWatchpoint 0\n                $editorName;\n\t\t\tif (!$useSceneConfig) {\n\t\t\t\tpanel -e -l $label $panelName;\n\t\t\t}\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"createNodePanel\" (localizedPanelLabel(\"Create Node\")) `;\n"
+		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Create Node\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"polyTexturePlacementPanel\" (localizedPanelLabel(\"UV Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"UV Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"renderWindowPanel\" (localizedPanelLabel(\"Render View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Render View\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"shapePanel\" (localizedPanelLabel(\"Shape Editor\")) `;\n"
+		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tshapePanel -edit -l (localizedPanelLabel(\"Shape Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"posePanel\" (localizedPanelLabel(\"Pose Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tposePanel -edit -l (localizedPanelLabel(\"Pose Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"dynRelEdPanel\" (localizedPanelLabel(\"Dynamic Relationships\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Dynamic Relationships\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"relationshipPanel\" (localizedPanelLabel(\"Relationship Editor\")) `;\n"
+		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Relationship Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"referenceEditorPanel\" (localizedPanelLabel(\"Reference Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Reference Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"dynPaintScriptedPanelType\" (localizedPanelLabel(\"Paint Effects\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Paint Effects\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"scriptEditorPanel\" (localizedPanelLabel(\"Script Editor\")) `;\n"
+		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Script Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"profilerPanel\" (localizedPanelLabel(\"Profiler Tool\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Profiler Tool\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"motionMakerEditorPanel\" (localizedPanelLabel(\"MotionMaker Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"MotionMaker Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"contentBrowserPanel\" (localizedPanelLabel(\"Content Browser\")) `;\n"
+		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Content Browser\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"Stereo\" (localizedPanelLabel(\"Stereo\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Stereo\")) -mbv $menusOkayInPanels  $panelName;\n{ string $editorName = ($panelName+\"Editor\");\n            stereoCameraView -e \n                -camera \"|persp\" \n                -useInteractiveMode 0\n                -displayLights \"default\" \n                -displayAppearance \"wireframe\" \n                -activeOnly 0\n                -ignorePanZoom 0\n                -wireframeOnShaded 0\n                -headsUpDisplay 1\n                -holdOuts 1\n                -selectionHiliteDisplay 1\n                -useDefaultMaterial 0\n                -bufferMode \"double\" \n                -twoSidedLighting 1\n"
+		+ "                -backfaceCulling 0\n                -xray 0\n                -jointXray 0\n                -activeComponentsXray 0\n                -displayTextures 0\n                -smoothWireframe 0\n                -lineWidth 1\n                -textureAnisotropic 0\n                -textureHilight 1\n                -textureSampling 2\n                -textureDisplay \"modulate\" \n                -textureMaxSize 32768\n                -fogging 0\n                -fogSource \"fragment\" \n                -fogMode \"linear\" \n                -fogStart 0\n                -fogEnd 100\n                -fogDensity 0.1\n                -fogColor 0.5 0.5 0.5 1 \n                -depthOfFieldPreview 1\n                -maxConstantTransparency 1\n                -objectFilterShowInHUD 1\n                -isFiltered 0\n                -colorResolution 4 4 \n                -bumpResolution 4 4 \n                -textureCompression 0\n                -transparencyAlgorithm \"frontAndBackCull\" \n                -transpInShadows 0\n                -cullingOverride \"none\" \n"
+		+ "                -lowQualityLighting 0\n                -maximumNumHardwareLights 0\n                -occlusionCulling 0\n                -shadingModel 0\n                -useBaseRenderer 0\n                -useReducedRenderer 0\n                -smallObjectCulling 0\n                -smallObjectThreshold -1 \n                -interactiveDisableShadows 0\n                -interactiveBackFaceCull 0\n                -sortTransparent 1\n                -controllers 1\n                -nurbsCurves 1\n                -nurbsSurfaces 1\n                -polymeshes 1\n                -subdivSurfaces 1\n                -planes 1\n                -lights 1\n                -cameras 1\n                -controlVertices 1\n                -hulls 1\n                -grid 1\n                -imagePlane 1\n                -joints 1\n                -ikHandles 1\n                -deformers 1\n                -dynamics 1\n                -particleInstancers 1\n                -fluids 1\n                -hairSystems 1\n                -follicles 1\n                -nCloths 1\n"
+		+ "                -nParticles 1\n                -nRigids 1\n                -dynamicConstraints 1\n                -locators 1\n                -manipulators 1\n                -pluginShapes 1\n                -dimensions 1\n                -handles 1\n                -pivots 1\n                -textures 1\n                -strokes 1\n                -motionTrails 1\n                -clipGhosts 1\n                -bluePencil 1\n                -greasePencils 0\n                -shadows 0\n                -captureSequenceNumber -1\n                -width 0\n                -height 0\n                -sceneRenderFilter 0\n                -displayMode \"centerEye\" \n                -viewColor 0 0 0 1 \n                -useCustomBackground 1\n                $editorName;\n            stereoCameraView -e -viewSelected 0 $editorName;\n            stereoCameraView -e \n                -pluginObjects \"gpuCacheDisplayFilter\" 1 \n                $editorName; };\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\tif ($useSceneConfig) {\n"
+		+ "        string $configName = `getPanel -cwl (localizedPanelLabel(\"Current Layout\"))`;\n        if (\"\" != $configName) {\n\t\t\tpanelConfiguration -edit -label (localizedPanelLabel(\"Current Layout\")) \n\t\t\t\t-userCreated false\n\t\t\t\t-defaultImage \"vacantCell.xP:/\"\n\t\t\t\t-image \"\"\n\t\t\t\t-sc false\n\t\t\t\t-configString \"global string $gMainPane; paneLayout -e -cn \\\"single\\\" -ps 1 100 100 $gMainPane;\"\n\t\t\t\t-removeAllPanels\n\t\t\t\t-ap false\n\t\t\t\t\t(localizedPanelLabel(\"Persp View\")) \n\t\t\t\t\t\"modelPanel\"\n"
+		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 1\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1048\\n    -height 1043\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 1\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1048\\n    -height 1043\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
 		+ "\t\t\t\t$configName;\n\n            setNamedPanelLayout (localizedPanelLabel(\"Current Layout\"));\n        }\n\n        panelHistory -e -clear mainPanelHistory;\n        sceneUIReplacement -clear;\n\t}\n\n\ngrid -spacing 5 -size 12 -divisions 5 -displayAxes yes -displayGridLines yes -displayDivisionLines yes -displayPerspectiveLabels no -displayOrthographicLabels no -displayAxesBold yes -perspectiveLabelPosition axis -orthographicLabelPosition edge;\nviewManip -drawCompass 0 -compassAngle 0 -frontParameters \"\" -homeParameters \"\" -selectionLockParameters \"\";\n}\n");
 	setAttr ".st" 3;
 createNode script -n "sceneConfigurationScriptNode";
@@ -26653,399 +26648,6 @@ createNode unitConversion -n "unitConversion26";
 createNode unitConversion -n "unitConversion27";
 	rename -uid "4C821815-41C3-BE26-FAD7-209E39E3702D";
 	setAttr ".cf" 0.017453292519943295;
-createNode nodeGraphEditorInfo -n "MayaNodeEditorSavedTabsInfo";
-	rename -uid "94AFC79B-4E87-1508-B520-F4BFCBBE5F28";
-	setAttr -s 6 ".tgi";
-	setAttr ".tgi[0].tn" -type "string" "Untitled_2";
-	setAttr ".tgi[0].vl" -type "double2" -4001.5510675438727 -1598.4126348974867 ;
-	setAttr ".tgi[0].vh" -type "double2" 4630.9161219002317 465.87299736088625 ;
-	setAttr -s 74 ".tgi[0].ni";
-	setAttr ".tgi[0].ni[0].x" -537.14288330078125;
-	setAttr ".tgi[0].ni[0].y" -408.57144165039062;
-	setAttr ".tgi[0].ni[0].nvs" 18304;
-	setAttr ".tgi[0].ni[1].x" 548.5714111328125;
-	setAttr ".tgi[0].ni[1].y" -527.14288330078125;
-	setAttr ".tgi[0].ni[1].nvs" 18304;
-	setAttr ".tgi[0].ni[2].x" 962.85711669921875;
-	setAttr ".tgi[0].ni[2].y" -662.85711669921875;
-	setAttr ".tgi[0].ni[2].nvs" 18304;
-	setAttr ".tgi[0].ni[3].x" 971.4285888671875;
-	setAttr ".tgi[0].ni[3].y" -527.14288330078125;
-	setAttr ".tgi[0].ni[3].nvs" 18304;
-	setAttr ".tgi[0].ni[4].x" -210;
-	setAttr ".tgi[0].ni[4].y" -567.14288330078125;
-	setAttr ".tgi[0].ni[4].nvs" 18304;
-	setAttr ".tgi[0].ni[5].x" 385.71429443359375;
-	setAttr ".tgi[0].ni[5].y" -465.71429443359375;
-	setAttr ".tgi[0].ni[5].nvs" 18304;
-	setAttr ".tgi[0].ni[6].x" -161.42857360839844;
-	setAttr ".tgi[0].ni[6].y" -415.71429443359375;
-	setAttr ".tgi[0].ni[6].nvs" 18304;
-	setAttr ".tgi[0].ni[7].x" 524.28570556640625;
-	setAttr ".tgi[0].ni[7].y" -545.71429443359375;
-	setAttr ".tgi[0].ni[7].nvs" 18304;
-	setAttr ".tgi[0].ni[8].x" -65.714286804199219;
-	setAttr ".tgi[0].ni[8].y" -224.28572082519531;
-	setAttr ".tgi[0].ni[8].nvs" 18306;
-	setAttr ".tgi[0].ni[9].x" 45.714286804199219;
-	setAttr ".tgi[0].ni[9].y" -107.14286041259766;
-	setAttr ".tgi[0].ni[9].nvs" 18304;
-	setAttr ".tgi[0].ni[10].x" 45.714286804199219;
-	setAttr ".tgi[0].ni[10].y" 15.714285850524902;
-	setAttr ".tgi[0].ni[10].nvs" 18304;
-	setAttr ".tgi[0].ni[11].x" 271.42855834960938;
-	setAttr ".tgi[0].ni[11].y" -350;
-	setAttr ".tgi[0].ni[11].nvs" 18304;
-	setAttr ".tgi[0].ni[12].x" 335.71429443359375;
-	setAttr ".tgi[0].ni[12].y" -265.71429443359375;
-	setAttr ".tgi[0].ni[12].nvs" 18304;
-	setAttr ".tgi[0].ni[13].x" 761.4285888671875;
-	setAttr ".tgi[0].ni[13].y" -402.85714721679688;
-	setAttr ".tgi[0].ni[13].nvs" 18304;
-	setAttr ".tgi[0].ni[14].x" 212.85714721679688;
-	setAttr ".tgi[0].ni[14].y" -408.57144165039062;
-	setAttr ".tgi[0].ni[14].nvs" 18304;
-	setAttr ".tgi[0].ni[15].x" 268.57144165039062;
-	setAttr ".tgi[0].ni[15].y" -220;
-	setAttr ".tgi[0].ni[15].nvs" 18304;
-	setAttr ".tgi[0].ni[16].x" 270;
-	setAttr ".tgi[0].ni[16].y" -350;
-	setAttr ".tgi[0].ni[16].nvs" 18304;
-	setAttr ".tgi[0].ni[17].x" 958.5714111328125;
-	setAttr ".tgi[0].ni[17].y" -488.57144165039062;
-	setAttr ".tgi[0].ni[17].nvs" 18304;
-	setAttr ".tgi[0].ni[18].x" -164.28572082519531;
-	setAttr ".tgi[0].ni[18].y" -608.5714111328125;
-	setAttr ".tgi[0].ni[18].nvs" 18304;
-	setAttr ".tgi[0].ni[19].x" 368.57144165039062;
-	setAttr ".tgi[0].ni[19].y" 48.571430206298828;
-	setAttr ".tgi[0].ni[19].nvs" 18304;
-	setAttr ".tgi[0].ni[20].x" 58.571430206298828;
-	setAttr ".tgi[0].ni[20].y" -414.28570556640625;
-	setAttr ".tgi[0].ni[20].nvs" 18304;
-	setAttr ".tgi[0].ni[21].x" 958.5714111328125;
-	setAttr ".tgi[0].ni[21].y" -285.71429443359375;
-	setAttr ".tgi[0].ni[21].nvs" 18304;
-	setAttr ".tgi[0].ni[22].x" -210;
-	setAttr ".tgi[0].ni[22].y" -408.57144165039062;
-	setAttr ".tgi[0].ni[22].nvs" 18304;
-	setAttr ".tgi[0].ni[23].x" 335.71429443359375;
-	setAttr ".tgi[0].ni[23].y" -1041.4285888671875;
-	setAttr ".tgi[0].ni[23].nvs" 18304;
-	setAttr ".tgi[0].ni[24].x" 335.71429443359375;
-	setAttr ".tgi[0].ni[24].y" -367.14285278320312;
-	setAttr ".tgi[0].ni[24].nvs" 18306;
-	setAttr ".tgi[0].ni[25].x" 527.14288330078125;
-	setAttr ".tgi[0].ni[25].y" -561.4285888671875;
-	setAttr ".tgi[0].ni[25].nvs" 18304;
-	setAttr ".tgi[0].ni[26].x" -212.85714721679688;
-	setAttr ".tgi[0].ni[26].y" -525.71429443359375;
-	setAttr ".tgi[0].ni[26].nvs" 18304;
-	setAttr ".tgi[0].ni[27].x" 385.71429443359375;
-	setAttr ".tgi[0].ni[27].y" -364.28570556640625;
-	setAttr ".tgi[0].ni[27].nvs" 18304;
-	setAttr ".tgi[0].ni[28].x" 28.571428298950195;
-	setAttr ".tgi[0].ni[28].y" -230;
-	setAttr ".tgi[0].ni[28].nvs" 18306;
-	setAttr ".tgi[0].ni[29].x" 524.28570556640625;
-	setAttr ".tgi[0].ni[29].y" -647.14288330078125;
-	setAttr ".tgi[0].ni[29].nvs" 18304;
-	setAttr ".tgi[0].ni[30].x" 958.5714111328125;
-	setAttr ".tgi[0].ni[30].y" -387.14285278320312;
-	setAttr ".tgi[0].ni[30].nvs" 18304;
-	setAttr ".tgi[0].ni[31].x" 962.85711669921875;
-	setAttr ".tgi[0].ni[31].y" -320;
-	setAttr ".tgi[0].ni[31].nvs" 18304;
-	setAttr ".tgi[0].ni[32].x" -541.4285888671875;
-	setAttr ".tgi[0].ni[32].y" -270;
-	setAttr ".tgi[0].ni[32].nvs" 18304;
-	setAttr ".tgi[0].ni[33].x" 527.14288330078125;
-	setAttr ".tgi[0].ni[33].y" -345.71429443359375;
-	setAttr ".tgi[0].ni[33].nvs" 18304;
-	setAttr ".tgi[0].ni[34].x" 962.85711669921875;
-	setAttr ".tgi[0].ni[34].y" -421.42855834960938;
-	setAttr ".tgi[0].ni[34].nvs" 18304;
-	setAttr ".tgi[0].ni[35].x" 212.85714721679688;
-	setAttr ".tgi[0].ni[35].y" -588.5714111328125;
-	setAttr ".tgi[0].ni[35].nvs" 18304;
-	setAttr ".tgi[0].ni[36].x" 284.28570556640625;
-	setAttr ".tgi[0].ni[36].y" -415.71429443359375;
-	setAttr ".tgi[0].ni[36].nvs" 18304;
-	setAttr ".tgi[0].ni[37].x" 41.428569793701172;
-	setAttr ".tgi[0].ni[37].y" -414.28570556640625;
-	setAttr ".tgi[0].ni[37].nvs" 18304;
-	setAttr ".tgi[0].ni[38].x" -541.4285888671875;
-	setAttr ".tgi[0].ni[38].y" -521.4285888671875;
-	setAttr ".tgi[0].ni[38].nvs" 18304;
-	setAttr ".tgi[0].ni[39].x" 761.4285888671875;
-	setAttr ".tgi[0].ni[39].y" -837.14288330078125;
-	setAttr ".tgi[0].ni[39].nvs" 18304;
-	setAttr ".tgi[0].ni[40].x" -164.28572082519531;
-	setAttr ".tgi[0].ni[40].y" -851.4285888671875;
-	setAttr ".tgi[0].ni[40].nvs" 18304;
-	setAttr ".tgi[0].ni[41].x" 962.85711669921875;
-	setAttr ".tgi[0].ni[41].y" -522.85711669921875;
-	setAttr ".tgi[0].ni[41].nvs" 18304;
-	setAttr ".tgi[0].ni[42].x" 385.71429443359375;
-	setAttr ".tgi[0].ni[42].y" -364.28570556640625;
-	setAttr ".tgi[0].ni[42].nvs" 18304;
-	setAttr ".tgi[0].ni[43].x" 970;
-	setAttr ".tgi[0].ni[43].y" -392.85714721679688;
-	setAttr ".tgi[0].ni[43].nvs" 18304;
-	setAttr ".tgi[0].ni[44].x" -232.85714721679688;
-	setAttr ".tgi[0].ni[44].y" -730;
-	setAttr ".tgi[0].ni[44].nvs" 18304;
-	setAttr ".tgi[0].ni[45].x" 524.28570556640625;
-	setAttr ".tgi[0].ni[45].y" -387.14285278320312;
-	setAttr ".tgi[0].ni[45].nvs" 18304;
-	setAttr ".tgi[0].ni[46].x" 300;
-	setAttr ".tgi[0].ni[46].y" -415.71429443359375;
-	setAttr ".tgi[0].ni[46].nvs" 18304;
-	setAttr ".tgi[0].ni[47].x" 268.57144165039062;
-	setAttr ".tgi[0].ni[47].y" -350;
-	setAttr ".tgi[0].ni[47].nvs" 18304;
-	setAttr ".tgi[0].ni[48].x" 385.71429443359375;
-	setAttr ".tgi[0].ni[48].y" -364.28570556640625;
-	setAttr ".tgi[0].ni[48].nvs" 18304;
-	setAttr ".tgi[0].ni[49].x" 377.14285278320312;
-	setAttr ".tgi[0].ni[49].y" -41.428569793701172;
-	setAttr ".tgi[0].ni[49].nvs" 18304;
-	setAttr ".tgi[0].ni[50].x" -280;
-	setAttr ".tgi[0].ni[50].y" 207.14285278320312;
-	setAttr ".tgi[0].ni[50].nvs" 18306;
-	setAttr ".tgi[0].ni[51].x" -537.14288330078125;
-	setAttr ".tgi[0].ni[51].y" -307.14285278320312;
-	setAttr ".tgi[0].ni[51].nvs" 18304;
-	setAttr ".tgi[0].ni[52].x" 241.42857360839844;
-	setAttr ".tgi[0].ni[52].y" -472.85714721679688;
-	setAttr ".tgi[0].ni[52].nvs" 18306;
-	setAttr ".tgi[0].ni[53].x" -541.4285888671875;
-	setAttr ".tgi[0].ni[53].y" -371.42855834960938;
-	setAttr ".tgi[0].ni[53].nvs" 18304;
-	setAttr ".tgi[0].ni[54].x" -372.85714721679688;
-	setAttr ".tgi[0].ni[54].y" 212.85714721679688;
-	setAttr ".tgi[0].ni[54].nvs" 18306;
-	setAttr ".tgi[0].ni[55].x" 811.4285888671875;
-	setAttr ".tgi[0].ni[55].y" -231.42857360839844;
-	setAttr ".tgi[0].ni[55].nvs" 18304;
-	setAttr ".tgi[0].ni[56].x" 962.85711669921875;
-	setAttr ".tgi[0].ni[56].y" -167.14285278320312;
-	setAttr ".tgi[0].ni[56].nvs" 18304;
-	setAttr ".tgi[0].ni[57].x" 212.85714721679688;
-	setAttr ".tgi[0].ni[57].y" -335.71429443359375;
-	setAttr ".tgi[0].ni[57].nvs" 18304;
-	setAttr ".tgi[0].ni[58].x" 610;
-	setAttr ".tgi[0].ni[58].y" -415.71429443359375;
-	setAttr ".tgi[0].ni[58].nvs" 18304;
-	setAttr ".tgi[0].ni[59].x" 958.5714111328125;
-	setAttr ".tgi[0].ni[59].y" -647.14288330078125;
-	setAttr ".tgi[0].ni[59].nvs" 18304;
-	setAttr ".tgi[0].ni[60].x" 212.85714721679688;
-	setAttr ".tgi[0].ni[60].y" -570;
-	setAttr ".tgi[0].ni[60].nvs" 18304;
-	setAttr ".tgi[0].ni[61].x" 40;
-	setAttr ".tgi[0].ni[61].y" -414.28570556640625;
-	setAttr ".tgi[0].ni[61].nvs" 18304;
-	setAttr ".tgi[0].ni[62].x" 958.5714111328125;
-	setAttr ".tgi[0].ni[62].y" -184.28572082519531;
-	setAttr ".tgi[0].ni[62].nvs" 18304;
-	setAttr ".tgi[0].ni[63].x" 971.4285888671875;
-	setAttr ".tgi[0].ni[63].y" -755.71429443359375;
-	setAttr ".tgi[0].ni[63].nvs" 18304;
-	setAttr ".tgi[0].ni[64].x" -537.14288330078125;
-	setAttr ".tgi[0].ni[64].y" -510;
-	setAttr ".tgi[0].ni[64].nvs" 18304;
-	setAttr ".tgi[0].ni[65].x" 298.57144165039062;
-	setAttr ".tgi[0].ni[65].y" -415.71429443359375;
-	setAttr ".tgi[0].ni[65].nvs" 18304;
-	setAttr ".tgi[0].ni[66].x" 385.71429443359375;
-	setAttr ".tgi[0].ni[66].y" -465.71429443359375;
-	setAttr ".tgi[0].ni[66].nvs" 18304;
-	setAttr ".tgi[0].ni[67].x" 765.71429443359375;
-	setAttr ".tgi[0].ni[67].y" -130;
-	setAttr ".tgi[0].ni[67].nvs" 18304;
-	setAttr ".tgi[0].ni[68].x" 548.5714111328125;
-	setAttr ".tgi[0].ni[68].y" -755.71429443359375;
-	setAttr ".tgi[0].ni[68].nvs" 18304;
-	setAttr ".tgi[0].ni[69].x" -325.71429443359375;
-	setAttr ".tgi[0].ni[69].y" -482.85714721679688;
-	setAttr ".tgi[0].ni[69].nvs" 18304;
-	setAttr ".tgi[0].ni[70].x" 298.57144165039062;
-	setAttr ".tgi[0].ni[70].y" -350;
-	setAttr ".tgi[0].ni[70].nvs" 18304;
-	setAttr ".tgi[0].ni[71].x" -212.85714721679688;
-	setAttr ".tgi[0].ni[71].y" -310;
-	setAttr ".tgi[0].ni[71].nvs" 18304;
-	setAttr ".tgi[0].ni[72].x" 527.14288330078125;
-	setAttr ".tgi[0].ni[72].y" -662.85711669921875;
-	setAttr ".tgi[0].ni[72].nvs" 18304;
-	setAttr ".tgi[0].ni[73].x" 385.71429443359375;
-	setAttr ".tgi[0].ni[73].y" -465.71429443359375;
-	setAttr ".tgi[0].ni[73].nvs" 18304;
-	setAttr ".tgi[1].tn" -type "string" "Untitled_3";
-	setAttr ".tgi[1].vl" -type "double2" -309.80350575592348 -810.37139898693408 ;
-	setAttr ".tgi[1].vh" -type "double2" 783.08064995096061 -76.884514753461659 ;
-	setAttr -s 10 ".tgi[1].ni";
-	setAttr ".tgi[1].ni[0].x" -34.534107208251953;
-	setAttr ".tgi[1].ni[0].y" -753.3424072265625;
-	setAttr ".tgi[1].ni[0].nvs" 18306;
-	setAttr ".tgi[1].ni[1].x" 626.1904296875;
-	setAttr ".tgi[1].ni[1].y" 131.74603271484375;
-	setAttr ".tgi[1].ni[1].nvs" 18306;
-	setAttr ".tgi[1].ni[2].x" -11.111102104187012;
-	setAttr ".tgi[1].ni[2].y" 110.31745910644531;
-	setAttr ".tgi[1].ni[2].nvs" 18306;
-	setAttr ".tgi[1].ni[3].x" 322.93844604492188;
-	setAttr ".tgi[1].ni[3].y" 23.160057067871094;
-	setAttr ".tgi[1].ni[3].nvs" 18306;
-	setAttr ".tgi[1].ni[4].x" 738.987060546875;
-	setAttr ".tgi[1].ni[4].y" -1446.052978515625;
-	setAttr ".tgi[1].ni[4].nvs" 18306;
-	setAttr ".tgi[1].ni[5].x" 750.097412109375;
-	setAttr ".tgi[1].ni[5].y" -678.6070556640625;
-	setAttr ".tgi[1].ni[5].nvs" 18306;
-	setAttr ".tgi[1].ni[6].x" 305.71600341796875;
-	setAttr ".tgi[1].ni[6].y" -427.75759887695312;
-	setAttr ".tgi[1].ni[6].nvs" 18306;
-	setAttr ".tgi[1].ni[7].x" 856.3865966796875;
-	setAttr ".tgi[1].ni[7].y" -295.06353759765625;
-	setAttr ".tgi[1].ni[7].nvs" 18306;
-	setAttr ".tgi[1].ni[8].x" 268.89404296875;
-	setAttr ".tgi[1].ni[8].y" -1388.07177734375;
-	setAttr ".tgi[1].ni[8].nvs" 18306;
-	setAttr ".tgi[1].ni[9].x" 303.59912109375;
-	setAttr ".tgi[1].ni[9].y" -752.93060302734375;
-	setAttr ".tgi[1].ni[9].nvs" 18306;
-	setAttr ".tgi[2].tn" -type "string" "Untitled_4";
-	setAttr ".tgi[2].vl" -type "double2" -2235.1730713553593 -1510.1479558278211 ;
-	setAttr ".tgi[2].vh" -type "double2" 1891.4501412907434 1259.4264650690975 ;
-	setAttr -s 14 ".tgi[2].ni";
-	setAttr ".tgi[2].ni[0].x" 32.857143402099609;
-	setAttr ".tgi[2].ni[0].y" -47.142856597900391;
-	setAttr ".tgi[2].ni[0].nvs" 18304;
-	setAttr ".tgi[2].ni[1].x" -628.5714111328125;
-	setAttr ".tgi[2].ni[1].y" -150;
-	setAttr ".tgi[2].ni[1].nvs" 18304;
-	setAttr ".tgi[2].ni[2].x" 694.28570556640625;
-	setAttr ".tgi[2].ni[2].y" 278.57144165039062;
-	setAttr ".tgi[2].ni[2].nvs" 18304;
-	setAttr ".tgi[2].ni[3].x" -321.42855834960938;
-	setAttr ".tgi[2].ni[3].y" -48.571430206298828;
-	setAttr ".tgi[2].ni[3].nvs" 18304;
-	setAttr ".tgi[2].ni[4].x" 387.14285278320312;
-	setAttr ".tgi[2].ni[4].y" -74.285713195800781;
-	setAttr ".tgi[2].ni[4].nvs" 18304;
-	setAttr ".tgi[2].ni[5].x" -628.5714111328125;
-	setAttr ".tgi[2].ni[5].y" -48.571430206298828;
-	setAttr ".tgi[2].ni[5].nvs" 18304;
-	setAttr ".tgi[2].ni[6].x" 387.14285278320312;
-	setAttr ".tgi[2].ni[6].y" 328.57144165039062;
-	setAttr ".tgi[2].ni[6].nvs" 18304;
-	setAttr ".tgi[2].ni[7].x" 694.28570556640625;
-	setAttr ".tgi[2].ni[7].y" -25.714284896850586;
-	setAttr ".tgi[2].ni[7].nvs" 18304;
-	setAttr ".tgi[2].ni[8].x" -321.42855834960938;
-	setAttr ".tgi[2].ni[8].y" -264.28570556640625;
-	setAttr ".tgi[2].ni[8].nvs" 18304;
-	setAttr ".tgi[2].ni[9].x" -628.5714111328125;
-	setAttr ".tgi[2].ni[9].y" 52.857143402099609;
-	setAttr ".tgi[2].ni[9].nvs" 18304;
-	setAttr ".tgi[2].ni[10].x" 32.857143402099609;
-	setAttr ".tgi[2].ni[10].y" -148.57142639160156;
-	setAttr ".tgi[2].ni[10].nvs" 18304;
-	setAttr ".tgi[2].ni[11].x" -628.5714111328125;
-	setAttr ".tgi[2].ni[11].y" 211.42857360839844;
-	setAttr ".tgi[2].ni[11].nvs" 18304;
-	setAttr ".tgi[2].ni[12].x" -935.71429443359375;
-	setAttr ".tgi[2].ni[12].y" 44.285713195800781;
-	setAttr ".tgi[2].ni[12].nvs" 18304;
-	setAttr ".tgi[2].ni[13].x" -321.42855834960938;
-	setAttr ".tgi[2].ni[13].y" 52.857143402099609;
-	setAttr ".tgi[2].ni[13].nvs" 18304;
-	setAttr ".tgi[3].tn" -type "string" "Untitled_5";
-	setAttr ".tgi[3].vl" -type "double2" -1124.724973483927 -984.70414557555569 ;
-	setAttr ".tgi[3].vh" -type "double2" 1125.3021740381914 525.39680451943389 ;
-	setAttr -s 14 ".tgi[3].ni";
-	setAttr ".tgi[3].ni[0].x" 694.28570556640625;
-	setAttr ".tgi[3].ni[0].y" 15.714285850524902;
-	setAttr ".tgi[3].ni[0].nvs" 18304;
-	setAttr ".tgi[3].ni[1].x" -631.4285888671875;
-	setAttr ".tgi[3].ni[1].y" 24.285715103149414;
-	setAttr ".tgi[3].ni[1].nvs" 18304;
-	setAttr ".tgi[3].ni[2].x" 31.428571701049805;
-	setAttr ".tgi[3].ni[2].y" -2.8571429252624512;
-	setAttr ".tgi[3].ni[2].nvs" 18304;
-	setAttr ".tgi[3].ni[3].x" -324.28570556640625;
-	setAttr ".tgi[3].ni[3].y" 51.428569793701172;
-	setAttr ".tgi[3].ni[3].nvs" 18304;
-	setAttr ".tgi[3].ni[4].x" -739.557861328125;
-	setAttr ".tgi[3].ni[4].y" 308.45870971679688;
-	setAttr ".tgi[3].ni[4].nvs" 18304;
-	setAttr ".tgi[3].ni[5].x" 387.14285278320312;
-	setAttr ".tgi[3].ni[5].y" -32.857143402099609;
-	setAttr ".tgi[3].ni[5].nvs" 18304;
-	setAttr ".tgi[3].ni[6].x" -314.72006225585938;
-	setAttr ".tgi[3].ni[6].y" -35.075435638427734;
-	setAttr ".tgi[3].ni[6].nvs" 18304;
-	setAttr ".tgi[3].ni[7].x" -304.09152221679688;
-	setAttr ".tgi[3].ni[7].y" -278.51315307617188;
-	setAttr ".tgi[3].ni[7].nvs" 18304;
-	setAttr ".tgi[3].ni[8].x" 31.428571701049805;
-	setAttr ".tgi[3].ni[8].y" -104.28571319580078;
-	setAttr ".tgi[3].ni[8].nvs" 18304;
-	setAttr ".tgi[3].ni[9].x" 694.28570556640625;
-	setAttr ".tgi[3].ni[9].y" 278.57144165039062;
-	setAttr ".tgi[3].ni[9].nvs" 18304;
-	setAttr ".tgi[3].ni[10].x" 387.14285278320312;
-	setAttr ".tgi[3].ni[10].y" 328.57144165039062;
-	setAttr ".tgi[3].ni[10].nvs" 18304;
-	setAttr ".tgi[3].ni[11].x" -631.4285888671875;
-	setAttr ".tgi[3].ni[11].y" -178.57142639160156;
-	setAttr ".tgi[3].ni[11].nvs" 18304;
-	setAttr ".tgi[3].ni[12].x" -631.4285888671875;
-	setAttr ".tgi[3].ni[12].y" 125.71428680419922;
-	setAttr ".tgi[3].ni[12].nvs" 18304;
-	setAttr ".tgi[3].ni[13].x" -1110.75341796875;
-	setAttr ".tgi[3].ni[13].y" 52.262931823730469;
-	setAttr ".tgi[3].ni[13].nvs" 18304;
-	setAttr ".tgi[4].tn" -type "string" "Untitled_6";
-	setAttr ".tgi[4].vl" -type "double2" 2072.3427907062901 -1329.2057435055274 ;
-	setAttr ".tgi[4].vh" -type "double2" 4042.3667279451688 -7.0283543969107347 ;
-	setAttr -s 5 ".tgi[4].ni";
-	setAttr ".tgi[4].ni[0].x" 2367.6494140625;
-	setAttr ".tgi[4].ni[0].y" 26.794816970825195;
-	setAttr ".tgi[4].ni[0].nvs" 18306;
-	setAttr ".tgi[4].ni[1].x" 2825.71435546875;
-	setAttr ".tgi[4].ni[1].y" 1.4285714626312256;
-	setAttr ".tgi[4].ni[1].nvs" 18306;
-	setAttr ".tgi[4].ni[2].x" 3257.142822265625;
-	setAttr ".tgi[4].ni[2].y" -48.571430206298828;
-	setAttr ".tgi[4].ni[2].nvs" 18306;
-	setAttr ".tgi[4].ni[3].x" 3202.760009765625;
-	setAttr ".tgi[4].ni[3].y" -788.693603515625;
-	setAttr ".tgi[4].ni[3].nvs" 18306;
-	setAttr ".tgi[4].ni[4].x" 2814.28564453125;
-	setAttr ".tgi[4].ni[4].y" -454.28570556640625;
-	setAttr ".tgi[4].ni[4].nvs" 18306;
-	setAttr ".tgi[5].tn" -type "string" "Untitled_7";
-	setAttr ".tgi[5].vl" -type "double2" 2950.6318124697818 -1074.3541862428963 ;
-	setAttr ".tgi[5].vh" -type "double2" 4178.4800733756392 -250.28642892345326 ;
-	setAttr -s 5 ".tgi[5].ni";
-	setAttr ".tgi[5].ni[0].x" 2857.142822265625;
-	setAttr ".tgi[5].ni[0].y" -158.57142639160156;
-	setAttr ".tgi[5].ni[0].nvs" 18306;
-	setAttr ".tgi[5].ni[1].x" 3225.71435546875;
-	setAttr ".tgi[5].ni[1].y" -574.12689208984375;
-	setAttr ".tgi[5].ni[1].nvs" 18306;
-	setAttr ".tgi[5].ni[2].x" 3576.7060546875;
-	setAttr ".tgi[5].ni[2].y" -868.67205810546875;
-	setAttr ".tgi[5].ni[2].nvs" 18306;
-	setAttr ".tgi[5].ni[3].x" 3164.28564453125;
-	setAttr ".tgi[5].ni[3].y" -157.14285278320312;
-	setAttr ".tgi[5].ni[3].nvs" 18306;
-	setAttr ".tgi[5].ni[4].x" 3594.28564453125;
-	setAttr ".tgi[5].ni[4].y" -218.57142639160156;
-	setAttr ".tgi[5].ni[4].nvs" 18306;
 createNode skinCluster -n "skinCluster1";
 	rename -uid "8019B373-4D46-CCEB-63E5-2196103D886E";
 	setAttr -s 4995 ".wl";
@@ -27550,7 +27152,7 @@ createNode skinCluster -n "skinCluster1";
 		1 2 1
 		1 2 1
 		1 2 1;
-	setAttr ".wl[500:999].w"
+	setAttr ".wl[500:637].w"
 		1 2 1
 		1 2 1
 		1 2 1
@@ -27615,571 +27217,1213 @@ createNode skinCluster -n "skinCluster1";
 		1 2 1
 		1 2 1
 		1 2 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1;
-	setAttr ".wl[1000:1281].w"
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
+		6 10 0.348706136 11 0.63113386699999996 23 0.020060171000000002 
+		24 3.2067000000000003e-05 25 4.6000000000000002e-08 26 6.7712999999999994e-05
+		6 10 0.64017824499999987 11 0.28061507000000002 23 0.077247049999999998 
+		24 0.0016824780000000001 25 4.0110000000000001e-05 26 0.000237047
+		8 10 0.75962086200000001 11 0.19777155499999999 12 0.00068648299999999999 
+		14 0.0067284459999999999 23 0.034446588 24 0.000499655 25 1.1966e-05 
+		26 0.00023444500000000001
+		8 10 0.38687120400000002 11 0.42568733899999994 12 0.019602827999999999 
+		14 0.15923732800000001 23 0.0084941760000000009 24 6.2036e-05 25 
+		1.3340000000000001e-06 26 4.3754999999999997e-05
+		5 10 0.286465315 11 0.67162821000000006 23 0.041754924999999998 
+		24 0.000102877 26 4.8673e-05
+		7 10 0.56132942399999997 11 0.27896409700000002 14 1.0000000000000001e-09 
+		23 0.15593923600000001 24 0.0031993519999999999 25 0.00035098399999999999 
+		26 0.000216906
+		8 10 0.52223424299999988 11 0.025288452999999999 12 3e-09 14 
+		3.5999999999999998e-08 23 0.42384904499999998 24 0.021181886 25 0.0042534950000000004 
+		26 0.0031928389999999998
+		7 10 0.85185676799999988 11 0.00058608499999999997 14 6e-09 23 
+		0.14269701700000001 24 4.9832e-05 25 3.8340000000000001e-06 26 0.0048064580000000004
+		1 10 1
+		1 10 1
+		2 10 0.999878343 26 0.000121657
+		2 10 0.99971569000000005 26 0.00028431000000000002
+		3 10 0.98733363400000007 23 0.012506583 26 0.00015978300000000001
+		6 10 0.67632274999999997 11 0.000116703 23 0.27183544700000001 
+		24 0.0023235790000000001 25 0.000419858 26 0.048981663000000002
+		3 10 0.94823549200000001 23 0.029502095999999998 26 0.022262411999999999
+		8 10 0.58448680600000003 11 0.142836516 12 0.0049227769999999997 
+		14 0.26473270199999999 23 0.0029911880000000001 24 1.5557999999999999e-05 
+		25 3.1899999999999998e-07 26 1.4134000000000001e-05
+		8 10 0.90558769200000011 11 0.058992403999999998 12 0.00051864700000000001 
+		14 0.027410921000000001 23 0.007379783 24 6.6282e-05 25 1.536e-06 
+		26 4.2735000000000003e-05
+		10 10 0.53230151599999997 11 0.032333043999999998 12 0.00095478499999999999 
+		14 0.24389772100000001 15 2.255e-06 17 0.189656567 23 0.00084455399999999996 
+		24 5.0690000000000001e-06 25 1.09e-07 26 4.3800000000000004e-06
+		10 10 0.89934463099999995 11 0.022732147000000001 12 0.00031001899999999997 
+		14 0.047805873999999998 15 3.0499999999999999e-07 17 0.027479980000000001 
+		23 0.0022933110000000001 24 2.0102000000000002e-05 25 4.6400000000000003e-07 
+		26 1.3166999999999999e-05
+		12 10 0.94476594700000005 11 0.0041807559999999999 12 7.0976000000000006e-05 
+		14 0.013567127999999999 15 4.1000000000000003e-08 17 0.032699082999999997 
+		19 2.8113999999999999e-05 20 0.0043288850000000002 23 0.00035395499999999998 
+		24 3.0400000000000001e-06 25 7.0000000000000005e-08 26 2.0049999999999999e-06
+		12 10 0.62164441000000004 11 0.0095764749999999992 12 0.00027677000000000002 
+		14 0.071586398999999995 15 2.8599999999999999e-07 17 0.26143024300000001 
+		19 0.0082095459999999999 20 0.027002236999999998 23 0.00027048399999999998 
+		24 1.7269999999999999e-06 25 3.7e-08 26 1.3859999999999999e-06
+		12 10 0.54434937000000005 11 0.0017556410000000001 12 5.0008e-05 
+		14 0.013314418999999999 15 3.5000000000000002e-08 17 0.19868601899999999 
+		19 0.0034730249999999998 20 0.23831859 23 5.2290000000000002e-05 24 
+		3.3799999999999998e-07 25 6.9999999999999998e-09 26 2.5800000000000001e-07
+		12 10 0.89228612399999985 11 0.00099985599999999992 12 2.0491000000000001e-05 
+		14 0.0045365400000000004 15 6e-09 17 0.041413128 19 0.00039151399999999998 
+		20 0.060283747999999998 23 6.7644999999999994e-05 24 5.6100000000000001e-07 
+		25 1.2e-08 26 3.7500000000000001e-07
+		10 10 0.91028851999999993 11 9.1743999999999994e-05 12 2.1739999999999999e-06 
+		14 0.00052351899999999996 17 0.0065848909999999998 19 1.6861e-05 20 
+		0.082487380999999999 23 4.8470000000000003e-06 24 3.7e-08 26 2.6000000000000001e-08
+		9 10 0.72492354899999989 11 6.5522e-05 12 1.9190000000000002e-06 
+		14 0.00050317799999999996 17 0.0081859289999999998 20 0.26631822100000002 
+		23 1.666e-06 24 1e-08 26 6e-09
+		1 10 1
+		1 10 1
+		7 10 0.30993575200000001 11 0.0027556519999999999 14 2.0000000000000001e-09 
+		23 0.5987907779999998 24 0.059229964000000003 25 0.011164953 26 0.018122899000000001
+		6 10 0.329527564 11 0.00014135800000000001 23 0.610545173 24 
+		0.03870527 25 0.010507084 26 0.010573551
+		2 10 0.83651957900000007 26 0.16348042099999999
+		2 10 0.94273246099999997 26 0.057267538999999999
+		6 10 0.30612273299999998 11 0.00078395199999999998 23 0.62456256399999999 
+		24 0.048141468 25 0.010420768 26 0.0099685150000000007
+		8 10 0.23801222399999999 11 0.034385014999999998 12 1.0000000000000001e-09 
+		14 1.2e-08 23 0.43701736000000002 24 0.26045394100000002 25 0.024776919000000001 
+		26 0.0053545279999999999
+		7 10 0.124893621 11 0.0025334350000000001 14 1.0000000000000001e-09 
+		23 0.498577251 24 0.32133702800000002 25 0.038854017999999997 26 
+		0.013804646
+		6 10 0.092577770000000004 11 0.00015517300000000001 23 0.67825687800000001 
+		24 0.15156451500000001 25 0.039424439999999998 26 0.038021223999999999
+		6 10 0.105120198 11 0.00073435799999999995 23 0.64561650100000001 
+		24 0.191648189 25 0.033797237000000001 26 0.023083517000000001
+		2 10 0.923734693 26 0.076265307000000004
+		2 10 0.93619361800000001 26 0.063806381999999995
+		2 10 0.96619865599999999 26 0.033801343999999997
+		1 10 1
+		10 10 0.93859883200000016 11 2.6973000000000001e-05 12 6.3300000000000002e-07 
+		14 0.000165656 17 0.002088959 19 4.3440000000000003e-06 20 0.059112906 
+		23 1.6759999999999999e-06 24 8.9999999999999995e-09 26 1.2e-08
+		8 10 0.87415694999999993 11 1.8619999999999999e-06 12 5.2999999999999998e-08 
+		14 1.383e-05 17 0.00022001799999999999 19 4.3000000000000001e-08 20 
+		0.12560719100000001 23 5.2999999999999998e-08
+		7 10 0.064305963999999993 11 0.0023805050000000002 14 1.0000000000000001e-09 
+		23 0.25818533900000001 24 0.55619941900000003 25 0.108892948 26 0.010035824
+		6 10 0.046359393999999998 11 0.00047114500000000002 23 0.27221378899999998 
+		24 0.535126993 25 0.13153478599999999 26 0.014293893
+		6 10 0.039775169999999999 11 0.00035252999999999999 23 0.25090188699999999 
+		24 0.58964338299999997 25 0.100762383 26 0.018564647
+		7 10 0.105745541 11 0.012391714999999999 14 4.0000000000000002e-09 
+		23 0.23370250400000001 24 0.58998962199999994 25 0.052670011000000003 
+		26 0.0055006029999999997
+		5 10 0.27264077399999997 11 0.68150106399999999 23 0.045754340999999997 
+		24 4.5043000000000002e-05 26 5.8777999999999999e-05
+		6 10 0.54155768399999993 11 0.27437411900000003 23 0.18030813400000001 
+		24 0.0030094269999999998 25 0.00042024899999999998 26 0.00033038700000000002
+		7 10 0.258907791 11 0.041823199999999998 14 5.0000000000000001e-09 
+		23 0.48156442500000013 24 0.18203851600000001 25 0.027804096 26 0.0078619669999999992
+		7 10 0.098489312999999995 11 0.012058433 14 1.0000000000000001e-09 
+		23 0.23045075100000001 24 0.61005197 25 0.042358305999999998 26 0.0065912260000000004
+		8 10 0.32522169899999998 11 0.39455088900000007 12 0.012549252 
+		14 0.25695575599999998 23 0.010626897999999999 24 1.5e-06 25 6.9999999999999998e-09 
+		26 9.3999000000000006e-05
+		8 10 0.70736207200000012 11 0.166559297 12 0.0025203999999999999 
+		14 0.067713233999999997 23 0.055098548999999997 24 1.1456e-05 25 
+		4.3999999999999997e-08 26 0.00073494800000000002
+		6 10 0.69421899399999998 11 0.22378123799999999 23 0.081373130000000002 
+		24 3.8795999999999999e-05 25 1.4999999999999999e-07 26 0.00058769200000000001
+		5 10 0.38209806299999999 11 0.58662824800000002 23 0.031104315 
+		24 5.801e-06 26 0.000163573
+		5 10 0.31650199099999998 11 0.64069322400000006 23 0.042673906999999997 
+		24 1.683e-05 26 0.000114048
+		6 10 0.58712323300000002 11 0.271850916 23 0.13853653799999999 
+		24 0.0018738170000000001 25 0.00013371699999999999 26 0.000481779
+		6 10 0.99722148099999985 11 0.000100642 23 0.001718757 24 
+		0.00077384700000000003 25 0.000118602 26 6.6670999999999999e-05
+		6 10 0.7941528619999999 11 0.0092220140000000006 23 0.119868606 
+		24 0.063931256000000006 25 0.0086190079999999992 26 0.0042062540000000004
+		7 10 0.39119981600000014 11 0.036130096 14 1.0000000000000001e-09 
+		23 0.34225359500000002 24 0.19755397699999999 25 0.023773135000000001 
+		26 0.0090893799999999993
+		2 10 0.95846696399999998 26 0.041533036000000002
+		2 10 0.99998673400000004 26 1.3266e-05
+		2 10 0.99957758600000002 26 0.00042241400000000003
+		2 10 0.96049030899999999 26 0.039509691
+		9 10 0.96417955299999991 11 0.0088681939999999994 12 0.000137775 
+		14 0.021051462999999999 17 0.003799284 23 0.001937476 24 2.6199999999999999e-07 
+		25 1.0000000000000001e-09 26 2.5992000000000001e-05
+		7 10 0.45880049599999989 11 0.105525193 12 0.0027594260000000002 
+		14 0.429176681 23 0.0036998159999999999 24 2.8099999999999999e-07 26 
+		3.8107e-05
+		1 10 1
+		8 10 0.60932119100000004 11 0.0031545589999999999 12 8.0448e-05 
+		14 0.055115481000000001 17 0.33221772100000002 23 0.00010945199999999999 
+		24 2.9999999999999997e-08 26 1.1179999999999999e-06
+		9 10 0.87822889999999998 11 0.0043085160000000001 12 8.5772999999999993e-05 
+		14 0.027953170999999999 15 7.4000000000000001e-08 17 0.088710347999999994 
+		23 0.00070380699999999998 24 1.2599999999999999e-07 26 9.285e-06
+		10 10 0.86546457599999993 11 0.015585818 12 0.00029524899999999998 
+		14 0.066510585999999997 15 3.72e-07 17 0.049154807000000002 23 0.0029488359999999998 
+		24 5.2900000000000004e-07 25 2.0000000000000001e-09 26 3.9224999999999998e-05
+		10 10 0.43694468599999997 11 0.022723711000000001 12 0.00057425300000000005 
+		14 0.29460684999999998 15 2.5437000000000001e-05 17 0.24407358600000001 
+		23 0.0010395840000000001 24 4.3799999999999998e-07 25 6.9999999999999998e-09 
+		26 1.1447999999999999e-05
+		1 10 1
+		1 10 1
+		9 10 0.63705220200000012 11 1.9720000000000001e-05 12 4.9399999999999995e-07 
+		14 0.00029598800000000001 17 0.0065169169999999997 19 1.1990000000000001e-06 
+		20 0.35611246800000002 23 1.006e-06 26 6e-09
+		2 10 0.93638957899999986 11 3.3676000000000001e-05;
+	setAttr ".wl[637:727].w"
+		8 12 7.2399999999999997e-07 14 0.000300508 17 0.00374859 19 
+		7.8800000000000002e-07 20 0.059521782000000002 23 4.2989999999999998e-06 
+		24 1.0000000000000001e-09 26 5.2999999999999998e-08
+		11 10 0.90322219799999992 11 0.00014249600000000001 12 3.0149999999999999e-06 
+		14 0.0012241579999999999 15 1.0000000000000001e-09 17 0.013768713 19 
+		2.1339999999999998e-06 20 0.081617661999999994 23 1.9372e-05 24 4.0000000000000002e-09 
+		26 2.4699999999999998e-07
+		10 10 0.60787603600000018 11 6.7546999999999996e-05 12 1.6920000000000001e-06 
+		14 0.001020052 17 0.022493651 19 4.0570000000000003e-06 20 0.36853349099999999 
+		23 3.4520000000000002e-06 24 1.0000000000000001e-09 26 2.0999999999999999e-08
+		10 10 0.94058808599999977 11 1.6787999999999999e-05 12 3.7500000000000001e-07 
+		14 0.00012953199999999999 17 0.0016205429999999999 19 1.3999999999999999e-06 
+		20 0.057641586000000002 23 1.669e-06 24 3e-09 26 1.7999999999999999e-08
+		8 10 0.81315566500000014 11 6.5600000000000005e-07 12 1.6000000000000001e-08 
+		14 4.1119999999999998e-06 17 5.7138000000000001e-05 19 8.6000000000000002e-08 
+		20 0.18678229800000001 23 2.9000000000000002e-08
+		2 10 0.99999013800000003 26 9.8619999999999998e-06
+		2 10 0.99984846100000002 26 0.00015153899999999999
+		1 10 1
+		6 10 0.63761231699999998 11 0.0015377660000000001 23 0.21827566700000001 
+		24 0.114171752 25 0.016075206000000002 26 0.012327292
+		7 6 6.5208000000000003e-05 10 0.96226947200000001 11 0.000172516 
+		23 0.022343813000000001 24 0.012214928999999999 25 0.001695109 26 
+		0.0012389530000000001
+		2 10 0.97380146300000003 26 0.026198537000000001
+		7 6 0.000765692 10 0.4906572540000001 11 0.00051023300000000002 
+		23 0.387098461 24 0.089732291000000006 25 0.015988578999999999 26 
+		0.015247490000000001
+		6 10 0.13147061900000001 11 0.00046493199999999999 23 0.56375592200000002 
+		24 0.22298203799999999 25 0.038808708999999997 26 0.042517779999999998
+		6 10 0.234035733 11 0.0030314159999999999 23 0.39747188600000005 
+		24 0.29787355599999998 25 0.039808584000000001 26 0.027778825
+		2 10 0.99999994299999995 26 5.7000000000000001e-08
+		1 10 1
+		11 10 0.88360716000000006 11 0.0012248140000000001 12 2.5054000000000001e-05 
+		14 0.0090635569999999999 15 1.9000000000000001e-08 17 0.064934855999999999 
+		19 8.4740000000000005e-06 20 0.040948140000000001 23 0.000185475 24 
+		3.5000000000000002e-08 26 2.4159999999999998e-06
+		11 10 0.50189671299999994 11 0.00081677200000000001 12 2.0441999999999998e-05 
+		14 0.011869494 15 3e-09 17 0.24212193900000001 19 0.00012378700000000001 
+		20 0.243106562 23 4.3776999999999998e-05 24 2.7999999999999999e-08 26 
+		4.8299999999999997e-07
+		2 10 0.97689404199999996 26 0.023105957999999999
+		6 10 0.054250504999999997 11 0.00092841600000000005 23 0.26522171999999999 
+		24 0.56720892299999992 25 0.090297999000000004 26 0.022092436999999999
+		6 10 0.070067235000000005 11 0.002197517 23 0.25447272999999998 
+		24 0.58275338499999996 25 0.070928303999999998 26 0.019580829000000001
+		6 10 0.094479326000000002 11 0.0082450449999999995 23 0.204274874 
+		24 0.63996560400000002 25 0.043182629 26 0.0098525220000000007
+		6 10 0.033512489999999999 11 0.0015570549999999999 23 0.12291764600000001 
+		24 0.53295421300000001 25 0.30214365100000001 26 0.0069149449999999996
+		6 10 0.022879404999999998 11 0.00048902799999999997 23 0.11914340900000001 
+		24 0.31926677199999998 25 0.53128552700000009 26 0.0069358589999999999
+		6 10 0.0044878139999999997 11 0.00022424000000000001 23 0.016315178 
+		24 0.070501124999999998 25 0.90757167599999999 26 0.000899967
+		6 10 0.0016793750000000001 11 3.5012999999999998e-05 23 0.0088302199999999997 
+		24 0.023475533 25 0.96545831999999998 26 0.00052153900000000001
+		1 25 1
+		1 25 1
+		1 25 1
+		1 25 1
+		6 10 0.051811345000000002 11 0.0041130919999999996 23 0.130398337 
+		24 0.54510773400000001 25 0.26111050099999999 26 0.0074589909999999999
+		7 10 0.055159199999999999 11 0.0059158079999999998 14 1.0000000000000001e-09 
+		23 0.133293508 24 0.68115302300000002 25 0.119341116 26 0.0051373440000000003
+		6 10 0.010206896999999999 11 0.00077648599999999995 23 0.026888136 
+		24 0.107350338 25 0.85319182199999999 26 0.0015863209999999999
+		6 10 0.0087495400000000001 11 0.00088629500000000005 23 0.021507921999999999 
+		24 0.105935077 25 0.86201229800000001 26 0.00090886799999999996
+		5 10 5.5499999999999998e-07 23 7.8599999999999997e-07 24 6.8850000000000001e-06 
+		25 0.99999105700000002 26 7.1699999999999997e-07
+		1 25 1
+		1 25 1
+		1 25 1
+		7 10 0.052299454000000002 11 0.0052853860000000004 14 1.0000000000000001e-09 
+		23 0.12859411200000001 24 0.70955658300000002 25 0.099781116000000003 
+		26 0.0044833479999999998
+		6 10 0.0063068990000000004 11 0.00061507800000000002 23 0.015889961000000001 
+		24 0.086631192999999995 25 0.88996304599999998 26 0.00059382300000000005
+		1 25 1
+		1 25 1
+		6 10 0.015514899 11 0.00017502800000000001 23 0.093859829000000006 
+		24 0.22165991700000001 25 0.66225675299999998 26 0.0065335740000000003
+		6 10 0.001531113 11 2.4175000000000001e-05 23 0.0086622450000000007 
+		24 0.020773949 25 0.96840356999999999 26 0.00060494800000000001
+		1 25 1
+		1 25 1
+		6 10 0.026541293000000001 11 0.00066872600000000002 23 0.12146609999999999 
+		24 0.29490650299999999 25 0.54694015900000004 26 0.0094772190000000003
+		6 10 0.002438567 11 7.9177000000000004e-05 23 0.010235274000000001 
+		24 0.026240705999999999 25 0.96022360899999992 26 0.00078266700000000002
+		1 25 1
+		1 25 1
+		6 10 0.040529975000000003 11 0.00177461 23 0.13906175300000001 
+		24 0.39380927500000001 25 0.41459728300000004 26 0.010227104000000001
+		6 10 0.0089172299999999999 11 0.00045552599999999999 23 0.028900621000000001 
+		24 0.088251022999999998 25 0.87142649800000005 26 0.0020491020000000001
+		1 25 1
+		1 25 1
+		1 25 1
+		8 10 0.20950935600000001 11 0.180366413 12 0.004761258 14 
+		0.60311447600000001 23 0.002222735 24 1.3995999999999999e-05 25 2.9499999999999998e-07 
+		26 1.1471000000000001e-05
+		8 10 0.10175643700000001 11 0.16082713800000001 12 0.000230576 
+		14 0.73685886899999997 23 0.000324199 24 5.4799999999999998e-07 25 
+		1.0999999999999999e-08 26 2.2220000000000001e-06
+		8 10 0.26524743699999997 11 0.47573273699999996 12 0.020749224 
+		14 0.235000862 23 0.0032391970000000001 24 8.619e-06 25 1.73e-07 
+		26 2.1750999999999999e-05
+		10 10 0.023068887 11 0.012008937000000001 12 0.00026070200000000003 
+		14 0.26289082800000002 15 0.67690227600000008 16 0.022773615000000001 
+		23 0.00014066400000000001 24 7.2500000000000005e-07 25 1.4999999999999999e-08 
+		26 0.0019533509999999999
+		10 10 0.010047482 11 0.0071580070000000001 12 0.000111599 14 
+		0.22788662400000001 15 0.75052872999999998 16 0.0038585 23 7.9427999999999999e-05 
+		24 2.1199999999999999e-07 25 4.0000000000000002e-09 26 0.00032941399999999999
+		9 10 0.041376693999999999 11 0.040009180999999998 12 0.00043908899999999998 
+		14 0.73989238999999996 15 0.17795303100000001 23 0.00032641000000000001 
+		24 8.1299999999999999e-07 25 1.6000000000000001e-08 26 2.3760000000000002e-06
+		9 10 0.070859342000000006 11 0.046145031000000003 12 0.001046202 
+		14 0.64936780099999991 15 0.232045578 23 0.00053015899999999999 24 
+		3e-06 25 6.2999999999999995e-08 26 2.824e-06
+		10 10 0.0065459869999999996 11 0.0030719440000000001 12 6.5182e-05 
+		14 0.090043317999999997 15 0.69359960099999995 16 0.20038381499999999 
+		23 3.7545000000000001e-05 24 1.7100000000000001e-07 25 3e-09 26 0.0062524340000000003
+		10 10 0.0032985380000000002 11 0.0018792850000000001 12 3.4094999999999998e-05 
+		14 0.077858574999999999 15 0.77122718099999998 16 0.14380182499999999 
+		23 2.4964999999999999e-05 24 5.9999999999999995e-08 25 1.0000000000000001e-09 
+		26 0.0018754749999999999
+		9 10 0.00075649599999999995 11 0.00035229199999999998 12 7.5900000000000002e-06 
+		14 0.01146176 15 0.136080116 16 0.84950928599999997 23 4.3830000000000002e-06 
+		24 1.9000000000000001e-08 26 0.001828058
+		9 10 9.7887000000000007e-05 11 5.1208999999999997e-05 12 9.6200000000000006e-07 
+		14 0.0028530460000000001 15 0.040401777 16 0.95636443599999998 23 
+		7.7499999999999999e-07 24 1.0000000000000001e-09 26 0.00022990700000000001
+		9 10 0.00014937199999999999 11 6.6499000000000001e-05 12 1.432e-06 
+		14 0.0022180640000000001 15 0.026384752000000001 16 0.96904658300000002 
+		23 8.2999999999999999e-07 24 3e-09 26 0.0021324650000000001
+		8 10 2.5853000000000001e-05 11 1.0762e-05 12 2.2399999999999999e-07 
+		14 0.00044047299999999998 15 0.0059458870000000004 16 0.99178372400000003 
+		23 1.42e-07 26 0.0017929350000000001
+		9 10 6.0270999999999999e-05 11 2.0030999999999998e-05 12 4.3500000000000002e-07 
+		14 0.00075165300000000002 15 0.0090688149999999992 16 0.98487008200000004 
+		23 2.53e-07 24 1.0000000000000001e-09 26 0.0052284590000000004
+		1 16 1
+		1 16 1
+		1 16 1
+		8 10 0.128276473 11 0.147268334 12 0.0026963460000000001 14 
+		0.71914008699999998 23 0.0025953859999999999 24 4.2199999999999999e-07 25 
+		3e-09 26 2.2949e-05
+		9 10 0.010482109 11 0.0064409819999999996 12 0.000113035 14 
+		0.29090097300000001 15 0.68524852599999997 16 0.0066758310000000001 23 
+		0.000110176 24 4.4999999999999999e-08 26 2.8323e-05
+		9 10 0.043841392999999999 11 0.033224512999999997 12 0.00058971499999999999 
+		14 0.79066835099999999 15 0.131093287 23 0.000577452 24 1.4999999999999999e-07 
+		25 2.0000000000000001e-09 26 5.1370000000000001e-06
+		9 10 0.0041466230000000003 11 0.001959878 12 3.5510999999999999e-05 
+		14 0.106645011 15 0.68401412800000005 16 0.202982099 23 3.3689999999999998e-05 
+		24 2.1999999999999998e-08 26 0.000183038
+		9 10 0.00061207299999999998 11 0.00030002799999999998 12 5.4190000000000001e-06 
+		14 0.019497691000000001 15 0.19413187200000001 16 0.78544761399999996 
+		23 5.2619999999999998e-06 24 2.0000000000000001e-09 26 3.8999999999999998e-08
+		1 16 1
+		1 16 1
+		1 16 1
+		8 10 0.20874759100000001 11 0.072588844 12 0.00153465 14 0.71537281499999994 
+		23 0.0017391730000000001 24 2.0599999999999999e-07 25 1.0000000000000001e-09 
+		26 1.6719999999999999e-05
+		9 10 0.080118071999999999 11 0.025457271 12 0.00050576099999999997 
+		14 0.70909732599999997 15 0.18427191700000001 23 0.00054446500000000005 
+		24 1.18e-07 25 1.0000000000000001e-09 26 5.0690000000000001e-06
+		9 10 0.024065613999999999 11 0.0070440249999999998 12 0.000135661 
+		14 0.328874685 15 0.62806714299999999 16 0.011667985000000001 23 
+		0.00014131699999999999 24 4.9000000000000002e-08 26 3.5209999999999998e-06
+		9 10 0.0062851879999999997 11 0.0018743360000000001 12 3.5438999999999997e-05 
+		14 0.118358519 15 0.7203135730000001 16 0.153096442 23 3.6189999999999997e-05 
+		24 1.4999999999999999e-08 26 2.9799999999999999e-07
+		9 10 0.0010619959999999999 11 0.000349718 12 6.494e-06 14 
+		0.029338224999999999 15 0.26988157000000002 16 0.69935534899999996 23 
+		6.6139999999999997e-06 24 2.0000000000000001e-09 26 3.2000000000000002e-08
+		1 16 1
+		1 16 1
+		1 16 1
+		9 10 0.21851114299999999 11 0.011472319999999999 12 0.00024424700000000001 
+		14 0.76892329599999998 15 0.00023009899999999999 17 0.00033190299999999998 
+		23 0.000284219 24 3.4e-08 26 2.7389999999999999e-06
+		10 10 0.029973037000000001 11 0.0044560540000000001 12 8.8071000000000004e-05 
+		14 0.3161272 15 0.61525974700000008 16 0.034008905999999998 23 8.5736999999999996e-05 
+		24 7.9000000000000006e-08 25 1.0000000000000001e-09 26 1.1680000000000001e-06
+		8 10 0.089962351999999995 11 0.0089469979999999994 12 0.00018131199999999999 
+		14 0.69616519700000001 15 0.204553297 23 0.000189035 24 1.23e-07 
+		25 2.0000000000000001e-09;
+	setAttr ".wl[727:799].w"
+		1 26 1.6840000000000001e-06
+		9 10 0.0072667399999999998 11 0.001302215 12 2.5191e-05 14 
+		0.110711977 15 0.68320364799999989 16 0.19746521 23 2.48e-05 24 1.9000000000000001e-08 
+		26 1.9999999999999999e-07
+		9 10 0.00092272299999999997 11 0.000210707 12 3.9600000000000002e-06 
+		14 0.022532382 15 0.22506255 16 0.75126359300000001 23 4.0709999999999996e-06 
+		24 1.0000000000000001e-09 26 1.3000000000000001e-08
+		1 16 1
+		1 16 1
+		1 16 1
+		10 10 0.028053642 11 0.0031871220000000001 12 6.4417000000000003e-05 
+		14 0.268605276 15 0.674875899 16 0.025164162 23 4.8748999999999997e-05 
+		24 1.3799999999999999e-07 25 2.0000000000000001e-09 26 5.9299999999999998e-07
+		9 10 0.097499197999999995 11 0.0062642110000000004 12 0.00012155900000000001 
+		14 0.66119381799999999 15 0.234826276 23 9.4034000000000001e-05 24 
+		2.7700000000000001e-07 25 5.0000000000000001e-09 26 6.2200000000000004e-07
+		9 10 0.0074052240000000002 11 0.0010709910000000001 12 2.1430999999999999e-05 
+		14 0.091803227000000001 15 0.66142614799999999 16 0.23825534200000001 
+		23 1.7478000000000001e-05 24 3.7e-08 26 1.2200000000000001e-07
+		8 10 0.000283837 11 4.6555999999999999e-05 12 8.8999999999999995e-07 
+		14 0.0054267320000000001 15 0.071694683999999995 16 0.92254643999999997 
+		23 8.5700000000000001e-07 26 4.0000000000000002e-09
+		8 10 2.3646999999999999e-05 11 4.7060000000000003e-06 12 9.6999999999999995e-08 
+		14 0.00033623099999999999 15 0.004025809 16 0.99480522000000005 23 
+		7.0000000000000005e-08 26 0.00080422000000000002
+		1 16 1
+		1 16 1
+		10 10 0.029964059000000001 11 0.0050197760000000001 12 0.000105816 
+		14 0.26278925400000003 15 0.69002778000000009 16 0.012027736000000001 
+		23 6.3388999999999999e-05 24 3.0800000000000001e-07 25 6e-09 26 1.8759999999999999e-06
+		9 10 0.10257408799999999 11 0.01258798 12 0.00024593299999999999 
+		14 0.69849956999999996 15 0.18593941899999999 23 0.00015152500000000001 
+		24 7.5700000000000002e-07 25 1.4999999999999999e-08 26 7.1299999999999999e-07
+		10 10 0.0084240870000000002 11 0.0015981840000000001 12 3.3859999999999998e-05 
+		14 0.085317813000000006 15 0.66528171999999997 16 0.23849373700000001 
+		23 2.1200999999999999e-05 24 9.0999999999999994e-08 25 1.0000000000000001e-09 
+		26 0.00082930600000000003
+		9 10 0.00013830900000000001 11 2.9992e-05 12 6.3900000000000004e-07 
+		14 0.0015417639999999999 15 0.01602174 16 0.98219215000000004 23 
+		3.9799999999999999e-07 24 1.0000000000000001e-09 26 7.5006999999999995e-05
+		8 10 4.7929000000000001e-05 11 1.433e-05 12 3.1100000000000002e-07 
+		14 0.00057691600000000002 15 0.0057285349999999999 16 0.99318851900000005 
+		23 1.8300000000000001e-07 26 0.000443277
+		8 10 4.673e-06 11 1.322e-06 12 2.7999999999999999e-08 14 5.3763e-05 
+		15 0.00055265499999999999 16 0.99906514300000004 23 1.6000000000000001e-08 
+		26 0.00032239999999999998
+		1 16 1
+		10 10 0.34848035399999999 11 0.018759636 12 0.000174742 14 
+		0.63185749800000002 15 0.00022845299999999999 17 0.000318184 23 0.00017971900000000001 
+		24 6.2600000000000002e-07 25 1.2e-08 26 7.7599999999999996e-07
+		8 10 0.30333248299999999 11 0.087667512000000003 12 0.0021272299999999999 
+		14 0.60563712999999997 23 0.0012230730000000001 24 6.5429999999999999e-06 
+		25 1.35e-07 26 5.8939999999999998e-06
+		10 10 0.030840092999999999 11 0.0093276499999999998 12 0.00021025699999999999 
+		14 0.27843065900000002 15 0.64796837299999999 16 0.031343836999999999 
+		23 0.00011607699999999999 24 6.1900000000000002e-07 25 1.2e-08 26 
+		0.0017624229999999999
+		9 10 0.095247248000000007 11 0.028741223 12 0.00066722199999999998 
+		14 0.678435397 15 0.19653859400000001 23 0.00036646200000000002 24 
+		2.0200000000000001e-06 25 4.1999999999999999e-08 26 1.792e-06
+		10 10 0.009375553 11 0.002892108 12 6.3571999999999994e-05 14 
+		0.099098058000000003 15 0.63547300400000006 16 0.24705160600000001 23 
+		3.6204000000000001e-05 24 1.79e-07 25 3e-09 26 0.0060097129999999999
+		9 10 0.001291197 11 0.000428293 12 9.4089999999999992e-06 14 
+		0.015379425 15 0.13928221099999999 16 0.84087392700000008 23 5.3750000000000002e-06 
+		24 2.6000000000000001e-08 26 0.0027301370000000001
+		9 10 0.00031535999999999999 11 0.000107119 12 2.3460000000000001e-06 
+		14 0.0038420110000000002 15 0.03653675 16 0.956287051 23 1.345e-06 
+		24 6e-09 26 0.0029080120000000002
+		9 10 0.00010077999999999999 11 2.8291000000000001e-05 12 6.1699999999999998e-07 
+		14 0.0011504480000000001 15 0.011880602000000001 16 0.978957356 23 
+		3.6100000000000002e-07 24 1.0000000000000001e-09 26 0.0078815440000000007
+		1 16 1
+		1 16 1
+		9 10 0.25084155699999999 11 0.000197546 12 5.7830000000000004e-06 
+		14 0.0015267499999999999 17 0.027955246999999999 20 0.71946803500000001 
+		23 5.0329999999999999e-06 24 2.9999999999999997e-08 26 1.9000000000000001e-08
+		10 10 0.32988187499999999 11 0.00019521299999999999 12 5.5289999999999999e-06 
+		14 0.0019325270000000001 17 0.109596627 19 9.1133999999999999e-05 20 
+		0.55829139399999994 23 5.6620000000000002e-06 24 2.3000000000000001e-08 26 
+		1.6000000000000001e-08
+		12 10 0.39318371699999999 11 0.00060624599999999996 12 1.6841e-05 
+		14 0.0058439269999999996 15 6.9999999999999998e-09 17 0.30535915499999999 
+		19 0.00072603999999999995 20 0.294243423 23 2.0421e-05 24 8.6000000000000002e-08 
+		25 1.0000000000000001e-09 26 1.36e-07
+		12 10 0.035745717000000003 11 1.8581e-05 12 5.3600000000000004e-07 
+		14 0.00015961999999999999 17 0.0048942999999999999 19 2.2139999999999999e-06 
+		20 0.29098706400000002 21 0.417260138 22 0.25052259399999999 23 4.9999999999999998e-07 
+		24 2.0000000000000001e-09 26 0.00040873400000000001
+		12 10 0.027997513000000002 11 1.3893000000000001e-05 12 3.9299999999999999e-07 
+		14 0.00013793 17 0.0062534790000000002 19 4.0960000000000003e-06 20 
+		0.32182042900000002 21 0.56392139900000005 22 0.079701138000000005 23 
+		4.0600000000000001e-07 24 1.0000000000000001e-09 26 0.00014932300000000001
+		10 10 0.131183878 11 6.5902999999999996e-05 12 1.8530000000000001e-06 
+		14 0.00067980099999999995 17 0.034073866000000001 19 2.4074e-05 20 
+		0.62653546800000004 21 0.20743318199999999 23 1.968e-06 24 6.9999999999999998e-09
+		12 10 0.100326684 11 5.9626000000000001e-05 12 1.7290000000000001e-06 
+		14 0.00049675900000000005 17 0.013611142 19 5.1070000000000004e-06 20 
+		0.67102066500000002 21 0.21444385699999999 22 3.2728000000000002e-05 23 
+		1.5799999999999999e-06 24 8.0000000000000005e-09 26 1.15e-07
+		11 10 0.0097482119999999992 11 4.8489999999999997e-06 12 1.3899999999999999e-07 
+		14 4.2237999999999998e-05 17 0.0013476639999999999 19 6.3900000000000004e-07 
+		20 0.097315421999999999 21 0.24798510700000001 22 0.64333592799999995 
+		23 1.31e-07 26 0.000219671
+		11 10 0.0083186820000000009 11 3.9389999999999999e-06 12 1.11e-07 
+		14 3.8065000000000002e-05 17 0.001585019 19 9.5999999999999991e-07 20 
+		0.13456755400000001 21 0.409095035 22 0.44631876899999995 23 1.1300000000000001e-07 
+		26 7.1753000000000002e-05
+		10 10 0.00027358599999999998 11 1.15e-07 12 3e-09 14 9.7600000000000006e-07 
+		17 2.8293000000000002e-05 19 1.0999999999999999e-08 20 0.0048629060000000002 
+		21 0.051706136 22 0.94312797100000001 23 3e-09
+		10 10 0.00051970499999999997 11 2.0699999999999999e-07 12 5.0000000000000001e-09 
+		14 2.1100000000000001e-06 17 9.1185000000000002e-05 19 5.2999999999999998e-08 
+		20 0.020300247 21 0.17200729400000001 22 0.807079188 23 6e-09
+		1 22 1
+		1 22 1
+		1 22 1
+		1 22 1
+		1 22 1
+		1 22 1
+		9 10 0.30395760399999999 11 9.2559000000000006e-05 12 2.3970000000000001e-06 
+		14 0.001403481 17 0.049734935000000001 20 0.64480537800000004 23 
+		3.6260000000000001e-06 24 3e-09 26 1.7e-08
+		9 10 0.004213601 11 1.074e-06 12 2.7999999999999999e-08 14 
+		1.4795e-05 17 0.000582933 19 1.3300000000000001e-07 20 0.378052887 21 
+		0.61713450999999997 23 3.8999999999999998e-08
+		11 10 0.131275102 11 3.5624000000000003e-05 12 9.4600000000000003e-07 
+		14 0.00048942699999999996 17 0.019351005000000001 19 4.5469999999999998e-06 
+		20 0.66653435299999997 21 0.18230769399999999 23 1.297e-06 24 2.0000000000000001e-09 
+		26 3e-09
+		11 10 0.0024498549999999999 11 6.3600000000000003e-07 12 1.7e-08 
+		14 7.3669999999999999e-06 17 0.000304522 19 1.3e-07 20 0.14514153900000001 
+		21 0.53497908399999994 22 0.31711441800000001 23 2e-08 26 2.4119999999999999e-06
+		10 10 0.00078575800000000001 11 1.73e-07 12 4.0000000000000002e-09 
+		14 2.0030000000000001e-06 17 8.2638000000000004e-05 19 3.5000000000000002e-08 
+		20 0.045070156 21 0.19238965899999999 22 0.76166956900000005 23 5.0000000000000001e-09
+		7 10 2.2687000000000001e-05 11 4.0000000000000002e-09 14 5.5999999999999999e-08 
+		17 2.3309999999999998e-06 20 0.001311111 21 0.0055286140000000003 22 
+		0.99313519699999997
+		1 22 1
+		1 22 1
+		5 10 0.15597360499999999 11 1.0000000000000001e-09 14 1.6000000000000001e-08 
+		17 4.1300000000000001e-07 20 0.84402596500000004
+		9 10 0.0057464739999999997 11 2.1299999999999999e-07 12 5.0000000000000001e-09 
+		14 2.9629999999999998e-06 17 0.000101693 19 6e-09 20 0.38615839099999999 
+		21 0.60799024800000001 23 6.9999999999999998e-09
+		8 10 0.055370082000000001 11 1.7090000000000001e-06 12 4.3999999999999997e-08 
+		14 2.5732e-05 17 0.00088486999999999995 20 0.77593768699999999 21 
+		0.16777981 23 6.5999999999999995e-08
+		10 10 0.0030434250000000002 11 2.3999999999999998e-07 12 6e-09 
+		14 2.8590000000000001e-06 17 0.000102952 19 2.4999999999999999e-08 20 
+		0.15840648399999999 21 0.46745310799999995 22 0.37099089400000002 23 
+		6.9999999999999998e-09
+		10 10 0.00096119399999999996 11 9.3999999999999995e-08 12 2.0000000000000001e-09 
+		14 1.1030000000000001e-06 17 4.1189999999999997e-05 19 1.2e-08 20 
+		0.048425383000000002 21 0.20708470600000001 22 0.74348631300000001 23 
+		3e-09
+		8 10 0.000112967 11 1.0999999999999999e-08 14 1.3e-07 17 4.848e-06 
+		19 1.0000000000000001e-09 20 0.0056680280000000003 21 0.025116627999999998 
+		22 0.96909738700000003
+		1 22 1
+		1 22 1
+		5 10 0.12750726800000001 11 4.0000000000000002e-09 14 2.4999999999999999e-08 
+		17 3.4799999999999999e-07 20 0.872492355
+		9 10 0.011346601 11 2.1400000000000001e-07 12 6e-09 14 1.6959999999999999e-06 
+		17 3.3544000000000003e-05 19 4.0000000000000002e-09 20 0.35787013400000001 
+		21 0.63074779599999997 23 5.0000000000000001e-09
+		8 10 0.043426880000000001 11 2.0800000000000001e-07 12 6e-09 14 
+		1.691e-06 17 3.1767000000000003e-05 20 0.75688718600000005 21 0.199652257 
+		23 5.0000000000000001e-09
+		11 10 0.0046563400000000001 11 2.2000000000000001e-07 12 6e-09 
+		14 1.9530000000000002e-06 17 4.9116999999999997e-05 19 8.9999999999999995e-09 
+		20 0.14866880800000001 21 0.59280563499999994 22 0.25381640900000002 
+		23 6e-09 26 1.497e-06
+		11 10 0.001069574 11 6.1000000000000004e-08 12 1.0000000000000001e-09 
+		14 5.6700000000000003e-07 17 1.5495999999999999e-05 19 3e-09 20 0.037010732999999997 
+		21 0.27334507800000002 22 0.688558428 23 1.0000000000000001e-09 26 
+		5.8000000000000003e-08
+		7 10 0.000180516 11 1e-08 14 1.03e-07 17 2.971e-06 20 
+		0.006603037 21 0.056411785999999998 22 0.936801577
+		1 22 1
+		1 22 1
+		8 10 0.13438867199999999 11 5.9999999999999995e-08 12 1.0000000000000001e-09 
+		14 3.77e-07 17 5.1850000000000003e-06 19 8.0000000000000005e-09 20 
+		0.86560569500000006 23 2.0000000000000001e-09
+		4 10 0.015957849 11 5.2499999999999995e-07 12 1.4999999999999999e-08 
+		14 4.1810000000000003e-06;
+	setAttr ".wl[799:860].w"
+		7 17 8.8727999999999995e-05 19 1.7e-08 20 0.29250964099999999 
+		21 0.6405735589999999 22 0.050814222999999999 23 1.3000000000000001e-08 
+		26 5.1248999999999997e-05
+		11 10 0.050746632 11 6.7199999999999998e-07 12 1.9000000000000001e-08 
+		14 5.1680000000000003e-06 17 8.8640999999999994e-05 19 2.0000000000000001e-09 
+		20 0.71691495700000007 21 0.23183335199999999 22 0.00041012699999999999 
+		23 1.7e-08 26 4.1300000000000001e-07
+		11 10 0.0056303050000000004 11 4.08e-07 12 1.0999999999999999e-08 
+		14 3.394e-06 17 8.4707000000000001e-05 19 2.4e-08 20 0.119856527 
+		21 0.54334559299999996 22 0.33103825100000001 23 1e-08 26 4.0769999999999998e-05
+		11 10 0.0015423469999999999 11 1.3400000000000001e-07 12 3e-09 
+		14 1.1310000000000001e-06 17 2.8435000000000001e-05 19 8.0000000000000005e-09 
+		20 0.037773013000000001 21 0.26222576600000003 22 0.6984204209999999 
+		23 3e-09 26 8.7390000000000005e-06
+		9 10 0.00031180200000000002 11 2.7999999999999999e-08 14 2.34e-07 
+		17 5.6999999999999996e-06 19 1.0000000000000001e-09 20 0.0083864590000000006 
+		21 0.072506668999999996 22 0.91878820399999994 26 9.0299999999999997e-07
+		5 10 7.7000000000000001e-08 17 1.0000000000000001e-09 20 2.0820000000000001e-06 
+		21 1.8076000000000001e-05 22 0.99997976399999999
+		1 22 1
+		4 10 0.18173113799999999 14 6.9999999999999998e-09 17 1.1899999999999999e-07 
+		20 0.81826873600000005
+		11 10 0.010616756 11 1.1880000000000001e-06 12 3.4e-08 14 9.5829999999999996e-06 
+		17 0.000221652 19 5.8000000000000003e-08 20 0.14706328299999999 21 
+		0.75943704400000001 22 0.082423256 23 2.9999999999999997e-08 26 0.000227116
+		11 10 0.060252377000000003 11 4.1690000000000002e-06 12 1.2100000000000001e-07 
+		14 3.2796000000000002e-05 17 0.00065497600000000004 19 9.3999999999999995e-08 
+		20 0.71037735999999996 21 0.224832228 22 0.003835186 23 1.0700000000000001e-07 
+		26 1.0586e-05
+		11 10 0.003558528 11 7.9800000000000003e-07 12 2.3000000000000001e-08 
+		14 6.6470000000000001e-06 17 0.000178013 19 6.5e-08 20 0.050325688 
+		21 0.50822732900000001 22 0.43758996999999999 23 2.0999999999999999e-08 
+		26 0.00011291800000000001
+		11 10 0.0010000569999999999 11 1.6400000000000001e-07 12 4.0000000000000002e-09 
+		14 1.3659999999999999e-06 17 3.5411999999999999e-05 19 1.0999999999999999e-08 
+		20 0.019719675999999998 21 0.181816439 22 0.79741029100000005 23 
+		4.0000000000000002e-09 26 1.6575999999999999e-05
+		10 10 0.000254348 11 3.5000000000000002e-08 12 1.0000000000000001e-09 
+		14 2.9400000000000001e-07 17 7.2420000000000003e-06 19 2.0000000000000001e-09 
+		20 0.0057112500000000002 21 0.052724856 22 0.94129990200000002 26 
+		2.0700000000000001e-06
+		7 10 1.344e-06 14 1.0000000000000001e-09 17 3.8000000000000003e-08 
+		20 3.0207999999999999e-05 21 0.000278934 22 0.999689465 26 1e-08
+		1 22 1
+		9 10 0.28139093399999998 11 4.6273000000000002e-05 12 1.3549999999999999e-06 
+		14 0.000356194 17 0.0060633570000000001 20 0.71214070200000001 23 
+		1.1769999999999999e-06 24 6.9999999999999998e-09 26 1.0000000000000001e-09
+		11 10 0.015109503999999999 11 5.186e-06 12 1.4999999999999999e-07 
+		14 4.2449e-05 17 0.0010615189999999999 19 3.3799999999999998e-07 20 
+		0.12902461800000001 21 0.72080003400000003 22 0.13293300299999999 23 
+		1.36e-07 26 0.0010230630000000001
+		12 10 0.087142805000000004 11 2.1912999999999998e-05 12 6.3900000000000004e-07 
+		14 0.000174024 17 0.0036974859999999998 19 7.1900000000000002e-07 20 
+		0.67989666100000001 21 0.228499169 22 0.00055969600000000004 23 5.6599999999999996e-07 
+		24 3e-09 26 6.319e-06
+		11 10 0.0050384410000000003 11 2.1299999999999999e-06 12 6.1000000000000004e-08 
+		14 1.7900000000000001e-05 17 0.00050174200000000001 19 1.98e-07 20 
+		0.045429391999999999 21 0.313930818 22 0.63477794799999998 23 5.5999999999999999e-08 
+		26 0.00030131400000000001
+		8 10 2.6988999999999999e-05 11 8.9999999999999995e-09 14 7.7000000000000001e-08 
+		17 2.1169999999999998e-06 20 0.00034642800000000002 21 0.0027935099999999999 
+		22 0.99682970900000001 26 1.161e-06
+		8 10 1.3166000000000001e-05 11 2.0000000000000001e-09 14 1.7999999999999999e-08 
+		17 4.1600000000000002e-07 20 0.00029119299999999997 21 0.0032554369999999999 
+		22 0.99643972199999997 26 4.6000000000000002e-08
+		5 10 1.29e-07 17 4.0000000000000002e-09 20 2.8849999999999999e-06 
+		21 3.2273000000000001e-05 22 0.99996470900000001
+		1 22 1
+		1 22 1
+		11 10 0.36677691099999998 11 0.011940123 12 0.00034829400000000002 
+		14 0.11573965999999999 15 6.7100000000000001e-07 17 0.46676164499999989 
+		19 0.038117878000000001 23 0.00031132399999999998 24 1.79e-06 25 
+		3.8000000000000003e-08 26 1.666e-06
+		10 10 0.36349532000000001 11 0.0059059960000000002 12 0.000161593 
+		14 0.13010095399999999 15 1.0380000000000001e-06 17 0.50017004499999995 
+		23 0.00016326000000000001 24 6.4700000000000001e-07 25 1.3000000000000001e-08 
+		26 1.1340000000000001e-06
+		10 10 0.41820419700000011 11 0.012683428 12 0.00034691399999999998 
+		14 0.32561736899999999 15 1.5248e-05 17 0.242746763 23 0.000381837 
+		24 1.314e-06 25 2.7999999999999999e-08 26 2.9019999999999999e-06
+		12 10 0.049831597999999998 11 0.001023499 12 2.9396000000000001e-05 
+		14 0.011422600999999999 15 8.0000000000000005e-09 17 0.232131752 18 
+		0.045747258999999998 19 0.65978665400000003 23 2.6944000000000002e-05 24 
+		1.42e-07 25 3e-09 26 1.4399999999999999e-07
+		12 10 0.036225134999999999 11 0.00065713700000000002 12 1.8153999999999999e-05 
+		14 0.0099650299999999997 15 1.4e-08 17 0.199507564 18 0.013778205999999999 
+		19 0.73982958200000004 23 1.8978e-05 24 7.0000000000000005e-08 25 
+		1.0000000000000001e-09 26 1.29e-07
+		11 10 0.160616917 11 0.0029383009999999999 12 8.0986e-05 14 
+		0.049362173000000002 15 1.8400000000000001e-07 17 0.58656048200000011 19 
+		0.20035587099999999 23 8.4161999999999998e-05 24 3.1699999999999999e-07 25 
+		6e-09 26 6.0100000000000005e-07
+		11 10 0.15902915200000001 11 0.0036870610000000002 12 0.00010642200000000001 
+		14 0.039842003000000001 15 3.8000000000000003e-08 17 0.59069671699999993 
+		19 0.206541539 23 9.6001000000000005e-05 24 5.2900000000000004e-07 25 
+		1.0999999999999999e-08 26 5.2699999999999999e-07
+		11 10 0.016991267000000001 11 0.00032333999999999998 12 9.2299999999999997e-06 
+		14 0.0037091590000000001 15 1.0000000000000001e-09 17 0.092386071 18 
+		0.25218924100000001 19 0.63438294699999997 23 8.6610000000000006e-06 24 
+		4.3000000000000001e-08 26 4.0000000000000001e-08
+		11 10 0.012950822000000001 11 0.00022370800000000001 12 6.1700000000000002e-06 
+		14 0.0032056599999999999 15 1.0000000000000001e-09 17 0.076047053000000003 
+		18 0.21014036699999999 19 0.69741959099999995 23 6.5640000000000002e-06 
+		24 2.3000000000000001e-08 26 4.1000000000000003e-08
+		10 10 0.0046259370000000001 11 8.3584999999999993e-05 12 2.3700000000000002e-06 
+		14 0.00099560699999999992 17 0.025822879 18 0.73730151799999999 19 
+		0.23116579900000001 23 2.2850000000000001e-06 24 1e-08 26 1e-08
+		10 10 0.0044937700000000002 11 7.4010999999999993e-05 12 2.04e-06 
+		14 0.0010348239999999999 17 0.025817090000000001 18 0.71316063200000002 
+		19 0.25541542699999997 23 2.187e-06 24 6.9999999999999998e-09 26 
+		1.2e-08
+		10 10 0.00056759099999999999 11 1.0567000000000001e-05 12 3.0199999999999998e-07 
+		14 0.000117549 17 0.0031451610000000001 18 0.95755584199999999 19 
+		0.038602706000000001 23 2.8000000000000002e-07 24 1.0000000000000001e-09 
+		26 1.0000000000000001e-09
+		8 10 0.00035513999999999999 11 6.4200000000000004e-06 12 1.8e-07 
+		14 8.1302000000000002e-05 17 0.0020544719999999999 18 0.96582828799999998 
+		19 0.031674019999999997 23 1.7800000000000001e-07
+		1 18 1
+		1 18 1
+		1 18 1
+		1 18 1
+		10 10 0.26743190100000003 11 0.0062204490000000003 12 0.00015847699999999999 
+		14 0.099410990000000005 15 1.0000000000000001e-09 17 0.62654486500000006 
+		23 0.00023078399999999999 24 2.05e-07 25 4.0000000000000002e-09 26 
+		2.3240000000000001e-06
+		12 10 0.053047253000000003 11 0.00083733400000000002 12 2.2178999999999999e-05 
+		14 0.013375279 15 6.9999999999999998e-09 17 0.27408286799999998 18 
+		0.057194764000000002 19 0.60141244400000005 23 2.76e-05 24 5.5999999999999999e-08 
+		25 1.0000000000000001e-09 26 2.1500000000000001e-07
+		11 10 0.138846157 11 0.0024494909999999998 12 6.3874999999999994e-05 
+		14 0.040226953000000003 15 1.4e-08 17 0.67646010000000001 19 0.14186817199999999 
+		23 8.4320000000000006e-05 24 1.3300000000000001e-07 25 2.0000000000000001e-09 
+		26 7.8299999999999996e-07
+		11 10 0.015394008000000001 11 0.00022483099999999999 12 5.9769999999999997e-06 
+		14 0.0035223099999999999 15 1.0000000000000001e-09 17 0.088103455999999997 
+		18 0.268167286 19 0.62457472600000008 23 7.3409999999999997e-06 24 
+		1.4999999999999999e-08 26 4.9000000000000002e-08
+		10 10 0.0060264899999999998 11 8.4155999999999999e-05 12 2.2579999999999998e-06 
+		14 0.001270565 17 0.033991780999999999 18 0.68667067100000001 19 
+		0.271951373 23 2.6850000000000001e-06 24 6e-09 26 1.4999999999999999e-08
+		9 10 0.0011197239999999999 11 1.5197e-05 12 4.08e-07 14 0.00022605100000000001 
+		17 0.0062777500000000003 18 0.93757204399999994 19 0.054788344000000003 
+		23 4.8100000000000003e-07 24 1.0000000000000001e-09
+		1 18 1
+		1 18 1
+		9 10 0.29272199399999999 11 0.0027906570000000002 12 7.1120999999999999e-05 
+		14 0.045860804999999998 17 0.65845286999999997 23 0.000101455 24 
+		7.1999999999999996e-08 25 1.0000000000000001e-09 26 1.0249999999999999e-06
+		11 10 0.057346729999999999 11 0.00065499000000000004 12 1.7167e-05 
+		14 0.010393573999999999 15 3e-09 17 0.27696860099999998 18 0.068243190999999995 
+		19 0.58635327400000004 23 2.2263e-05 24 3.5999999999999998e-08 26 
+		1.7100000000000001e-07
+		11 10 0.14840209800000001 11 0.0016254780000000001 12 4.1989000000000001e-05 
+		14 0.02648213 15 4.0000000000000002e-09 17 0.63952385800000011 19 
+		0.18386654199999999 23 5.7287000000000002e-05 24 6.8e-08 25 1.0000000000000001e-09 
+		26 5.4499999999999997e-07
+		10 10 0.015757851 11 0.00017343099999999999 12 4.5600000000000004e-06 
+		14 0.0027022550000000002 17 0.084428346000000001 18 0.254858588 19 
+		0.64206908099999993 23 5.8549999999999998e-06 24 1e-08 26 2.3000000000000001e-08
+		10 10 0.0061975620000000002 11 6.9424999999999993e-05 12 1.8449999999999999e-06 
+		14 0.00104944 17 0.033668377999999999 18 0.70039943000000005 19 0.25861162599999998 
+		23 2.2809999999999998e-06 24 4.0000000000000002e-09 26 8.9999999999999995e-09
+		8 10 0.001013861 11 1.0732e-05 12 2.84e-07 14 0.000161841 
+		17 0.0054693839999999999 18 0.95138467699999996 19 0.041958866999999997 
+		23 3.5400000000000002e-07
+		1 18 1
+		1 18 1
+		8 10 0.31470788900000002 11 0.00088883500000000004 12 2.2789000000000002e-05 
+		14 0.014408483 17 0.66993991099999994 23 3.1754999999999997e-05 24 
+		2.6000000000000001e-08 26 3.1199999999999999e-07
+		11 10 0.054209172999999999 11 0.00044050300000000002 12 1.1707e-05 
+		14 0.0064851559999999997 15 1.0000000000000001e-09 17 0.26852810700000002 
+		18 0.084056423000000005 19 0.58625428499999988 23 1.4508999999999999e-05 
+		24 2.9000000000000002e-08 26 1.0700000000000001e-07
+		10 10 0.136049435 11 0.00081220200000000004 12 2.1199000000000002e-05 
+		14 0.012571300000000001 15 1.0000000000000001e-09 17 0.64322908899999998 
+		19 0.20728853699999999 23 2.7954999999999999e-05 24 3.8999999999999998e-08 
+		26 2.4299999999999999e-07
+		10 10 0.015626213999999999 11 0.000134561 12 3.6069999999999999e-06 
+		14 0.0019031899999999999 17 0.083598314000000007 18 0.32519980599999998 
+		19 0.57352994999999996 23 4.34e-06 24 1e-08 26 8.0000000000000005e-09
+		7 10 0.0051930689999999998 11 4.7868999999999999e-05 12 1.2869999999999999e-06 
+		14 0.00067199700000000002 17 0.028013430999999998 18 0.75812863099999994 
+		19 0.20794218;
+	setAttr ".wl[860:945].w"
+		3 23 1.53e-06 24 3e-09 26 3e-09
+		8 10 0.001244909 11 1.1841000000000001e-05 12 3.1699999999999999e-07 
+		14 0.00016908099999999999 17 0.0067157550000000003 18 0.94161477500000001 
+		19 0.050242940999999999 23 3.8099999999999998e-07
+		1 18 1
+		1 18 1
+		11 10 0.057468653000000001 11 0.00046441700000000001 12 1.2969000000000001e-05 
+		14 0.0054399269999999998 17 0.27870793799999999 18 0.100826736 19 
+		0.55706580499999991 23 1.3422e-05 24 5.1e-08 25 1.0000000000000001e-09 
+		26 8.0999999999999997e-08
+		11 10 0.117307104 11 0.00065561899999999997 12 1.8264e-05 14 
+		0.0075872329999999997 17 0.59791401599999994 18 0.00040523099999999998 19 
+		0.27609323200000002 23 1.9102000000000001e-05 24 7.0000000000000005e-08 25 
+		1.0000000000000001e-09 26 1.2800000000000001e-07
+		10 10 0.01411421 11 0.00012303699999999999 12 3.4510000000000001e-06 
+		14 0.001401004 17 0.078423937999999999 18 0.25598020199999999 19 
+		0.64995062199999998 23 3.5090000000000002e-06 24 1.4e-08 26 1.3000000000000001e-08
+		9 10 0.0029321540000000002 11 2.7049000000000001e-05 12 7.5499999999999997e-07 
+		14 0.00031742400000000002 17 0.016317627000000001 18 0.833740178 19 
+		0.146664029 23 7.8100000000000002e-07 24 3e-09
+		8 10 0.00013333099999999999 11 1.314e-06 12 3.5999999999999998e-08 
+		14 1.6229999999999999e-05 17 0.00073888999999999997 18 0.99257821999999996 
+		19 0.0065319410000000003 23 3.8000000000000003e-08
+		1 18 1
+		1 18 1
+		12 10 0.068811206999999999 11 0.00074049000000000001 12 2.1282999999999999e-05 
+		14 0.0074805740000000003 15 1.0000000000000001e-09 17 0.28718518500000001 
+		18 0.115093063 19 0.52064841900000003 23 1.9579e-05 24 1.02e-07 25 
+		2.0000000000000001e-09 26 9.5000000000000004e-08
+		11 10 0.16126241299999999 11 0.0014266260000000001 12 4.1278e-05 
+		14 0.013425975 17 0.55146747099999993 18 0.0064967050000000002 19 
+		0.26584212899999998 23 3.7004e-05 24 2.0599999999999999e-07 25 4.0000000000000002e-09 
+		26 1.8900000000000001e-07
+		10 10 0.01841775 11 0.00021705499999999999 12 6.2430000000000002e-06 
+		14 0.002184985 17 0.103558128 18 0.28451700899999999 19 0.59109306699999997 
+		23 5.7139999999999998e-06 24 2.9999999999999997e-08 26 1.9000000000000001e-08
+		10 10 0.0014553280000000001 11 1.8963000000000001e-05 12 5.4700000000000001e-07 
+		14 0.000188223 17 0.0086147499999999991 18 0.88487100799999996 19 
+		0.104850685 23 4.9299999999999998e-07 24 2.0000000000000001e-09 26 1.0000000000000001e-09
+		8 10 0.000402502 11 5.6289999999999998e-06 12 1.6199999999999999e-07 
+		14 5.6681000000000002e-05 17 0.0023754280000000002 18 0.96830370300000002 
+		19 0.028855749 23 1.4600000000000001e-07
+		1 18 1
+		1 18 1
+		11 10 0.36162844399999999 11 0.0018293249999999999 12 5.3393999999999997e-05 
+		14 0.015415082 15 2.0000000000000001e-09 17 0.60561205600000001 19 
+		0.015414822999999999 23 4.6378999999999998e-05 24 2.7799999999999997e-07 
+		25 6e-09 26 2.11e-07
+		11 10 0.39668044499999999 11 0.0061207220000000003 12 0.00017898 
+		14 0.052979317999999997 15 7.1999999999999996e-08 17 0.49958688800000001 
+		19 0.044295320999999999 23 0.000156522 24 9.3699999999999999e-07 25 
+		2e-08 26 7.7499999999999999e-07
+		12 10 0.064723039999999996 11 0.00099668200000000004 12 2.8795000000000001e-05 
+		14 0.010050995 15 3e-09 17 0.280571195 18 0.087012193000000002 19 
+		0.55659098400000007 23 2.5854999999999999e-05 24 1.43e-07 25 3e-09 26 
+		1.12e-07
+		11 10 0.15506355699999999 11 0.0024210600000000001 12 7.0370999999999994e-05 
+		14 0.022631861999999999 17 0.61003907699999993 18 1.4085e-05 19 0.20969760700000001 
+		23 6.1702e-05 24 3.6199999999999999e-07 25 6.9999999999999998e-09 26 
+		3.1e-07
+		10 10 0.014236353 11 0.00023468 12 6.7700000000000004e-06 14 
+		0.0023962879999999999 17 0.084372856999999996 18 0.21049836 19 0.68824854600000007 
+		23 6.1029999999999998e-06 24 3.2999999999999998e-08 26 1e-08
+		10 10 0.0024883610000000001 11 4.1981999999999999e-05 12 1.2079999999999999e-06 
+		14 0.00044148000000000001 17 0.014508910999999999 18 0.82535483399999998 
+		19 0.15716211799999999 23 1.099e-06 24 5.0000000000000001e-09 26 
+		2.0000000000000001e-09
+		9 10 0.00048929300000000002 11 8.106e-06 12 2.3300000000000001e-07 
+		14 8.4670000000000001e-05 17 0.002848214 18 0.96186596800000002 19 
+		0.034703303999999997 23 2.11e-07 24 1.0000000000000001e-09
+		1 18 1
+		1 18 1
+		1 18 1
+		7 10 0.146861041 11 0.73725018899999994 12 0.099570292000000005 
+		23 0.016261685000000001 24 3.1705999999999998e-05 25 2.0000000000000001e-09 
+		26 2.5085000000000001e-05
+		6 10 0.13673554700000001 11 0.7489799359999999 12 0.095637096000000005 
+		23 0.018594765999999999 24 2.0557e-05 26 3.2098000000000003e-05
+		7 10 0.018293162000000002 11 0.36440734600000002 12 0.53763776799999996 
+		13 0.078488243999999999 23 0.0011692390000000001 24 1.9520000000000001e-06 
+		26 2.289e-06
+		7 10 0.010728085 11 0.35962438200000002 12 0.57820838900000004 
+		13 0.050571299 23 0.00086494800000000004 24 1.0729999999999999e-06 26 
+		1.824e-06
+		6 10 0.020219554000000001 11 0.73133620799999999 12 0.24652919400000001 
+		23 0.0019095 24 2.3240000000000001e-06 26 3.2200000000000001e-06
+		6 10 0.040390132000000002 11 0.68035851800000002 12 0.27623091900000002 
+		23 0.0030097430000000001 24 5.4609999999999999e-06 26 5.2270000000000001e-06
+		7 10 0.0050252040000000001 11 0.12993375900000001 12 0.66901726699999997 
+		13 0.195738092 23 0.00028462600000000001 24 4.9500000000000003e-07 26 
+		5.5700000000000002e-07
+		7 10 0.0021296430000000001 11 0.091906334000000006 12 0.77369753199999991 
+		13 0.132114342 23 0.000151636 24 2.0900000000000001e-07 26 3.0400000000000002e-07
+		7 10 0.0016793279999999999 11 0.048342197000000003 12 0.29606005000000002 
+		13 0.653825871 23 9.2217000000000002e-05 24 1.54e-07 26 1.8300000000000001e-07
+		7 10 0.000859843 11 0.036982296999999997 12 0.32420784800000002 
+		13 0.63789467799999999 23 5.5143999999999999e-05 24 7.9000000000000006e-08 
+		26 1.11e-07
+		7 10 0.00052511099999999998 11 0.015542698000000001 12 0.099625813999999993 
+		13 0.88427780499999997 23 2.8489000000000001e-05 24 4.6999999999999997e-08 
+		26 3.5999999999999998e-08
+		7 10 0.000211972 11 0.0082023010000000004 12 0.067708826 13 
+		0.92386393 23 1.2942000000000001e-05 24 1.9000000000000001e-08 26 1e-08
+		1 13 1
+		1 13 1
+		1 13 1
+		1 13 1
+		7 10 0.012905343999999999 11 0.38239289799999998 12 0.55652995500000002 
+		13 0.047803759000000001 23 0.00036644999999999999 24 4.0900000000000002e-07 
+		26 1.1850000000000001e-06
+		7 10 0.023389167999999998 11 0.377754645 12 0.50906815400000005 
+		13 0.089026654999999996 23 0.00075823799999999995 24 1.2049999999999999e-06 
+		26 1.9350000000000001e-06
+		6 10 0.066403092999999996 11 0.66085724099999998 12 0.27104201500000003 
+		23 0.001690483 24 2.7480000000000002e-06 26 4.42e-06
+		6 10 0.040450728999999998 11 0.74345043900000007 12 0.21539889100000001 
+		23 0.00069671999999999996 24 7.8999999999999995e-07 26 2.4310000000000001e-06
+		7 10 0.003215992 11 0.14432018299999999 12 0.605957949 13 
+		0.246385403 23 0.000119968 24 1.29e-07 26 3.7599999999999998e-07
+		7 10 0.0046489219999999998 11 0.15425190499999999 12 0.57508311099999998 
+		13 0.26584577399999998 23 0.00016959599999999999 24 2.67e-07 26 4.2500000000000001e-07
+		7 10 0.00027716200000000001 11 0.015672931000000001 12 0.216093286 
+		13 0.76794590800000007 23 1.0669000000000001e-05 24 1e-08 26 3.4e-08
+		7 10 0.00069770599999999998 11 0.022507413 12 0.16484612600000001 
+		13 0.811920592 23 2.8051999999999998e-05 24 4.4999999999999999e-08 26 
+		6.5999999999999995e-08
+		7 10 0.00012999499999999999 11 0.0068097219999999998 12 0.079492946999999994 
+		13 0.91356155100000003 23 5.7629999999999997e-06 24 6.9999999999999998e-09 
+		26 1.4999999999999999e-08
+		7 10 0.00027725599999999998 11 0.0089616599999999998 12 0.068669219000000004 
+		13 0.92207931099999996 23 1.2507000000000001e-05 24 2e-08 26 2.7e-08
+		1 13 1
+		1 13 1
+		1 13 1
+		1 13 1
+		7 10 0.22701375800000001 11 0.65758185499999988 12 0.111383752 
+		23 0.004002963 24 6.0190000000000003e-06 25 3e-09 26 1.165e-05
+		7 10 0.18857542899999999 11 0.68422461800000001 12 0.11639313900000001 
+		23 0.010761727 24 1.9032e-05 25 1.0999999999999999e-08 26 2.6044e-05
+		7 10 0.023899345999999998 11 0.37144800500000003 12 0.50562426699999996 
+		13 0.097878175999999997 23 0.0011456839999999999 24 1.9439999999999999e-06 
+		26 2.5780000000000001e-06
+		6 10 0.058049558000000001 11 0.65597517800000005 12 0.28304821499999999 
+		23 0.0029152039999999998 24 5.0860000000000001e-06 26 6.759e-06
+		7 10 0.0066208780000000002 11 0.157503225 12 0.5872719540000001 
+		13 0.24829426499999999 23 0.00030846200000000002 24 5.3000000000000001e-07 
+		26 6.8599999999999998e-07
+		7 10 0.001786777 11 0.047179330999999998 12 0.24569402300000001 
+		13 0.70525305599999999 23 8.6482000000000003e-05 24 1.4600000000000001e-07 
+		26 1.85e-07
+		7 10 0.00056095500000000003 11 0.015657101 12 0.092626501999999999 
+		13 0.89112755300000002 23 2.7790999999999999e-05 24 4.6000000000000002e-08 
+		26 5.2000000000000002e-08
+		1 13 1
+		1 13 1
+		6 10 0.14223453999999999 11 0.75654328700000006 12 0.083919077999999994 
+		23 0.017246251000000001 24 1.006e-05 26 4.6783999999999998e-05
+		7 10 0.0086775180000000004 11 0.37574317600000001 12 0.55804528599999992 
+		13 0.056734815000000001 23 0.00079633700000000004 24 5.6599999999999996e-07 
+		26 2.3020000000000002e-06
+		6 10 0.020892549 11 0.759826734 12 0.21704343100000001 23 
+		0.0022297139999999998 24 1.3239999999999999e-06 26 6.2480000000000001e-06
+		7 10 0.0021913470000000002 11 0.13479796499999999 12 0.62355460900000004 
+		13 0.23926788099999999 23 0.00018752600000000001 24 1.4100000000000001e-07 
+		26 5.3099999999999998e-07
+		7 10 0.00038542600000000002 11 0.034276862999999998 12 0.33366209899999999 
+		13 0.63164539500000005 23 3.0124000000000002e-05 24 2.7e-08 26 6.5999999999999995e-08
+		7 10 9.8059000000000004e-05 11 0.0073577089999999996 12 0.075198363000000004 
+		13 0.91733904499999996 23 6.8070000000000002e-06 24 6.9999999999999998e-09 
+		26 1e-08
+		1 13 1
+		1 13 1
+		6 10 0.15151124899999999 11 0.75931936400000011 12 0.076393234000000004 
+		23 0.012718528 24 4.5530000000000003e-06 26 5.3072000000000003e-05
+		7 10 0.0090967270000000006 11 0.39191160600000002 12 0.54296873000000001 
+		13 0.055292666999999997 23 0.00072724300000000003 24 3.5400000000000002e-07 
+		26 2.6730000000000001e-06
+		6 10 0.026244633 11 0.76491710099999999 12 0.20659635300000001 
+		23 0.0022319739999999999 24 8.0299999999999998e-07 26 9.1360000000000003e-06
+		7 10 0.0024794040000000002 11 0.150434397 12 0.58501559599999997 
+		13 0.26187505500000002 23 0.00019476500000000001 24 1.0700000000000001e-07 
+		26 6.7599999999999997e-07
+		7 10 0.000225722 11 0.031545855999999997 12 0.35167838600000001 
+		13 0.61653400700000005 23 1.5968999999999999e-05 24 8.9999999999999995e-09 
+		26 5.1e-08
+		7 10 7.3713000000000004e-05 11 0.0087972669999999992 12 0.099619739999999998 
+		13 0.89150424100000003 23 5.0220000000000004e-06 24 4.0000000000000002e-09 
+		26 1.3000000000000001e-08
+		1 13 1
+		1 13 1
+		6 10 0.198437112 11 0.71755841300000012 12 0.078998438000000004 
+		23 0.0049800779999999998 24 1.734e-06 26 2.4224999999999999e-05
+		7 10 0.0083698839999999993 11 0.38886419999999999 12 0.56442606800000006 
+		13 0.037906276000000003 23 0.00043170200000000001 24 2.4699999999999998e-07 
+		26 1.623e-06
+		2 10 0.019032955000000001 11 0.77662669299999998;
+	setAttr ".wl[945:1079].w"
+		4 12 0.203467606 23 0.00086875400000000001 24 3.8099999999999998e-07 
+		26 3.6109999999999998e-06
+		7 10 0.0026447789999999999 11 0.148511331 12 0.595820236 13 
+		0.252872402 23 0.000150622 24 9.5000000000000004e-08 26 5.3499999999999996e-07
+		7 10 0.00028588700000000002 11 0.026131127000000001 12 0.32904198099999998 
+		13 0.64452609300000008 23 1.485e-05 24 8.9999999999999995e-09 26 
+		5.2999999999999998e-08
+		7 10 8.1533999999999996e-05 11 0.0076082069999999996 12 0.09314567 
+		13 0.89916012199999995 23 4.4499999999999997e-06 24 3e-09 26 1.4e-08
+		1 13 1
+		1 13 1
+		1 13 1
+		6 10 0.22427952000000001 11 0.69328059499999994 12 0.079846470000000003 
+		23 0.0025799989999999999 24 1.99e-06 26 1.1426e-05
+		9 10 0.24224865300000001 11 0.00093559899999999996 12 3.9179999999999996e-06 
+		14 0.75673136100000005 15 6.4357999999999996e-05 17 7.994e-06 23 
+		8.0709999999999995e-06 24 1.4999999999999999e-08 26 3.1e-08
+		8 10 0.16238095499999999 11 0.00027009899999999999 12 7.5700000000000004e-06 
+		14 0.0029305949999999998 17 0.83440298700000004 23 7.7130000000000005e-06 
+		24 2.9999999999999997e-08 26 5.1e-08
+		2 10 0.93359959400000003 26 0.066400405999999995
+		2 10 0.66078113900000002 26 0.33921886099999998
+		5 8 9.2445e-05 10 0.29325314400000002 26 0.70665279599999997 
+		28 1.1319999999999999e-06 30 4.8299999999999997e-07
+		5 8 7.4863999999999993e-05 10 0.27546582800000002 26 0.72445842199999999 
+		28 5.8400000000000004e-07 30 3.0199999999999998e-07
+		2 10 0.65968751599999997 26 0.34031248400000003
+		2 10 0.61579181599999999 26 0.38420818400000001
+		2 10 0.57398716500000002 26 0.42601283499999998
+		5 8 0.00080439900000000002 10 0.3063611 26 0.69282116000000005 
+		28 8.5089999999999993e-06 30 4.8319999999999996e-06
+		5 8 7.0947999999999999e-05 10 0.29866612799999998 26 0.70126150900000006 
+		28 9.9199999999999999e-07 30 4.2300000000000002e-07
+		2 10 0.45208024299999999 26 0.54791975700000006
+		5 8 0.001530237 10 0.29719995999999999 26 0.70125347599999999 
+		28 8.1960000000000008e-06 30 8.1310000000000006e-06
+		5 8 5.6930000000000004e-06 10 0.26629071300000001 26 0.7337035569999999 
+		28 2.1999999999999998e-08 30 1.4999999999999999e-08
+		2 10 0.65561788700000001 26 0.34438211299999999
+		2 10 0.68217322200000008 26 0.31782677799999998
+		5 8 4.3152000000000003e-05 10 0.26866137200000001 26 0.73129536599999989 
+		28 4.8e-08 30 6.1999999999999999e-08
+		5 8 0.00034981699999999999 10 0.37092098099999998 26 0.62872803299999991 
+		28 4.1899999999999998e-07 30 7.5000000000000002e-07
+		2 10 0.75307922299999996 26 0.24692077700000001
+		5 8 6.7449999999999998e-06 10 0.26740187900000001 26 0.732591353 
+		28 1.3000000000000001e-08 30 1e-08
+		2 10 0.64532922000000004 26 0.35467078000000002
+		2 10 0.57349302499999999 26 0.42650697500000001
+		5 8 0.0032805540000000002 10 0.34704902199999998 26 0.64964504499999998 
+		28 1.0241000000000001e-05 30 1.5138e-05
+		5 8 0.018855694999999999 10 0.096411423999999996 26 0.88468455699999993 
+		28 2.1786000000000001e-05 30 2.6537999999999999e-05
+		5 8 0.023698779 10 0.099575172000000003 26 0.87664955 28 
+		2.7339e-05 30 4.9159999999999997e-05
+		5 8 0.028724360000000001 10 0.095926471999999999 26 0.87523829099999995 
+		28 6.1406000000000001e-05 30 4.9471000000000001e-05
+		5 8 0.023974345000000001 10 0.121377821 26 0.85448808899999995 
+		28 9.6039000000000007e-05 30 6.3706000000000003e-05
+		5 8 0.024282254 10 0.130817721 26 0.84461511300000003 28 
+		0.000187846 30 9.7065999999999995e-05
+		5 8 0.020807195000000001 10 0.17566427600000001 26 0.80316573499999999 
+		28 0.00025395799999999998 30 0.000108836
+		5 8 0.040565375000000001 10 0.14805673799999999 26 0.81070229000000005 
+		28 0.00043161600000000001 30 0.00024398099999999999
+		5 8 0.024014631000000002 10 0.16694505200000001 26 0.80856714900000004 
+		28 0.00032911699999999997 30 0.00014405099999999999
+		5 8 0.066842597000000004 10 0.12767242100000001 26 0.80476116200000003 
+		28 0.00036756700000000001 30 0.00035625300000000001
+		5 8 0.072432304000000003 10 0.13887323500000001 26 0.78812910399999991 
+		28 0.00023036700000000001 30 0.00033499000000000002
+		5 8 0.33534359899999999 10 0.00067333400000000004 26 0.65811641099999996 
+		28 0.0038078220000000002 30 0.0020588339999999998
+		4 8 0.29680714600000002 26 0.69715426700000005 28 0.0042328160000000004 
+		30 0.0018057710000000001
+		5 8 0.23175816499999999 10 0.00085919000000000002 26 0.76463350100000005 
+		28 0.0018076500000000001 30 0.00094149399999999997
+		4 8 0.26671317 26 0.72859596299999996 28 0.0032866549999999999 
+		30 0.001404212
+		4 8 0.27677893399999998 26 0.72215927000000002 28 0.00059116500000000005 
+		30 0.000470631
+		4 8 0.22976827899999999 26 0.768699884 28 0.00091240199999999998 
+		30 0.00061943499999999999
+		5 8 0.38537967299999998 10 0.00028382899999999998 26 0.61012783400000004 
+		28 0.0021003200000000001 30 0.0021083439999999998
+		4 8 0.37504030500000002 26 0.62214683700000006 28 0.0010502809999999999 
+		30 0.001762577
+		4 8 0.30096547699999998 26 0.69822209800000001 28 0.00038484400000000002 
+		30 0.00042758100000000001
+		4 8 0.30803217300000002 26 0.69105275399999999 28 0.00033716600000000002 
+		30 0.00057790700000000001
+		4 8 0.64399298100000002 26 0.35484020900000002 28 0.000580103 
+		30 0.00058670700000000001
+		4 8 0.64937461600000002 26 0.349347199 28 0.000409508 30 
+		0.00086867699999999999
+		4 8 0.63971167900000003 26 0.35817858299999999 28 0.0012014860000000001 
+		30 0.00090825200000000002
+		4 8 0.63923053600000002 26 0.35634438099999999 28 0.0025406589999999998 
+		30 0.001884424
+		4 8 0.63711170299999997 26 0.35522905799999999 28 0.0049427560000000004 
+		30 0.002716483
+		4 8 0.62571636900000005 26 0.36234260299999999 28 0.0085431220000000002 
+		30 0.003397906
+		4 8 0.61649615400000002 26 0.36982931600000002 28 0.0092079410000000007 
+		30 0.004466589
+		4 8 0.61311732200000002 26 0.37161433399999999 28 0.011176589000000001 
+		30 0.0040917549999999999
+		4 8 0.62845597200000003 26 0.36383845799999998 28 0.003406648 
+		30 0.0042989220000000002
+		4 8 0.63794379899999998 26 0.35729603799999998 28 0.00105641 
+		30 0.0037037530000000002
+		3 6 0.051546520999999998 28 0.57131230099999997 30 0.37714117800000002
+		4 6 1.0999999999999999e-08 8 0.046772068 28 0.430601815 30 
+		0.52262610600000003
+		3 8 0.039946753000000002 28 0.42758002899999997 30 0.53247321800000014
+		3 6 0.039550766000000001 28 0.606815365 30 0.35363386899999999
+		4 6 0.0084728189999999995 8 0.040454960999999998 28 0.40624084599999999 
+		30 0.54483137399999992
+		3 6 0.072919543000000003 28 0.5569355789999999 30 0.37014487800000001
+		3 6 0.073466798 28 0.54326765700000001 30 0.38326554499999999
+		4 6 0.0061629570000000002 8 0.034470253999999999 28 0.40589785699999997 
+		30 0.55346893200000002
+		4 6 0.0049350339999999996 8 0.031461028000000002 28 0.41907519500000001 
+		30 0.54452874299999987
+		4 6 0.054315741000000001 8 1.2621e-05 28 0.55510554499999998 
+		30 0.390566093
+		3 6 0.065078386000000002 28 0.56403108099999988 30 0.37089053300000002
+		4 6 0.0050588849999999999 8 0.029082182000000002 28 0.43313976700000001 
+		30 0.53271916599999991
+		4 6 0.029657863999999999 8 0.0016034020000000001 28 0.62023990099999993 
+		30 0.34849883300000001
+		4 6 1.1837e-05 8 0.034718053999999998 28 0.45542146900000002 
+		30 0.50984863999999985
+		3 6 0.028990241999999999 28 0.63608571999999997 30 0.33492403799999998
+		3 8 0.034416206999999997 28 0.40851618699999998 30 0.55706760599999994
+		3 8 0.040420022999999999 28 0.43920594200000002 30 0.5203740349999999
+		3 6 0.017413270000000002 28 0.63751689099999997 30 0.34506983899999999
+		3 6 0.018517993999999999 28 0.63321536099999998 30 0.34826664499999999
+		3 8 0.041291460000000002 28 0.45042477199999997 30 0.50828376799999997
+		3 6 0.038023410000000001 28 0.62237773100000005 30 0.33959885899999998
+		3 8 0.024582598000000001 28 0.39503559300000002 30 0.58038180900000003
+		3 8 0.12125556899999999 28 0.28917470699999998 30 0.58956972399999996
+		3 8 0.16366990300000001 28 0.29528611500000002 30 0.54104398200000003
+		3 8 0.124250416 28 0.300149322 30 0.57560026200000003
+		3 8 0.13157616499999999 28 0.33268519200000002 30 0.53573864299999996
+		3 8 0.12401891299999999 28 0.31652085899999999 30 0.55946022799999995
+		3 8 0.12437799300000001 28 0.31070721200000001 30 0.56491479500000008
+		3 8 0.13286066299999999 28 0.34586719199999999 30 0.52127214499999996
+		3 8 0.17554111999999999 28 0.27837785399999998 30 0.54608102599999997
+		3 8 0.16561450899999999 28 0.27539986900000002 30 0.55898562200000002
+		3 8 0.14089343500000001 28 0.30427190300000001 30 0.55483466200000009
+		3 8 0.13107134500000001 28 0.31469556900000001 30 0.55423308599999987
+		3 8 0.24736947300000001 28 0.284298512 30 0.46833201499999993
+		3 8 0.32143170199999999 28 0.22178085 30 0.4567874480000001
+		3 8 0.25002144300000001 28 0.284667485 30 0.46531107199999994
+		3 8 0.27863484300000002 28 0.24819229200000001 30 0.47317286499999989
+		3 8 0.22567991400000001 28 0.29065719699999998 30 0.48366288899999998
+		3 8 0.22415500499999999 28 0.26118395700000002 30 0.51466103800000007
+		3 8 0.24613943799999999 28 0.28472508400000002 30 0.46913547800000011
+		3 8 0.31030796799999999 28 0.165142593 30 0.52454943899999995
+		3 8 0.29030330700000001 28 0.164648981 30 0.54504771199999991
+		3 8 0.22868359599999999 28 0.20522184900000001 30 0.56609455499999994
+		3 8 0.23931095699999999 28 0.24691934099999999 30 0.51376970200000005
+		3 8 0.64738045399999999 28 0.177085679 30 0.17553386700000001
+		3 8 0.70019425800000001 28 0.14842987599999999 30 0.151375866
+		3 8 0.80661972799999992 28 0.13028336200000001 30 0.063096910000000006
+		3 8 0.80242629200000004 28 0.13739084400000001 30 0.060182864000000003
+		3 8 0.81852212099999999 28 0.135486897 30 0.045990982
+		3 8 0.63163550199999996 28 0.19714936499999999 30 0.17121513299999999
+		3 8 0.90656910000000002 28 0.041048460000000002 30 0.052382440000000002
+		4 8 0.99734777599999991 26 8.6278000000000003e-05 28 0.001388123 
+		30 0.0011778229999999999
+		4 8 0.99364900600000006 26 8.5983000000000007e-05 28 0.006211701 
+		30 5.3310000000000003e-05
+		4 8 0.97349512800000004 26 7.6000000000000006e-08 28 0.023348282000000001 
+		30 0.003156514
+		4 8 0.99713057500000002 26 0.00032279599999999998 28 0.00250914 
+		30 3.7489e-05
+		3 8 0.53453986999999992 28 0.159471945 30 0.30598818500000002
+		3 8 0.50516723900000005 28 0.18303692699999999 30 0.31179583399999999
+		3 8 0.50009997699999997 28 0.196616648 30 0.30328337500000002
+		3 8 0.80925072499999995 28 0.048493616000000003 30 0.14225565900000001
+		4 8 0.97763592200000005 26 0.019821192000000001 28 0.0020991289999999999 
+		30 0.00044375699999999997
+		4 8 0.8621817719999999 26 0.13480534999999999 28 0.001635844 
+		30 0.0013770340000000001
+		4 8 0.89447480499999998 26 0.097849499000000006 28 0.0032720929999999998 
+		30 0.0044036029999999999
+		4 8 0.99152378299999999 26 0.0038855790000000001 28 0.0023740969999999999 
+		30 0.0022165409999999998
+		4 8 0.98240556499999998 26 0.014732633 28 0.0010718730000000001 
+		30 0.001789929
+		4 8 0.871962931 26 0.12549197000000001 28 0.00078779999999999996 
+		30 0.0017572989999999999
+		4 8 0.85966962499999999 26 0.138595998 28 0.00086656000000000005 
+		30 0.000867817
+		4 8 0.97676524600000003 26 0.021831779999999999 28 0.001049506 
+		30 0.00035346800000000001
+		4 8 0.97832518400000001 26 0.0031604210000000001 28 0.0060040049999999998 
+		30 0.01251039
+		4 8 0.90799350600000006 26 0.084816394000000003 28 0.0016897080000000001 
+		30 0.0055003919999999998
+		3 8 0.72922099500000004 28 0.067933203999999997 30 0.20284580099999999
+		3 8 0.867268504 28 0.027257040999999999 30 0.10547445499999999
+		4 8 0.98658466200000006 26 0.0011178690000000001 28 0.0021031959999999999 
+		30 0.010194273
+		3 8 0.3681258 28 0.185420896 30 0.44645330399999994
+		2 8 0.35992738899999999 28 0.20720931500000001;
+	setAttr ".wl[1079:1232].w"
+		1 30 0.43286329600000006
+		3 8 0.35704865200000002 28 0.22710112099999999 30 0.41585022699999996
+		3 8 0.49635553899999996 28 0.13641118799999999 30 0.36723327300000003
+		3 8 0.47768071400000006 28 0.16512513500000001 30 0.35719415100000002
+		3 8 0.43313244799999995 28 0.20374906200000001 30 0.36311849000000002
+		3 8 0.40644925200000009 28 0.20496464 30 0.38858610799999999
+		3 8 0.40467435599999996 28 0.20161620299999999 30 0.39370944099999999
+		3 8 0.42990843600000006 28 0.17264969899999999 30 0.39744186500000001
+		3 8 0.49321715399999994 28 0.098261217999999997 30 0.40852162800000003
+		3 8 0.48329883599999995 28 0.088613494000000001 30 0.42808766999999998
+		3 8 0.962125279 28 0.0064113640000000001 30 0.031463356999999997
+		4 8 0.98485218399999996 26 0.0030993739999999998 28 0.001916348 
+		30 0.010132093999999999
+		3 8 0.70280081599999999 28 0.099476266999999993 30 0.197722917
+		3 8 0.79731732599999994 28 0.034289577000000002 30 0.16839309699999999
+		4 8 0.92169056800000004 26 4.5200000000000002e-07 28 0.007801138 
+		30 0.070507842000000001
+		4 8 0.868053517 26 1.2401e-05 28 0.040856227000000002 30 
+		0.091077854999999999
+		4 8 0.95361594100000002 26 0.013345932 28 0.012708204000000001 
+		30 0.020329923
+		4 8 0.85515765900000007 26 0.12544387900000001 28 0.010141206999999999 
+		30 0.0092572550000000007
+		3 8 0.64979046900000004 28 0.13826548799999999 30 0.211944043
+		3 8 0.80558691100000002 28 0.082789179000000004 30 0.11162391000000001
+		4 8 0.83235589900000007 26 0.13477693299999999 28 0.020899462000000001 
+		30 0.011967706
+		4 8 0.91535316099999997 26 0.018271669000000001 28 0.037510873 
+		30 0.028864297000000001
+		4 8 0.89780253300000001 26 0.013528093999999999 28 0.062393641999999999 
+		30 0.026275731
+		4 8 0.81332386000000001 26 0.14434835700000001 28 0.029709640999999998 
+		30 0.012618142000000001
+		3 8 0.78000861200000005 28 0.101139613 30 0.11885177500000001
+		3 8 0.61742130299999998 28 0.152044286 30 0.23053441099999999
+		4 8 0.782869696 26 3.275e-06 28 0.093454532000000007 30 0.12367249700000001
+		3 8 0.60409800199999997 28 0.154007899 30 0.241894099
+		4 8 0.82341322399999994 26 0.14047655000000001 28 0.023353800000000001 
+		30 0.012756426
+		4 8 0.91712123899999998 26 0.010261945999999999 28 0.045201911999999997 
+		30 0.027414903000000001
+		3 8 0.60236708699999997 28 0.13376821999999999 30 0.26386469299999998
+		4 8 0.80101480300000005 26 2.6800000000000002e-07 28 0.065540960999999995 
+		30 0.133443968
+		4 8 0.85923613300000001 26 0.120209025 28 0.0076288659999999998 
+		30 0.012925976
+		4 8 0.95038426799999998 26 0.0078001900000000002 28 0.012519272 
+		30 0.029296269999999999
+		3 8 0.64054014000000004 28 0.047364585000000001 30 0.31209527500000001
+		4 8 0.83481917700000008 26 3.5580000000000001e-06 28 0.014837945 
+		30 0.15033932
+		4 8 0.86545566500000004 26 0.118927591 28 0.0024254960000000001 
+		30 0.013191247999999999
+		4 8 0.95577530300000002 26 0.0083987119999999992 28 0.003071177 
+		30 0.032754808000000003
+		3 8 0.70269169800000009 28 0.056062140000000003 30 0.24124616199999999
+		3 8 0.81802614200000001 28 0.040956078999999999 30 0.14101777900000001
+		4 8 0.65042052299999997 26 0.347259541 28 0.00053770300000000005 
+		30 0.001782233
+		5 8 0.31143870499999998 10 0.0020044849999999999 26 0.68510617900000004 
+		28 0.00048026399999999999 30 0.00097036699999999997
+		5 8 0.031825137000000003 10 0.12660606499999999 26 0.84138562399999994 
+		28 6.6857e-05 30 0.000116317
+		5 8 0.00044244199999999998 10 0.38165748900000002 26 0.61789718800000004 
+		28 1.0950000000000001e-06 30 1.7859999999999999e-06
+		2 10 0.77947337100000003 26 0.220526629
+		2 10 0.96561260400000004 26 0.034387396000000001
+		1 10 1
+		1 10 1
+		10 10 0.85365510099999997 11 0.046595533000000001 12 0.00083817400000000002 
+		14 0.086272425 15 1.0999999999999999e-08 17 0.0018476639999999999 23 
+		0.010646212 24 1.9199999999999998e-06 25 6.9999999999999998e-09 26 0.000142953
 		1 56 1
 		1 56 1
 		1 56 1
@@ -28207,29 +28451,29 @@ createNode skinCluster -n "skinCluster1";
 		1 56 1
 		3 0 0.19866181499999999 1 0.012675072000000001 56 0.78866311300000003
 		3 0 0.20747986500000001 1 0.013730913000000001 56 0.778789222
-		3 0 0.20443481399999999 1 0.013992292 56 0.78157289399999996
-		3 0 0.24051618599999999 1 0.017819340999999999 56 0.74166447300000005
+		3 0 0.20443481399999999 1 0.013992292 56 0.78157289400000007
+		3 0 0.24051618599999999 1 0.017819340999999999 56 0.74166447299999994
 		3 0 0.28120599000000002 1 0.020968826999999999 56 0.69782518299999996
-		3 0 0.29199479 1 0.024939492000000001 56 0.68306571799999993
+		3 0 0.29199479 1 0.024939492000000001 56 0.68306571800000004
 		3 0 0.28725157299999998 1 0.022314156000000002 56 0.69043427099999999
-		3 0 0.29009964900000001 1 0.018456527 56 0.69144382399999993
+		3 0 0.29009964900000001 1 0.018456527 56 0.69144382400000004
 		3 0 0.27899788800000003 1 0.016293722 56 0.70470838999999996
-		3 0 0.26955368699999999 1 0.01529342 56 0.71515289299999996
-		3 0 0.27055467100000002 1 0.014469486 56 0.71497584299999994
+		3 0 0.26955368699999999 1 0.01529342 56 0.71515289300000007
+		3 0 0.27055467100000002 1 0.014469486 56 0.71497584300000006
 		2 0 0.0075832249999999999 56 0.99241677500000003
 		1 56 1
 		2 0 0.00087030799999999998 56 0.99912969200000001
 		1 56 1
 		1 56 1
 		1 56 1
-		3 0 0.20700601099999999 1 0.012328334999999999 56 0.78066565399999999
+		3 0 0.20700601099999999 1 0.012328334999999999 56 0.7806656540000001
 		5 0 0.013880791 1 0.039351311999999999 2 0.92840060099999999 
 		6 0.018339564999999999 56 2.7730999999999999e-05
-		4 0 0.052100502999999999 1 0.13334816299999999 2 0.80811958400000006 
+		4 0 0.052100502999999999 1 0.13334816299999999 2 0.80811958399999995 
 		56 0.00643175
 		5 0 0.012252321 1 0.033237464000000001 2 0.90336243699999996 
 		6 0.051104538999999997 56 4.3238999999999997e-05
-		5 0 0.041836406999999999 1 0.111286051 2 0.84543114599999991 
+		5 0 0.041836406999999999 1 0.111286051 2 0.84543114600000002 
 		6 0.001302302 56 0.00014409399999999999
 		5 0 0.010277499000000001 1 0.026501642999999998 2 0.87563008500000006 
 		6 0.087527406000000002 56 6.3367000000000005e-05
@@ -28246,35 +28490,35 @@ createNode skinCluster -n "skinCluster1";
 		1 56 1
 		5 0 0.026640285 1 0.073341730999999993 2 0.888008872 6 
 		2.8619999999999999e-06 56 0.01200625
-		5 0 0.039889834999999998 1 0.087538699999999997 2 0.86951627500000006 
+		5 0 0.039889834999999998 1 0.087538699999999997 2 0.86951627499999995 
 		6 0.0025795179999999998 56 0.00047567200000000001
-		4 0 0.122417356 1 0.20704879300000001 2 0.6691058769999999 
+		4 0 0.122417356 1 0.20704879300000001 2 0.66910587700000002 
 		56 0.001427974
-		5 0 0.011046172 1 0.022171297999999999 2 0.83494801699999999 
-		6 0.13162942799999999 56 0.00020508500000000001
-		5 0 0.011359345999999999 1 0.021261302999999999 2 0.86806090199999997 
-		6 0.098892034000000004 56 0.00042641499999999998
+		6 0 0.011004496000000001 1 0.022087648000000001 2 0.83179782000000002 
+		6 0.13113279999999999 28 0.0037729249999999999 56 0.00020431099999999999
+		6 0 0.011358976 1 0.021260610999999999 2 0.86803266300000004 
+		6 0.098888816000000004 28 3.2533000000000002e-05 56 0.00042640100000000003
 		5 0 0.041609726999999999 1 0.080337067999999998 2 0.87292055400000002 
 		6 0.0043293339999999998 56 0.00080331700000000001
-		5 0 0.0095476720000000001 1 0.021935791999999999 2 0.85333149500000005 
-		6 0.115080091 56 0.00010495
+		6 0 0.0095464699999999996 1 0.021933030999999999 2 0.85322410800000004 
+		6 0.115065609 28 0.000125845 56 0.000104937
 		4 0 0.102272681 1 0.16791690300000001 2 0.726117448 56 
 		0.003692968
 		4 0 0.11680336199999999 1 0.18841765799999999 2 0.69262162300000008 
 		56 0.0021573569999999999
-		5 0 0.035588388999999998 1 0.066589008000000005 2 0.88608194300000009 
+		5 0 0.035588388999999998 1 0.066589008000000005 2 0.88608194299999998 
 		6 0.010380863000000001 56 0.001359797
-		5 0 0.0096098380000000008 1 0.018677890999999999 2 0.893034561 
-		6 0.078334442000000004 56 0.00034326799999999998
-		5 0 0.0066034839999999997 1 0.016929907000000001 2 0.94051365099999995 
+		6 0 0.0095886229999999992 1 0.018636658 2 0.89106308400000001 
+		6 0.078161510000000003 28 0.002207615 56 0.00034251000000000003
+		5 0 0.0066034839999999997 1 0.016929907000000001 2 0.94051365100000006 
 		6 0.03558327 56 0.00036968800000000002
 		1 56 1
 		2 2 0.97027219899999995 6 0.029727801000000002
 		4 0 0.124252486 1 0.22833863500000001 2 0.61172844199999998 
 		56 0.035680437000000002
-		4 0 0.052505403999999999 1 0.14645650299999999 2 0.7862877949999999 
+		4 0 0.052505403999999999 1 0.14645650299999999 2 0.78628779500000001 
 		56 0.014750298
-		5 0 0.040291371999999999 1 0.098566246999999996 2 0.85184994600000008 
+		5 0 0.040291371999999999 1 0.098566246999999996 2 0.85184994599999997 
 		6 0.0090318940000000004 56 0.00026054099999999998
 		4 0 0.032415415000000003 1 0.083175425999999997 2 0.88246049199999999 
 		56 0.0019486670000000001
@@ -28289,25 +28533,25 @@ createNode skinCluster -n "skinCluster1";
 		5 0 0.00026927899999999998 1 0.00073263400000000002 2 0.86583022600000004 
 		6 0.13316692299999999 56 9.3799999999999996e-07
 		2 2 0.93661700700000006 6 0.063382992999999999
-		5 0 0.0013452589999999999 1 0.0040291220000000004 2 0.97245674600000009 
+		5 0 0.0013452589999999999 1 0.0040291220000000004 2 0.97245674599999998 
 		6 0.022167353000000001 56 1.5200000000000001e-06
 		5 0 0.0027185379999999999 1 0.0083216999999999996 2 0.98883924000000001 
 		6 0.000117929 56 2.593e-06
-		2 2 0.83662132700000003 6 0.163378673
-		2 2 0.780925329 6 0.219074671
-		2 2 0.700915332 6 0.299084668
-		5 0 0.00097503599999999998 1 0.002255997 2 0.72753298099999997 
-		6 0.26922552599999999 56 1.046e-05
-		5 0 0.00053731899999999997 1 0.0013912390000000001 2 0.78375858200000004 
-		6 0.214309628 56 3.2320000000000001e-06
-		2 2 0.87976221600000004 6 0.120237784
+		3 2 0.80676440400000005 6 0.157548097 28 0.035687498999999998
+		3 2 0.73937757599999998 6 0.20741919 28 0.053203234000000002
+		3 2 0.63791303199999994 6 0.27220121800000002 28 0.08988575
+		6 0 0.000924605 1 0.0021393100000000002 2 0.68990281999999992 
+		6 0.25530038300000002 28 0.051722962999999997 56 9.9189999999999994e-06
+		6 0 0.00053712699999999998 1 0.0013907399999999999 2 0.78347748800000006 
+		6 0.21423276599999999 28 0.00035864799999999999 56 3.2310000000000001e-06
+		3 2 0.87507704800000008 6 0.119597459 28 0.0053254929999999997
 		5 0 0.0057434909999999999 1 0.012801528 2 0.91878321200000002 
 		6 0.062494698000000001 56 0.000177071
 		5 0 0.095542568999999994 1 0.17220141999999999 2 0.72861611400000004 
 		6 0.00028876800000000001 56 0.003351129
 		4 0 0.019879746 1 0.067437896999999997 2 0.74321111399999995 
 		56 0.16947124299999999
-		4 0 0.068600339999999996 1 0.17329239599999999 2 0.72386154200000008 
+		4 0 0.068600339999999996 1 0.17329239599999999 2 0.72386154199999997 
 		56 0.034245721999999999
 		4 0 0.077603509000000001 1 0.19104575600000001 2 0.72447424999999999 
 		56 0.0068764849999999999
@@ -28316,22 +28560,31 @@ createNode skinCluster -n "skinCluster1";
 		1 2 1
 		2 2 0.84230466800000003 3 0.15769533199999999
 		2 2 0.99054471899999996 6 0.0094552809999999994
-		2 2 0.131096188 6 0.868903812
-		3 2 0.57531018799999989 3 0.148350539 6 0.276339273
-		4 2 0.58729451799999999 3 0.161803487 4 6.1489999999999999e-06 
-		6 0.25089584599999998
-		3 2 0.57304812999999988 3 0.10404632699999999 6 0.32290554300000002
-		3 2 0.5599013530000001 3 0.033867785999999997 6 0.406230861
-		3 2 0.70067460600000009 3 0.11361713 6 0.18570826400000001
-		4 2 0.61899461499999997 3 0.173678579 4 4.9649999999999999e-06 
-		6 0.20732184100000001
-		3 2 0.42234585699999999 3 0.030746509000000002 6 0.54690763399999998
-		3 2 0.62549032299999996 3 0.18241360100000001 6 0.192096076
-		2 2 0.79945371200000004 6 0.20054628799999999
-		3 2 0.69742327199999998 3 0.24148008100000001 6 0.061096646999999997
-		2 2 0.44905048800000003 6 0.55094951199999997
-		2 2 0.33729817499999998 6 0.66270182500000008
-		2 2 0.32935393299999999 6 0.67064606700000007
+		4 2 0.055762274000000001 6 0.36959162400000001 28 0.56540729700000003 
+		30 0.0092388049999999992
+		4 2 0.49917836499999996 3 0.128719048 6 0.239770804 28 
+		0.13233178300000001
+		5 2 0.52500727800000002 3 0.144642943 4 5.4960000000000004e-06 
+		6 0.22428635199999999 28 0.10605793099999999
+		4 2 0.48005947199999993 3 0.087162703999999994 6 0.27050758200000002 
+		28 0.16227024200000001
+		4 2 0.45739213199999995 3 0.027667120999999999 6 0.33185631399999999 
+		28 0.18308443299999999
+		4 2 0.69713027100000002 3 0.113042402 6 0.184768866 28 
+		0.0050584610000000002
+		5 2 0.57267305800000001 3 0.16068159600000001 4 4.5940000000000004e-06 
+		6 0.191807214 28 0.074833538000000005
+		4 2 0.32504221 3 0.023662866000000001 6 0.42090638199999997 
+		28 0.230388542
+		2 2 0.59150495600000008 3 0.172502347;
+	setAttr ".wl[1232:1515].w"
+		2 6 0.18165873499999999 28 0.054333962
+		3 2 0.79733647100000005 6 0.20001516899999999 28 0.0026483600000000002
+		4 2 0.69742179700000007 3 0.24147957 6 0.061096517000000003 
+		28 2.1160000000000002e-06
+		3 2 0.34009147099999998 6 0.41726539799999995 28 0.24264313100000001
+		3 2 0.21729441899999999 6 0.42692614200000006 28 0.35577943899999998
+		3 2 0.21393326600000001 6 0.43562104299999999 28 0.350445691
 		2 2 0.91229209 6 0.08770791
 		3 2 0.71681675199999995 3 0.26404017800000001 6 0.019143070000000002
 		3 2 0.83955360499999998 3 0.159917858 6 0.00052853700000000004
@@ -28375,242 +28628,271 @@ createNode skinCluster -n "skinCluster1";
 		1 56 1
 		1 56 1
 		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		3 2 0.208655276 6 0.43641334000000004 28 0.35493138400000002
+		3 2 0.22222133699999999 6 0.42307635700000007 28 0.35470230600000002
+		3 6 0.036303614999999997 28 0.591479596 30 0.37221678899999999
+		4 2 0.0072894969999999998 6 0.209602013 28 0.75580271099999996 
+		30 0.027305778999999999
+		4 2 0.0027146850000000001 6 0.19698987900000001 28 0.78983642399999998 
+		30 0.010459012
+		3 6 0.038066315000000003 28 0.63324125799999997 30 0.32869242700000001
+		4 2 0.0034418560000000001 6 0.194824038 28 0.78763166399999995 
+		30 0.014102442
+		4 2 0.0023715139999999999 6 0.19754703500000001 28 0.735744803 
+		30 0.064336647999999996
+		3 2 0.233644042 6 0.41243089599999988 28 0.35392506200000001
+		3 2 0.23930899 6 0.41127222399999996 28 0.34941878599999998
+		3 2 0.24813231799999999 6 0.41350004500000009 28 0.338367637
+		3 2 0.31242116800000003 6 0.40370758699999987 28 0.28387124499999999
+		4 2 0.36403717400000002 3 5.1028e-05 6 0.40393845499999992 
+		28 0.231973343
+		3 2 0.27458313000000001 6 0.40735119399999992 28 0.31806567600000002
+		3 2 0.025158918999999998 6 0.23882437500000001 28 0.73601670600000002
+		3 2 0.014117059 6 0.28643856400000001 28 0.69944437699999995
+		4 2 0.012517548 6 0.290491006 28 0.6969913430000001 30 1.03e-07
+		4 2 0.0077296179999999997 6 0.29277472700000001 28 0.69923882299999995 
+		30 0.00025683200000000002
+		3 2 0.077963402000000001 6 0.36717395899999999 28 0.55486263899999999
+		3 2 0.090704564000000001 6 0.37904363200000002 28 0.53025180400000005
+		3 2 0.053171393999999997 6 0.308637308 28 0.63819129800000007
+		4 2 0.0076180869999999999 6 0.21990185600000001 28 0.69597933400000001 
+		30 0.076500723000000007
+		3 2 0.076218642000000003 6 0.37998290600000001 28 0.54379845199999999
+		3 2 0.060993203000000003 6 0.38548769900000002 28 0.55351909799999999
+		3 2 0.050382519000000001 6 0.37874860900000001 28 0.57086887199999992
+		4 2 0.0039666270000000003 6 0.19219035100000001 28 0.78068712500000004 
+		30 0.023155897000000002
+		3 2 0.014581774 6 0.28474038899999998 28 0.70067783700000008
+		3 2 0.068717595000000006 6 0.38388364699999999 28 0.54739875799999993
+		4 2 0.33997927300000003 3 3.7300000000000002e-07 6 0.40500939899999994 
+		28 0.25501095499999998
+		4 2 0.71832842100000005 3 0.001968348 6 0.25574430599999998 
+		28 0.023958924999999999
+		3 2 0.44283429299999993 6 0.35880699100000002 28 0.19835871599999999
+		3 2 0.52888591499999993 6 0.32514693099999997 28 0.14596715399999999
+		3 2 0.38243368500000002 6 0.38339363099999996 28 0.23417268399999999
+		3 2 0.38748806199999997 6 0.38452146700000001 28 0.227990471
+		3 2 0.41332833999999996 6 0.37800210400000001 28 0.20866955600000001
+		3 2 0.48460993999999996 6 0.349172604 28 0.16621745600000001
+		3 2 0.43623965300000006 6 0.358651787 28 0.20510856
+		4 2 0.0067517999999999996 6 0.23519269300000001 28 0.67412125099999998 
+		30 0.083934255999999999
+		4 2 0.0060910499999999998 6 0.246495872 28 0.65972094400000003 
+		30 0.087692134000000005
+		4 2 0.0048842599999999996 6 0.25113657299999997 28 0.64756960699999999 
+		30 0.096409560000000005
+		4 2 0.017689027999999999 6 0.315762602 28 0.62255993200000004 
+		30 0.043988437999999998
+		4 2 0.018484978999999999 6 0.30163025599999999 28 0.64404949899999997 
+		30 0.035835265999999998
+		4 2 0.022514060999999998 6 0.29348160600000001 28 0.65621378300000011 
+		30 0.027790550000000001
+		4 2 0.029324948 6 0.28642150799999999 28 0.66963687099999991 
+		30 0.014616673
+		3 2 0.035304693999999998 6 0.27819485900000002 28 0.68650044700000001
+		3 2 0.306320447 6 0.45755526399999996 28 0.23612428899999999
+		3 2 0.56484645199999994 6 0.34584445899999999 28 0.089309088999999994
+		4 2 0.0043822740000000002 6 0.22126220399999999 28 0.70246632600000003 
+		30 0.071889196000000002
+		4 2 0.017613797 6 0.31340665000000001 28 0.66041671199999996 
+		30 0.0085628409999999999
+		4 2 0.068431649999999997 6 0.37910875700000002 28 0.55244876900000006 
+		30 1.0824e-05
+		3 6 0.13023534 28 0.69890140000000001 30 0.17086325999999999
+		4 2 3.2291e-05 6 0.150538377 28 0.66707433300000007 30 0.18235499899999999
+		4 2 0.00053580700000000002 6 0.17458892200000001 28 0.65538905800000002 
+		30 0.169486213
+		4 2 0.00067049999999999998 6 0.17919611899999999 28 0.64202774600000001 
+		30 0.17810563500000001
+		4 2 0.00016115699999999999 6 0.170522808 28 0.63592270300000009 
+		30 0.193393332
+		5 2 2.6029999999999999e-06 6 0.13180682199999999 8 4.0000000000000002e-09 
+		28 0.68857720299999992 30 0.179613368
+		3 6 0.10349283200000001 28 0.7152284029999999 30 0.18127876500000001
+		3 6 0.11916077799999999 28 0.74596149999999994 30 0.13487772200000001
+		3 6 0.118500599 28 0.73956539399999999 30 0.141934007
+		3 6 0.12427716 28 0.72721171299999998 30 0.14851112699999999
+		4 2 0.052142394000000002 6 0.35711689200000002 28 0.585542428 
+		30 0.0051982859999999999
+		4 2 0.055885247999999998 6 0.35622515199999999 28 0.58730258499999999 
+		30 0.00058701499999999998
+		4 2 0.065424478999999994 6 0.35017946799999999 28 0.58438984299999996 
+		30 6.2099999999999998e-06
+		3 2 0.074562482999999999 6 0.34613849600000002 28 0.57929902099999997
+		3 2 0.086885588999999999 6 0.36532267099999999 28 0.54779173999999997
+		3 2 0.103574311 6 0.38934162 28 0.50708406900000003
+		3 2 0.13842169700000001 6 0.44335966900000007 28 0.41821863399999998
+		3 2 0.16115442399999999 6 0.44163903600000004 28 0.39720654
+		3 2 0.17276198400000001 6 0.42973494699999998 28 0.39750306899999999
+		3 2 0.17066619699999999 6 0.41407250499999998 28 0.41526129800000006
+		3 2 0.15821721799999999 6 0.39874337599999998 28 0.44303940599999997
+		3 2 0.14647159900000001 6 0.39922287899999997 28 0.45430552200000007
+		3 2 0.13800391300000001 6 0.405968999 28 0.45602708799999997
+		3 2 0.13558060199999999 6 0.40153054100000002 28 0.4628888570000001
+		3 2 0.13180151600000001 6 0.39707048 28 0.47112800399999999
+		3 2 0.12397116 6 0.40174107799999997 28 0.47428776200000006
+		3 2 0.11578237500000001 6 0.41185856799999998 28 0.47235905699999997
+		4 2 0.11562577 6 0.41310374700000002 28 0.47126897599999995 
+		30 1.5069999999999999e-06
+		4 2 0.119207839 6 0.41198545600000003 28 0.46874474400000005 
+		30 6.1960999999999998e-05
+		3 2 0.19142393099999999 6 0.43548018399999999 28 0.37309588500000002
+		3 2 0.41091547900000008 6 0.39876695600000001 28 0.19031756499999999
+		3 2 0.51637138400000004 6 0.34559190099999998 28 0.138036715
+		3 2 0.65719205999999997 6 0.26325678299999999 28 0.079551156999999997
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
 		1 56 1;
-	setAttr ".wl[1282:1615].w"
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		2 2 0.32346214200000001 6 0.67653785799999999
-		2 2 0.34437026399999998 6 0.65562973600000007
-		1 6 1
-		2 2 0.033608955000000003 6 0.96639104499999995
-		2 2 0.013593505000000001 6 0.98640649499999999
-		1 6 1
-		2 2 0.017359801000000001 6 0.98264019899999999
-		2 2 0.011862404 6 0.98813759599999995
-		2 2 0.36163613300000003 6 0.63836386700000003
-		2 2 0.36783876599999998 6 0.63216123400000002
-		2 2 0.37503050300000002 6 0.62496949700000004
-		2 2 0.43626396200000001 6 0.56373603800000005
-		3 2 0.47399028599999998 3 6.6440999999999996e-05 6 0.5259432730000001
-		2 2 0.40265333599999997 6 0.59734666400000003
-		2 2 0.095304966000000005 6 0.90469503399999995
-		2 2 0.046969874000000002 6 0.95303012600000003
-		2 2 0.041310872999999998 6 0.95868912699999997
-		2 2 0.025722152000000002 6 0.97427784799999995
-		2 2 0.17514459299999999 6 0.82485540700000004
-		2 2 0.19309188299999999 6 0.80690811699999998
-		2 2 0.146959964 6 0.853040036
-		2 2 0.033483161999999997 6 0.96651683799999999
-		2 2 0.16707230000000001 6 0.83292770000000005
-		2 2 0.13660876199999999 6 0.86339123800000006
-		2 2 0.117405884 6 0.88259411600000004
-		2 2 0.020221698999999999 6 0.97977830099999996
-		2 2 0.048715986000000003 6 0.95128401399999996
-		2 2 0.15182811900000001 6 0.84817188099999996
-		3 2 0.45635472799999999 3 4.9999999999999998e-07 6 0.54364477199999994
-		3 2 0.735961262 3 0.002016665 6 0.26202207300000002
-		2 2 0.55240953999999998 6 0.44759046000000002
-		2 2 0.61928053100000002 6 0.38071946899999998
-		2 2 0.49937326300000001 6 0.50062673700000004
-		2 2 0.50192134600000005 6 0.49807865400000001
-		2 2 0.52232078599999998 6 0.47767921400000002
-		2 2 0.58121862099999999 6 0.41878137900000001
-		2 2 0.54880406400000004 6 0.45119593600000002
-		2 2 0.027906403999999999 6 0.972093596
-		2 2 0.024114668999999998 6 0.97588533099999997
-		2 2 0.019077588999999999 6 0.98092241099999999
-		2 2 0.053048258000000001 6 0.94695174199999999
-		2 2 0.057744765000000003 6 0.94225523499999997
-		2 2 0.071248006000000003 6 0.92875199399999997
-		2 2 0.092874989000000005 6 0.90712501099999998
-		2 2 0.11261481399999999 6 0.88738518600000005
-		2 2 0.40100823099999999 6 0.59899176900000006
-		2 2 0.62023947499999998 6 0.37976052500000002
-		2 2 0.019421147 6 0.98057885300000003
-		2 2 0.053210602000000003 6 0.94678939799999995
-		2 2 0.152906082 6 0.847093918
-		1 6 1
-		2 2 0.00021445700000000001 6 0.999785543
-		2 2 0.0030595750000000001 6 0.99694042500000002
-		2 2 0.0037277629999999998 6 0.996272237
-		2 2 0.00094418699999999998 6 0.99905581300000001
-		2 2 1.9755e-05 6 0.99998024500000005
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		2 2 0.12740674699999999 6 0.87259325300000001
-		2 2 0.13560746900000001 6 0.86439253100000002
-		2 2 0.15742025600000001 6 0.84257974400000002
-		2 2 0.17723391799999999 6 0.82276608200000001
-		2 2 0.19213622799999999 6 0.80786377200000004
-		2 2 0.21012571199999999 6 0.78987428800000004
-		2 2 0.23792734800000001 6 0.76207265199999996
-		2 2 0.267346007 6 0.732653993
-		2 2 0.28674334299999998 6 0.71325665700000007
-		2 2 0.291867455 6 0.708132545
-		2 2 0.28407255300000001 6 0.71592744699999999
-		2 2 0.26841319600000002 6 0.73158680399999998
-		2 2 0.25369629599999999 6 0.74630370400000001
-		2 2 0.252425599 6 0.74757440100000006
-		2 2 0.249212507 6 0.75078749300000003
-		2 2 0.235815624 6 0.764184376
-		2 2 0.21943402400000001 6 0.78056597599999999
-		2 2 0.21868604999999999 6 0.78131395000000003
-		2 2 0.22441517999999999 6 0.77558482000000006
-		2 2 0.305348022 6 0.694651978
-		2 2 0.50750202900000008 6 0.49249797099999998
-		2 2 0.59906424400000002 6 0.40093575599999998
-		2 2 0.71399085900000003 6 0.28600914100000002
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
+	setAttr ".wl[1516:1721].w"
 		1 56 1
 		1 56 1
 		1 56 1
@@ -28620,14 +28902,14 @@ createNode skinCluster -n "skinCluster1";
 		1 56 1
 		1 56 1
 		2 0 0.026789917 56 0.973210083
-		3 0 0.284804591 1 0.021746542000000001 56 0.69344886700000008
-		4 0 0.100170513 1 0.16515285399999999 2 0.7311341830000001 
+		3 0 0.284804591 1 0.021746542000000001 56 0.69344886699999997
+		4 0 0.100170513 1 0.16515285399999999 2 0.73113418299999999 
 		56 0.0035424499999999999
-		5 0 0.036795368000000002 1 0.068165713000000003 2 0.89070411900000002 
-		6 0.002966691 56 0.0013681089999999999
-		5 0 0.011598905 1 0.021594225000000002 2 0.84520530199999999 
-		6 0.121186276 56 0.00041529199999999999
-		2 2 0.74559312700000002 6 0.25440687299999998
+		6 0 0.036786077 1 0.068148502 2 0.89047923399999995 6 
+		0.0029659420000000001 28 0.000252482 56 0.0013677629999999999
+		6 0 0.011558607 1 0.021519201000000002 2 0.8422688559999999 
+		6 0.12076524600000001 28 0.0034742409999999999 56 0.00041384899999999999
+		3 2 0.69542469800000006 6 0.23728869799999999 28 0.067286604
 		1 56 1
 		1 56 1
 		1 56 1
@@ -28637,43 +28919,49 @@ createNode skinCluster -n "skinCluster1";
 		3 0 0.29588547900000001 1 0.024165600999999998 56 0.67994891999999996
 		4 0 0.11170493200000001 1 0.17741425799999999 2 0.70805196800000003 
 		56 0.0028288419999999998
-		5 0 0.040479453999999998 1 0.074946786000000001 2 0.87731577799999994 
-		6 0.0061783480000000002 56 0.0010796340000000001
-		5 0 0.012374362 1 0.023404253999999999 2 0.83382515600000007 
-		6 0.130076847 56 0.00031938099999999998
-		2 2 0.69364127500000006 6 0.306358725
+		6 0 0.040406303999999997 1 0.074811349999999999 2 0.87573038900000011 
+		6 0.0061671829999999997 28 0.001807091 56 0.0010776830000000001
+		6 0 0.012033498 1 0.022759562000000001 2 0.81085666099999998 
+		6 0.12649375800000001 28 0.027545937999999999 56 0.00031058300000000002
+		3 2 0.62419118200000001 6 0.27568488400000002 28 0.100123934
 		2 2 0.92216140499999999 6 0.077838594999999997
 		2 2 0.99395174900000005 6 0.0060482510000000001
-		2 2 0.69154080800000006 6 0.30845919199999999
-		2 2 0.833187593 6 0.166812407
+		3 2 0.6433141389999999 6 0.28694786700000002 28 0.069737993999999998
+		3 2 0.82505892200000008 6 0.16518496699999999 28 0.0097561109999999996
 		2 2 0.93599220100000002 6 0.064007799000000004
 		2 2 0.99639048799999996 6 0.0036095120000000001
-		2 2 0.74477270299999998 6 0.25522729700000002
-		2 2 0.86219898800000006 6 0.137801012
+		3 2 0.70525508999999997 6 0.24168494500000001 28 0.053059965000000001
+		3 2 0.85670522199999999 6 0.136922971 28 0.0063718070000000002
 		2 2 0.95320909300000001 6 0.046790907
 		2 2 0.998481811 6 0.0015181890000000001
-		2 2 0.81124310600000005 6 0.18875689400000001
-		2 2 0.89284276600000001 6 0.107157234
+		3 2 0.78604659600000004 6 0.182894268 28 0.031059136000000001
+		3 2 0.89224356900000001 6 0.10708532 28 0.00067111099999999995
 		2 2 0.95865775100000006 6 0.041342248999999998
 		2 2 0.99982904399999994 6 0.00017095599999999999
-		2 2 0.73109784 6 0.26890216
+		3 2 0.70625980799999999 6 0.25976658200000002 28 0.033973610000000001
 		2 2 0.99267007900000004 6 0.0073299209999999997
 		2 2 0.92334074899999996 6 0.076659250999999998
-		2 2 0.81598639400000006 6 0.184013606
-		2 2 0.61960264900000006 6 0.38039735099999999
-		2 2 0.38167926600000002 6 0.61832073399999998
-		2 2 0.235136491 6 0.764863509
-		2 2 0.11401883 6 0.88598116999999998
-		2 2 0.017591451000000001 6 0.98240854899999996
-		2 2 0.010744515 6 0.98925548500000005
-		1 6 1
-		2 2 4.634e-06 6 0.99999536600000005
-		2 2 0.013918938 6 0.98608106200000001
-		2 2 0.065253678999999995 6 0.93474632099999999
-		2 2 0.15344381800000001 6 0.84655618200000005
-		2 2 0.26118535300000001 6 0.73881464699999999
-		2 2 0.37281639599999999 6 0.62718360400000006
-		2 2 0.55949845100000006 6 0.44050154899999999
+		3 2 0.81316363899999999 6 0.18337704499999999 28 0.003459316
+		3 2 0.56717102000000008 6 0.348207604 28 0.084621375999999998
+		3 2 0.29171139699999998 6 0.47257271100000003 28 0.23571589200000001
+		3 2 0.13929670599999999 6 0.45311115499999999 28 0.40759213900000002
+		3 2 0.049660955999999999 6 0.38588952700000001 28 0.56444951700000001
+		4 2 0.0053480819999999997 6 0.29866791100000001 28 0.69598128500000001 
+		30 2.7219999999999999e-06
+		4 2 0.002168246 6 0.19963209800000001 28 0.74982640599999995 
+		30 0.04837325
+		3 6 0.104309445 28 0.72574532699999994 30 0.169945228
+		4 2 7.0699999999999996e-07 6 0.15259256500000001 28 0.66268007999999989 
+		30 0.18472664799999999
+		4 2 0.0034056249999999998 6 0.24127000500000001 28 0.67197895799999996 
+		30 0.083345411999999994
+		4 2 0.022528357999999998 6 0.322714371 28 0.63204665199999999 
+		30 0.022710619000000001
+		4 2 0.069457001000000004 6 0.383197283 28 0.54690696700000008 
+		30 0.000438749
+		3 2 0.14957653100000001 6 0.42310692500000002 28 0.42731654399999996
+		3 2 0.25678032200000001 6 0.43197780299999999 28 0.311241875
+		3 2 0.45191105300000006 6 0.35579637200000003 28 0.19229257499999999
 		1 56 1
 		1 56 1
 		1 56 1
@@ -28701,29 +28989,38 @@ createNode skinCluster -n "skinCluster1";
 		1 56 1
 		2 0 0.045066769999999999 56 0.95493322999999997
 		3 0 0.29981033499999998 1 0.022297701999999999 56 0.67789196299999999
-		4 0 0.106894909 1 0.171006189 2 0.71880486299999991 56 
+		4 0 0.106894909 1 0.171006189 2 0.71880486300000002 56 
 		0.0032940389999999999
-		5 0 0.036809933000000003 1 0.068788803999999995 2 0.88529655499999993 
-		6 0.007879535 56 0.001225173
-		5 0 0.011557323 1 0.021675794000000002 2 0.83704506600000006 
-		6 0.12935491299999999 56 0.00036690399999999998
-		2 2 0.51700875099999999 6 0.48299124900000001
-		2 2 0.34931203900000002 6 0.65068796100000004
-		2 2 0.238531938 6 0.76146806200000006
-		2 2 0.143537251 6 0.85646274899999997
-		2 2 0.057700386999999999 6 0.94229961299999998
-		2 2 0.015979140999999999 6 0.98402085900000003
-		2 2 0.001257944 6 0.99874205599999999
-		1 6 1
-		1 6 1
-		2 2 0.012733289 6 0.98726671099999996
-		2 2 0.023910994000000001 6 0.97608900600000004
-		2 2 0.119863779 6 0.880136221
-		2 2 0.24355368599999999 6 0.75644631400000006;
-	setAttr ".wl[1616:1942].w"
-		3 2 0.38930477099999999 3 0.0088355399999999994 6 0.60185968900000009
-		3 2 0.6303495979999999 3 0.038122535999999999 6 0.331527866
-		3 2 0.803569855 3 0.054186835000000003 6 0.14224331000000001
+		6 0 0.036680191000000001 1 0.068546347999999993 2 0.88217620199999991 
+		6 0.0078517629999999995 28 0.0035246409999999998 56 0.0012208550000000001
+		6 0 0.0112868 1 0.021168428999999999 2 0.81745235199999999 
+		6 0.126327103 28 0.023407001 56 0.000358315
+		3 2 0.40322889200000006 6 0.37669773499999998 28 0.22007337299999999
+		3 2 0.22867333000000001 6 0.42596580399999995 28 0.34536086599999999
+		4 2 0.13009913300000001 6 0.41531685499999998 28 0.454557196 
+		30 2.6815999999999999e-05
+		4 2 0.063765416000000005 6 0.38047756599999999 28 0.54857319500000001 
+		30 0.0071838229999999998
+		4 2 0.019878930999999999 6 0.324640965 28 0.61639721700000005 
+		30 0.039082886999999997
+		4 2 0.0040591830000000001 6 0.249970951 28 0.65081258500000005 
+		30 0.095157280999999996
+		4 2 0.00020917700000000001 6 0.16607601899999999 28 0.64356550400000001 
+		30 0.19014929999999999
+		3 6 0.034086810000000002 28 0.6333448639999999 30 0.33256832600000003
+		3 6 0.114131181 28 0.74173037900000005 30 0.14413844000000001
+		4 2 0.0025410430000000002 6 0.19701800899999999 28 0.77425619700000003 
+		30 0.026184750999999999
+		4 2 0.007217378 6 0.29462612900000001 28 0.69812168299999999 
+		30 3.481e-05
+		3 2 0.053145913000000003 6 0.39024001899999999 28 0.55661406800000002
+		3 2 0.14695045700000001 6 0.45640915499999996 28 0.39664038800000001
+		4 2 0.29973886300000002 3 0.0068027799999999996 6 0.46339205899999997 
+		28 0.230066298
+		4 2 0.58217274399999996 3 0.035208876 6 0.30618959299999998 
+		28 0.076428786999999998
+		4 2 0.80134126899999991 3 0.054036555 6 0.14184881899999999 
+		28 0.0027733570000000002
 		3 2 0.90803165699999999 3 0.037309113999999997 6 0.054659228999999997
 		1 56 1
 		1 56 1
@@ -28743,7 +29040,7 @@ createNode skinCluster -n "skinCluster1";
 		2 0 0.16388466199999999 56 0.83611533800000004
 		2 0 0.15936251500000001 56 0.84063748500000002
 		2 0 0.14116042400000001 56 0.85883957600000005
-		2 2 0.77596178000000005 6 0.22403822000000001
+		3 2 0.77536443099999997 6 0.223865752 28 0.00076981700000000001
 		2 2 0.88999740999999999 6 0.11000259
 		2 2 0.96115569499999998 6 0.038844305000000003
 		2 2 0.99966261499999998 6 0.000337385
@@ -28776,22 +29073,22 @@ createNode skinCluster -n "skinCluster1";
 		2 0 0.029388456 56 0.97061154400000005
 		1 56 1
 		3 0 0.20747986500000001 1 0.013730913000000001 56 0.778789222
-		3 0 0.20443481399999999 1 0.013992292 56 0.78157289399999996
-		3 0 0.24051618599999999 1 0.017819340999999999 56 0.74166447300000005
+		3 0 0.20443481399999999 1 0.013992292 56 0.78157289400000007
+		3 0 0.24051618599999999 1 0.017819340999999999 56 0.74166447299999994
 		3 0 0.28120599000000002 1 0.020968826999999999 56 0.69782518299999996
-		3 0 0.29199479 1 0.024939492000000001 56 0.68306571799999993
+		3 0 0.29199479 1 0.024939492000000001 56 0.68306571800000004
 		3 0 0.28725157299999998 1 0.022314156000000002 56 0.69043427099999999
-		3 0 0.29009964900000001 1 0.018456527 56 0.69144382399999993
+		3 0 0.29009964900000001 1 0.018456527 56 0.69144382400000004
 		3 0 0.27899788800000003 1 0.016293722 56 0.70470838999999996
-		3 0 0.26955368699999999 1 0.01529342 56 0.71515289299999996
+		3 0 0.26955368699999999 1 0.01529342 56 0.71515289300000007
 		2 0 0.0075832249999999999 56 0.99241677500000003
 		1 56 1
 		1 56 1
 		1 56 1
-		3 0 0.20700601099999999 1 0.012328334999999999 56 0.78066565399999999
+		3 0 0.20700601099999999 1 0.012328334999999999 56 0.7806656540000001
 		4 0 0.014140115 1 0.040086480000000001 2 0.945745155 56 
 		2.8249999999999999e-05
-		4 0 0.052100502999999999 1 0.13334816299999999 2 0.80811958400000006 
+		4 0 0.052100502999999999 1 0.13334816299999999 2 0.80811958399999995 
 		56 0.00643175
 		4 0 0.012912193000000001 1 0.035027530000000001 2 0.95201470899999996 
 		56 4.5568000000000001e-05
@@ -28806,16 +29103,16 @@ createNode skinCluster -n "skinCluster1";
 		1 2 1
 		4 0 0.026640362000000001 1 0.073341940999999994 2 0.888011412 
 		56 0.012006285
-		4 0 0.039992998000000002 1 0.087765092000000003 2 0.87176500800000012 
+		4 0 0.039992998000000002 1 0.087765092000000003 2 0.87176500800000001 
 		56 0.00047690200000000002
-		4 0 0.122417356 1 0.20704879300000001 2 0.6691058769999999 
+		4 0 0.122417356 1 0.20704879300000001 2 0.66910587700000002 
 		56 0.001427974
-		4 0 0.012720574 1 0.02553207 2 0.96151118399999991 56 0.00023617199999999999
+		4 0 0.012720574 1 0.02553207 2 0.96151118400000002 56 0.00023617199999999999
 		4 0 0.012605977000000001 1 0.023594622999999999 2 0.96332618800000003 
 		56 0.00047321199999999998
-		4 0 0.041790652999999997 1 0.080686386999999998 2 0.87671614999999992 
+		4 0 0.041790652999999997 1 0.080686386999999998 2 0.87671615000000003 
 		56 0.00080681000000000004
-		4 0 0.010789306 1 0.024788449000000001 2 0.96430364699999993 
+		4 0 0.010789306 1 0.024788449000000001 2 0.96430364700000004 
 		56 0.00011859800000000001
 		4 0 0.102272681 1 0.16791690300000001 2 0.726117448 56 
 		0.003692968
@@ -28823,7 +29120,7 @@ createNode skinCluster -n "skinCluster1";
 		56 0.0021573569999999999
 		4 0 0.035961701999999998 1 0.067287510999999994 2 0.89537672599999996 
 		56 0.001374061
-		4 0 0.010426599999999999 1 0.020265367999999999 2 0.9689355890000001 
+		4 0 0.010426599999999999 1 0.020265367999999999 2 0.96893558899999999 
 		56 0.00037244300000000003
 		4 0 0.0068471269999999997 1 0.017554554999999999 2 0.97521499 
 		56 0.000383328
@@ -28839,9 +29136,9 @@ createNode skinCluster -n "skinCluster1";
 		56 0.0030503459999999998
 		4 0 0.034119007 1 0.077300366999999995 2 0.887546524 56 
 		0.0010341020000000001
-		4 0 0.035780285000000002 1 0.070062867000000001 2 0.8928948000000001 
+		4 0 0.035780285000000002 1 0.070062867000000001 2 0.89289479999999999 
 		56 0.001262048
-		4 0 0.000310647 1 0.00084518400000000002 2 0.99884308699999991 
+		4 0 0.000310647 1 0.00084518400000000002 2 0.99884308700000002 
 		56 1.082e-06
 		1 2 1
 		4 0 0.0013757559999999999 1 0.0041204620000000001 2 0.99450222799999999 
@@ -28849,20 +29146,21 @@ createNode skinCluster -n "skinCluster1";
 		1 2 1
 		1 2 1
 		1 2 1
-		4 0 0.0013342510000000001 1 0.0030871319999999998 2 0.99556430300000009 
+		4 0 0.0013342510000000001 1 0.0030871319999999998 2 0.99556430299999998 
 		56 1.4314000000000001e-05
 		4 0 0.00068388200000000002 1 0.001770722 2 0.99754128200000003 
 		56 4.1139999999999999e-06
 		1 2 1
-		4 0 0.0061263560000000003 1 0.013654886 2 0.98002988300000005 
-		56 0.000188875
-		4 0 0.095570166999999998 1 0.17225116100000001 2 0.72882657499999992 
+		1 0 0.0061263560000000003;
+	setAttr ".wl[1721:2135].w"
+		3 1 0.013654886 2 0.98002988300000005 56 0.000188875
+		4 0 0.095570166999999998 1 0.17225116100000001 2 0.72882657500000003 
 		56 0.0033520970000000001
-		4 0 0.068600339999999996 1 0.17329239599999999 2 0.72386154200000008 
+		4 0 0.068600339999999996 1 0.17329239599999999 2 0.72386154199999997 
 		56 0.034245721999999999
 		4 0 0.077603509000000001 1 0.19104575600000001 2 0.72447424999999999 
 		56 0.0068764849999999999
-		4 0 0.088008940999999993 1 0.18613716399999999 2 0.72314843300000009 
+		4 0 0.088008940999999993 1 0.18613716399999999 2 0.72314843299999998 
 		56 0.0027054620000000001
 		1 2 1
 		2 2 0.85164946100000005 3 0.148350539
@@ -29080,8 +29378,7 @@ createNode skinCluster -n "skinCluster1";
 		1 2 1
 		1 2 1
 		1 2 1
-		1 2 1;
-	setAttr ".wl[1943:2367].w"
+		1 2 1
 		1 2 1
 		1 2 1
 		1 2 1
@@ -29166,10 +29463,10 @@ createNode skinCluster -n "skinCluster1";
 		1 56 1
 		1 56 1
 		2 0 0.026789917 56 0.973210083
-		3 0 0.284804591 1 0.021746542000000001 56 0.69344886700000008
-		4 0 0.100170513 1 0.16515285399999999 2 0.7311341830000001 
+		3 0 0.284804591 1 0.021746542000000001 56 0.69344886699999997
+		4 0 0.100170513 1 0.16515285399999999 2 0.73113418299999999 
 		56 0.0035424499999999999
-		4 0 0.036904853000000001 1 0.068368542000000004 2 0.89335442500000006 
+		4 0 0.036904853000000001 1 0.068368542000000004 2 0.89335442499999995 
 		56 0.00137218
 		4 0 0.013198366 1 0.024572015999999999 2 0.961757058 56 
 		0.00047256000000000002
@@ -29184,7 +29481,7 @@ createNode skinCluster -n "skinCluster1";
 		56 0.0028288419999999998
 		4 0 0.040731104999999997 1 0.075412712000000007 2 0.882769837 
 		56 0.001086346
-		4 0 0.014224661 1 0.026903817999999999 2 0.95850438399999993 
+		4 0 0.014224661 1 0.026903817999999999 2 0.95850438400000004 
 		56 0.00036713700000000002
 		1 2 1
 		1 2 1
@@ -29241,7 +29538,7 @@ createNode skinCluster -n "skinCluster1";
 		1 56 1
 		2 0 0.045066769999999999 56 0.95493322999999997
 		3 0 0.29981033499999998 1 0.022297701999999999 56 0.67789196299999999
-		4 0 0.106894909 1 0.171006189 2 0.71880486299999991 56 
+		4 0 0.106894909 1 0.171006189 2 0.71880486300000002 56 
 		0.0032940389999999999
 		4 0 0.037102281000000001 1 0.069335131999999994 2 0.89232768299999998 
 		56 0.001234904
@@ -29283,10 +29580,11 @@ createNode skinCluster -n "skinCluster1";
 		1 2 1
 		1 2 1
 		2 2 0.84357312500000003 3 0.15642687499999999
+		1 2 1;
+	setAttr ".wl[2136:2477].w"
 		1 2 1
 		1 2 1
-		1 2 1
-		2 2 0.70637546900000003 6 0.29362453100000002
+		3 2 0.64869273999999999 6 0.269647107 28 0.081660152999999999
 		1 5 1
 		1 5 1
 		1 5 1
@@ -29510,19 +29808,18 @@ createNode skinCluster -n "skinCluster1";
 		1 5 1
 		1 5 1
 		1 5 1
-		4 0 0.118669544 1 0.28545630900000002 2 0.51082125699999992 
+		4 0 0.118669544 1 0.28545630900000002 2 0.51082125700000003 
 		56 0.085052890000000006
 		4 0 0.262094677 1 0.37511838000000003 2 0.276232001 56 
 		0.086554941999999996
-		4 0 0.390762832 1 0.39838827300000007 2 0.10276086399999999 
+		4 0 0.390762832 1 0.39838827299999996 2 0.10276086399999999 
 		56 0.108088031
 		4 0 0.46416406299999996 1 0.28069937299999997 2 0.019454500999999999 
 		56 0.235682063
 		4 2 0.008313516 3 0.17087738299999999 4 0.13221005499999999 
 		5 0.68859904599999999
-		3 2 0.069550197999999994 3 0.258525171 4 0.18084229700000001;
-	setAttr ".wl[2367:2646].w"
-		1 5 0.49108233399999995
+		4 2 0.069550197999999994 3 0.258525171 4 0.18084229700000001 
+		5 0.49108233399999995
 		4 2 0.002165171 3 0.037579221000000003 4 0.032430846999999999 
 		5 0.927824761
 		4 2 0.0044927400000000003 3 0.083348391999999993 4 0.070461320999999993 
@@ -29637,21 +29934,21 @@ createNode skinCluster -n "skinCluster1";
 		56 0.22998934300000001
 		4 0 0.47184073900000006 1 0.27740904399999999 2 0.022312884000000002 
 		56 0.22843733299999999
-		4 0 0.37932609600000006 1 0.37906620299999999 2 0.129331109 
+		4 0 0.37932609599999995 1 0.37906620299999999 2 0.129331109 
 		56 0.11227659199999999
-		4 0 0.46881570800000005 1 0.26397417200000001 2 0.038622601999999999 
+		4 0 0.46881570799999994 1 0.26397417200000001 2 0.038622601999999999 
 		56 0.22858751799999999
-		4 0 0.37778392999999993 1 0.35731199299999999 2 0.14909610500000001 
+		4 0 0.37778393000000005 1 0.35731199299999999 2 0.14909610500000001 
 		56 0.115807972
-		3 0 0.44714019099999996 1 0.119464193 56 0.43339561599999998
+		3 0 0.44714019100000008 1 0.119464193 56 0.43339561599999998
 		3 0 0.45897054900000006 1 0.11941188899999999 56 0.421617562
 		3 0 0.29376031000000002 1 0.021579981000000002 56 0.68465970899999995
 		4 0 0.43156271600000001 1 0.132929304 2 4.2400000000000001e-06 
 		56 0.43550374000000003
-		3 0 0.44551565699999995 1 0.12887501400000001 56 0.42560932899999998
+		3 0 0.44551565700000006 1 0.12887501400000001 56 0.42560932899999998
 		3 0 0.36470819700000001 1 0.10657733599999999 56 0.52871446700000002
 		3 0 0.34741043700000002 1 0.11454613700000001 56 0.53804342599999999
-		3 0 0.33561438399999999 1 0.111712361 56 0.55267325500000009
+		3 0 0.33561438399999999 1 0.111712361 56 0.55267325499999997
 		4 0 0.257318294 1 0.36560636900000004 2 0.31266095900000002 
 		56 0.064414377999999994
 		4 0 0.25938511600000003 1 0.38205022899999996 2 0.27785817099999999 
@@ -29660,28 +29957,29 @@ createNode skinCluster -n "skinCluster1";
 		56 0.037175829000000001
 		4 0 0.118662991 1 0.28349389600000002 2 0.51703390000000005 
 		56 0.080809213000000005
-		4 0 0.47369613799999993 1 0.27519188300000003 2 0.044648271000000003 
+		4 0 0.47369613800000004 1 0.27519188300000003 2 0.044648271000000003 
 		56 0.206463708
-		4 0 0.37225411100000011 1 0.358568779 2 0.158775638 56 
+		4 0 0.37225411099999989 1 0.358568779 2 0.158775638 56 
 		0.110401472
-		4 0 0.258279447 1 0.33636010999999999 2 0.34362417299999992 
+		4 0 0.258279447 1 0.33636010999999999 2 0.34362417300000003 
 		56 0.061736270000000003
-		4 0 0.25005929399999999 1 0.31897757199999999 2 0.35447218699999994 
+		4 0 0.25005929399999999 1 0.31897757199999999 2 0.35447218700000005 
 		56 0.076490947000000004
 		3 0 0.43816675100000002 1 0.110650282 56 0.45118296699999993
-		4 0 0.41314350700000002 1 0.13215337499999999 2 0.00013950900000000001 
-		56 0.45456360899999992
+		1 0 0.41314350700000002;
+	setAttr ".wl[2477:2815].w"
+		3 1 0.13215337499999999 2 0.00013950900000000001 56 0.45456360899999992
 		4 0 0.38924050900000001 1 0.122396238 2 1.3969999999999999e-06 
 		56 0.48836185599999993
 		4 0 0.13045311900000001 1 0.24513183799999999 2 0.58262634499999999 
 		56 0.041788697999999999
-		4 0 0.20086077399999999 1 0.28383495399999997 2 0.48986560900000009 
+		4 0 0.20086077399999999 1 0.28383495399999997 2 0.48986560899999998 
 		56 0.025438663
 		4 0 0.22222935999999999 1 0.28747523600000002 2 0.46395931400000007 
 		56 0.02633609
 		4 0 0.34542258399999998 1 0.33586099699999999 2 0.233718443 
 		56 0.084997976000000003
-		4 0 0.33845091900000002 1 0.34936337500000003 2 0.24053918299999999 
+		4 0 0.33845091900000002 1 0.34936337499999992 2 0.24053918299999999 
 		56 0.071646523000000004
 		4 0 0.45603646300000006 1 0.26746141899999998 2 0.081982115999999994 
 		56 0.194520002
@@ -29689,11 +29987,11 @@ createNode skinCluster -n "skinCluster1";
 		56 0.199314297
 		4 0 0.186356198 1 0.32120980399999999 2 0.47186740900000002 
 		56 0.020566589
-		4 0 0.30392375300000002 1 0.35601584199999997 2 0.22777330900000001 
+		4 0 0.30392375300000002 1 0.35601584199999986 2 0.22777330900000001 
 		56 0.112287096
 		4 0 0.28505613000000002 1 0.37274733699999996 2 0.207312415 
 		56 0.134884118
-		4 0 0.17156216199999999 1 0.33260522199999998 2 0.45044455700000008 
+		4 0 0.17156216199999999 1 0.33260522199999998 2 0.45044455699999997 
 		56 0.045388059000000001
 		4 0 0.16529649199999999 1 0.332327857 2 0.463015285 56 
 		0.039360366000000001
@@ -29703,1336 +30001,15 @@ createNode skinCluster -n "skinCluster1";
 		56 0.21820083500000001
 		4 0 0.403334409 1 0.25916371900000001 2 0.089736382000000003 
 		56 0.24776549
-		4 0 0.31179839199999998 1 0.33000311800000015 2 0.249897591 
+		4 0 0.31179839199999998 1 0.33000311800000004 2 0.249897591 
 		56 0.10830089900000001
 		4 0 0.328088249 1 0.33704378099999999 2 0.25775751099999999 
 		56 0.077110459000000006
-		4 0 0.38720030100000008 1 0.267497388 2 0.071996625999999994 
+		4 0 0.38720030099999997 1 0.267497388 2 0.071996625999999994 
 		56 0.27330568500000002
-		4 0 0.36696665199999995 1 0.27338680300000001 2 0.070570042999999999 
+		4 0 0.36696665200000006 1 0.27338680300000001 2 0.070570042999999999 
 		56 0.28907650200000001
-		4 0 0.36187552499999992 1 0.28561248500000003 2 0.069947365999999997 
-		56 0.28256462399999999
-		4 0 0.190800462 1 0.29304106800000002 2 0.49108745399999992 
-		56 0.025071016000000002
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		4 2 0.204057718 3 0.015615599000000001 4 0.0091776949999999996 
-		5 0.77114898799999998
-		4 2 0.092918448000000001 3 0.006825757 4 0.0040917330000000002 
-		5 0.89616406199999998
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		4 2 0.11000995700000001 3 0.0065632240000000003 4 0.0028467140000000002 
-		5 0.88058010499999995
-		4 2 0.229174926 3 0.014629207999999999 4 0.0060227529999999996 
-		5 0.750173113
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		2 2 0.389144983 3 0.113034123;
-	setAttr ".wl[2646:2927].w"
-		2 4 0.043202728000000003 5 0.45461816599999993
-		4 2 0.42207665699999997 3 0.17644906599999999 4 0.058497900999999998 
-		5 0.34297637600000003
-		4 2 0.400412563 3 0.103613899 4 0.029882158999999998 5 
-		0.46609137899999992
-		4 2 0.43909352599999996 3 0.16590416399999999 4 0.042531069999999997 
-		5 0.35247124000000002
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		4 2 0.0040033430000000004 3 0.0051612200000000002 4 0.0052525999999999996 
-		5 0.98558283700000004
-		4 2 0.000447467 3 0.00055913200000000005 4 0.00056867699999999996 
-		5 0.99842472400000004
-		4 2 0.000101252 3 0.000107849 4 0.00011031000000000001 5 
-		0.99968058900000001
-		4 2 0.0011138949999999999 3 0.0010903950000000001 4 0.0011188350000000001 
-		5 0.99667687500000002
-		4 2 0.463170472 3 0.26239188499999999 4 0.074478193999999998 
-		5 0.19995944900000001
-		4 2 0.49847209300000006 3 0.24785722099999999 4 0.054627075999999997 
-		5 0.19904361000000001
-		4 2 0.0090504039999999997 3 0.068690738000000001 4 0.062513421999999999 
-		5 0.85974543599999997
-		4 2 0.0032568919999999999 3 0.024555054 4 0.023430197999999999 
-		5 0.94875785599999996
-		4 2 0.0050925750000000002 3 0.082371145000000007 4 0.070532517000000003 
-		5 0.84200376300000002
-		4 2 0.0023626300000000001 3 0.036215711999999997 4 0.032034537000000002 
-		5 0.92938712099999998
-		4 2 0.0028432599999999998 3 0.031708294999999997 4 0.029000537999999999 
-		5 0.93644790700000002
-		4 2 0.006862178 3 0.078668330999999994 4 0.069480376999999996 
-		5 0.84498911399999999
-		4 2 4.6847000000000001e-05 3 8.6017e-05 4 8.8703999999999996e-05 
-		5 0.99977843200000005
-		4 2 0.0046879799999999996 3 0.0091423129999999991 4 0.0093903140000000003 
-		5 0.97677939300000005
-		4 2 2e-08 3 1.68e-07 4 2.8500000000000002e-07 5 0.99999952700000005
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		4 2 4.6999999999999997e-08 3 8.78e-07 4 1.689e-06 5 0.99999738599999999
-		4 2 4.301e-06 3 5.6820000000000001e-05 4 0.000101314 5 
-		0.99983756499999998
-		4 2 5.5980999999999998e-05 3 0.0009795610000000001 4 0.001693604 
-		5 0.99727085400000004
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		4 2 0.39308653599999993 3 0.18580824800000001 4 0.077033521999999993 
-		5 0.34407169399999998
-		4 2 0.42241052700000004 3 0.27382547600000001 4 0.101277354 
-		5 0.20248664299999999
-		4 2 0.37070041999999997 3 0.121699312 4 0.056642828999999999 
-		5 0.45095743900000007
-		4 2 0.17266256799999999 3 0.018938702000000002 4 0.01258861 
-		5 0.79581011999999995
-		4 2 0.068768030999999993 3 0.0063461899999999998 4 0.0043806660000000001 
-		5 0.92050511300000004
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		4 0 0.46549859600000004 1 0.27475485399999999 2 0.053549174999999997 
-		56 0.20619737499999999
-		4 0 0.36043304600000003 1 0.33743097999999999 2 0.19474034400000001 
-		56 0.10739563000000001
-		4 0 0.235654905 1 0.303115352 2 0.40827949699999994 56 
-		0.052950245999999999
-		4 0 0.19511255499999999 1 0.27816269399999999 2 0.5034632750000001 
-		56 0.023261476
-		4 2 0.47823092400000006 3 0.36394251799999999 4 0.067020532999999993 
-		5 0.090806024999999999
-		4 2 0.47054026100000002 3 0.50074074499999999 4 0.028471270999999999 
-		5 0.00024772299999999999
-		4 2 0.43643349799999998 3 0.47196244100000001 4 0.063850113999999999 
-		5 0.027753947000000001
-		2 2 0.64542364600000002 3 0.35457635399999998
-		4 2 0.45942622899999996 3 0.37066276799999998 4 0.086895032999999997 
-		5 0.083015969999999994
-		4 2 0.42443328899999999 3 0.37896369499999999 4 0.11759926800000001 
-		5 0.079003747999999999
-		4 2 0.45341854799999998 3 0.51669583000000008 4 0.029882649000000001 
-		5 2.9730000000000002e-06
-		4 2 0.42769933399999999 3 0.47215356899999994 4 0.090412186000000005 
-		5 0.0097349110000000006
-		4 2 0.39437766200000002 3 0.47896103800000006 4 0.11746448499999999 
-		5 0.0091968150000000005
-		4 2 0.462768713 3 0.49956688200000016 4 0.037624291999999997 
-		5 4.0113e-05
-		4 2 0.48361213300000006 3 0.45712626499999998 4 0.059182433999999999 
-		5 7.9167999999999998e-05
-		4 2 0.43199131200000002 3 0.44819819000000005 4 0.081141351 
-		5 0.038669147000000001
-		4 2 0.41231080599999997 3 0.46300103099999995 4 0.080937125999999998 
-		5 0.043751037
-		4 2 0.25719047099999998 3 0.45403240400000006 4 0.14633551 
-		5 0.14244161499999999
-		4 2 0.27895025699999998 3 0.44558544500000002 4 0.14574875900000001 
-		5 0.12971553899999999
-		4 2 0.14326425100000001 3 0.36009007699999995 4 0.19938830199999999 
-		5 0.29725737000000002
-		4 2 0.15335473599999999 3 0.35495104899999996 4 0.20738155 
-		5 0.28431266500000002
-		4 2 0.0183749 3 0.14669051899999999 4 0.12702208400000001 5 
-		0.70791249700000003
-		4 2 0.088359505000000005 3 0.23993895800000001 4 0.17986911999999999 
-		5 0.49183241700000002
-		4 2 0.076728769000000002 3 0.249936718 4 0.18905512099999999 
-		5 0.48427939200000009
-		4 2 0.013189263 3 0.16247921800000001 4 0.13431552799999999 
-		5 0.690015991
-		4 2 0.070868656000000002 3 0.25679737699999999 4 0.18502918900000001 
-		5 0.48730477800000005
-		4 2 0.0095167069999999993 3 0.169322956 4 0.13373486900000001 
-		5 0.68742546800000004
-		4 2 0.30948993200000002 3 0.43177972299999995 4 0.14222635 
-		5 0.116503995
-		4 2 0.17200538500000001 3 0.35217822300000001 4 0.20028955000000001 
-		5 0.27552684199999999
-		4 2 0.45063821699999995 3 0.42675593299999998 4 0.085064239999999999 
-		5 0.037541610000000003
-		4 2 0.37853168399999998 3 0.46288014000000005 4 0.15136576500000001 
-		5 0.0072224109999999998
-		4 2 0.48693329700000004 3 0.40497444199999999 4 0.083093271999999996 
-		5 0.024998988999999999
-		4 2 0.50578262600000001 3 0.404128563 4 0.079802313 5 
-		0.010286498
-		4 2 0.032610762000000001 3 0.097558099999999995 4 0.094443045000000003 
-		5 0.775388093
-		4 2 0.11456671 3 0.21335282 4 0.14562007199999999 5 0.526460398
-		4 2 0.013553703 3 0.040212749999999998 4 0.040568529999999998 
-		5 0.90566501700000002
-		4 2 0.0044404839999999998 3 0.01375231 4 0.013846036000000001 
-		5 0.96796117000000004
-		4 2 6.9299999999999997e-07 3 1.9819999999999998e-06 4 2.0600000000000002e-06 
-		5 0.99999526500000002
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		4 2 0.35663483400000001 3 0.4089115989999999 4 0.12731372899999999 
-		5 0.107139838
-		4 2 0.210322961 3 0.34210968899999994 4 0.17042917799999999 
-		5 0.27713817200000002
-		4 2 0.383908684 3 0.40745149900000016 4 0.12598783299999999 
-		5 0.082651983999999998
-		4 2 0.50075940200000002 3 0.42698159000000002 4 0.070227300000000006 
-		5 0.0020317080000000001
-		4 2 0.393642567 3 0.42854632900000006 4 0.153782843 5 
-		0.024028260999999999
-		4 2 0.24260389700000001 3 0.31950614600000005 4 0.151249298 
-		5 0.28664065900000002
-		1 5 1
-		1 5 1
-		1 5 1
-		4 2 0.013903034999999999 3 0.0015495350000000001 4 0.0014376860000000001 
-		5 0.98310974399999995
-		1 5 1
-		4 2 0.20482737200000001 3 0.198257181 4 0.120176739 5 
-		0.47673870799999996
-		4 2 0.28962573899999999 3 0.26680123700000002 4 0.14073427899999999 
-		5 0.30283874499999996;
-	setAttr ".wl[2928:3306].w"
-		4 2 0.34039593400000001 3 0.35844882499999997 4 0.170818627 
-		5 0.13033661399999999
-		4 2 0.39123798800000004 3 0.37010498200000003 4 0.157725272 
-		5 0.080931758000000006
-		4 2 0.35998531300000008 3 0.282909623 4 0.132224904 5 
-		0.22488016
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 5 1
-		1 5 1
-		1 5 1
-		4 2 0.033890482999999999 3 0.004022538 4 0.0030350709999999999 
-		5 0.95905190799999995
-		4 2 0.111257627 3 0.016732298 4 0.012200299 5 0.85980977599999997
-		4 2 0.34103115099999998 3 0.19276864399999999 4 0.097094115999999994 
-		5 0.36910608900000008
-		4 2 0.34981279700000001 3 0.065466441 4 0.028829599000000001 
-		5 0.55589116299999997
-		4 2 0.32057514399999998 3 0.075840807999999996 4 0.039771406000000002 
-		5 0.56381264200000003
-		4 2 0.362648105 3 0.059685756999999999 4 0.019219045000000001 
-		5 0.55844709300000006
-		4 2 0.280994252 3 0.16948328300000001 4 0.099745527 5 
-		0.44977693800000002
-		4 2 0.20734037899999999 3 0.105756373 4 0.078739127000000006 
-		5 0.60816412100000006
-		4 2 0.123757327 3 0.100643465 4 0.084798626000000002 5 
-		0.69080058199999994
-		4 2 0.10886997399999999 3 0.043392039 4 0.039750315000000001 
-		5 0.80798767199999999
-		4 2 0.013932912 3 0.015217397000000001 4 0.015406159000000001 
-		5 0.95544353199999998
-		4 2 0.0047585650000000002 3 0.0034135279999999999 4 0.0035447460000000001 
-		5 0.98828316100000002
-		4 2 0.014906167 3 0.026073348 4 0.027079071999999999 5 
-		0.931941413
-		4 2 0.023182454000000002 3 0.011739238000000001 4 0.011388907 
-		5 0.95368940099999999
-		4 2 0.044113185999999999 3 0.039476403 4 0.038143756000000001 
-		5 0.87826665500000001
-		4 2 0.041459441 3 0.065593446 4 0.066075303000000002 5 
-		0.82687180999999998
-		4 2 0.120512024 3 0.16950198499999999 4 0.12889719699999999 
-		5 0.58108879400000002
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		4 2 0.31310443900000001 3 0.030637368000000002 4 0.011222085999999999 
-		5 0.64503610699999991
-		4 2 0.29600832599999999 3 0.035702797000000001 4 0.018132674000000001 
-		5 0.65015620299999999
-		4 2 0.26313384699999998 3 0.04126958 4 0.024771736999999999 
-		5 0.67082483599999998
-		3 0 0.42307070099999999 1 0.110065521 56 0.46686377799999995
-		3 0 0.412064653 1 0.110768731 56 0.47716661599999999
-		1 5 1
-		1 5 1
-		4 2 0.0037211129999999999 3 0.000173924 4 0.000111877 5 
-		0.99599308600000003
-		1 5 1
-		4 2 0.025104408000000002 3 0.0012602100000000001 4 0.00054938100000000004 
-		5 0.97308600099999998
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		4 2 7.3200000000000004e-05 3 3.4939999999999999e-06 4 1.906e-06 
-		5 0.99992139999999996
-		1 5 1
-		4 2 0.002546024 3 0.000124652 4 5.4242e-05 5 0.99727508200000003
-		1 5 1
-		1 5 1
-		4 2 0.061311576 3 0.013389992 4 0.012985795 5 0.91231263699999998
-		4 2 0.00022861600000000001 3 4.3420000000000001e-05 4 4.5053999999999999e-05 
-		5 0.99968290999999998
-		1 5 1
-		4 2 0.012218425 3 0.001866709 4 0.0018074440000000001 5 
-		0.98410742200000001
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		4 2 3.5884999999999999e-05 3 3.5102999999999999e-05 4 3.6022000000000002e-05 
-		5 0.99989298999999998
-		4 2 8.9000000000000003e-08 3 8.7999999999999994e-08 4 8.9999999999999999e-08 
-		5 0.999999733
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		4 2 1.7850000000000001e-06 3 1.871e-06 4 1.9149999999999999e-06 
-		5 0.99999442900000002
-		4 2 1.0999999999999999e-08 3 5.0000000000000001e-09 4 5.0000000000000001e-09 
-		5 0.99999997900000004
-		4 2 0.17150747199999999 3 0.049981701000000003 4 0.040935444000000001 
-		5 0.73757538300000003
-		4 2 0.106431655 3 0.025029695000000001 4 0.020070951 5 
-		0.84846769899999996
-		4 2 0.19952805100000001 3 0.047198954000000001 4 0.031212676000000002 
-		5 0.72206031900000001
-		4 2 0.26728915600000003 3 0.096087936999999998 4 0.058102518999999998 
-		5 0.57852038799999994
-		4 2 0.33171535099999999 3 0.139168917 4 0.073469820000000005 
-		5 0.45564591200000004
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1;
-	setAttr ".wl[3307:3650].w"
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		4 0 0.35892467499999997 1 0.289241629 2 0.071608406999999999 
-		56 0.28022528899999999
-		1 5 1
-		1 5 1
-		4 2 0.028502990999999998 3 0.001273213 4 0.00051622199999999999 
-		5 0.96970757399999996
-		4 2 0.115380995 3 0.0064299270000000002 4 0.0025589739999999999 
-		5 0.87563010399999996
-		4 2 0.0041207070000000004 3 0.000177345 4 7.1990999999999996e-05 
-		5 0.99562995700000001
-		4 2 0.50654129599999997 3 0.24394564299999999 4 0.050647383999999997 
-		5 0.19886567699999999
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		4 2 0.58672803900000003 3 0.34007813100000001 4 6.2137000000000005e-05 
-		6 0.073131692999999998
-		5 2 0.59698017699999995 3 0.34365947899999999 4 0.0019098979999999999 
-		5 5.7299999999999996e-07 6 0.057449872999999999
-		3 2 0.63959447000000003 3 0.35925619399999997 6 0.0011493359999999999
-		3 2 0.65329948900000001 3 0.28794509000000001 6 0.058755421000000002
-		5 2 0.58986662099999998 3 0.33102867699999999 4 0.016091235999999998 
-		5 1.3890000000000001e-05 6 0.062999576000000002
-		5 2 0.54722119699999994 3 0.42096258800000003 4 0.029992510999999999 
-		5 0.001530647 6 0.000293057
-		5 2 0.56562121899999995 3 0.40318743899999998 4 0.028208031000000001 
-		5 3.1190000000000001e-06 6 0.002980192
-		5 2 0.59142772300000002 3 0.344512341 4 0.022714326999999999 
-		5 0.00017875200000000001 6 0.041166857000000001
-		5 2 0.57532197000000007 3 0.37461363800000003 4 0.027125443999999999 
-		5 0.00042588100000000002 6 0.022513067000000001
-		4 0 0.38136504900000001 1 0.39347175299999992 2 0.118607977 
-		56 0.10655522100000001
-		4 0 0.46906965700000014 1 0.28447780299999997 2 0.016463196999999999 
-		56 0.22998934300000001
-		4 0 0.47184073900000006 1 0.27740904399999999 2 0.022312884000000002 
-		56 0.22843733299999999
-		4 0 0.37932609600000006 1 0.37906620299999999 2 0.129331109 
-		56 0.11227659199999999
-		4 0 0.46881570800000005 1 0.26397417200000001 2 0.038622601999999999 
-		56 0.22858751799999999
-		4 0 0.37778392999999993 1 0.35731199299999999 2 0.14909610500000001 
-		56 0.115807972
-		3 0 0.44714019099999996 1 0.119464193 56 0.43339561599999998
-		3 0 0.45897054900000006 1 0.11941188899999999 56 0.421617562
-		3 0 0.29376031000000002 1 0.021579981000000002 56 0.68465970899999995
-		4 0 0.43156271600000001 1 0.132929304 2 4.2400000000000001e-06 
-		56 0.43550374000000003
-		3 0 0.44551565699999995 1 0.12887501400000001 56 0.42560932899999998
-		3 0 0.36470819700000001 1 0.10657733599999999 56 0.52871446700000002
-		3 0 0.34741043700000002 1 0.11454613700000001 56 0.53804342599999999
-		3 0 0.33561438399999999 1 0.111712361 56 0.55267325500000009
-		4 0 0.257318294 1 0.36560636900000004 2 0.31266095900000002 
-		56 0.064414377999999994
-		4 0 0.25938511600000003 1 0.38205022899999996 2 0.27785817099999999 
-		56 0.080706483999999995
-		4 0 0.128444736 1 0.26518592400000002 2 0.56919351099999993 
-		56 0.037175829000000001
-		4 0 0.118662991 1 0.28349389600000002 2 0.51703390000000005 
-		56 0.080809213000000005
-		4 0 0.47369613799999993 1 0.27519188300000003 2 0.044648271000000003 
-		56 0.206463708
-		4 0 0.37225411100000011 1 0.358568779 2 0.158775638 56 
-		0.110401472
-		4 0 0.258279447 1 0.33636010999999999 2 0.34362417299999992 
-		56 0.061736270000000003
-		4 0 0.25005929399999999 1 0.31897757199999999 2 0.35447218699999994 
-		56 0.076490947000000004
-		3 0 0.43816675100000002 1 0.110650282 56 0.45118296699999993
-		4 0 0.41314350700000002 1 0.13215337499999999 2 0.00013950900000000001 
-		56 0.45456360899999992
-		4 0 0.38924050900000001 1 0.122396238 2 1.3969999999999999e-06 
-		56 0.48836185599999993
-		4 0 0.13045311900000001 1 0.24513183799999999 2 0.58262634499999999 
-		56 0.041788697999999999
-		4 0 0.20086077399999999 1 0.28383495399999997 2 0.48986560900000009 
-		56 0.025438663
-		4 0 0.22222935999999999 1 0.28747523600000002 2 0.46395931400000007 
-		56 0.02633609
-		4 0 0.34542258399999998 1 0.33586099699999999 2 0.233718443 
-		56 0.084997976000000003
-		4 0 0.33845091900000002 1 0.34936337500000003 2 0.24053918299999999 
-		56 0.071646523000000004
-		4 0 0.45603646300000006 1 0.26746141899999998 2 0.081982115999999994 
-		56 0.194520002
-		4 0 0.43526193399999996 1 0.27516654899999998 2 0.090257219999999999 
-		56 0.199314297
-		4 0 0.186356198 1 0.32120980399999999 2 0.47186740900000002 
-		56 0.020566589
-		4 0 0.30392375300000002 1 0.35601584199999997 2 0.22777330900000001 
-		56 0.112287096
-		4 0 0.28505613000000002 1 0.37274733699999996 2 0.207312415 
-		56 0.134884118
-		4 0 0.17156216199999999 1 0.33260522199999998 2 0.45044455700000008 
-		56 0.045388059000000001
-		4 0 0.16529649199999999 1 0.332327857 2 0.463015285 56 
-		0.039360366000000001
-		4 0 0.28009346400000001 1 0.37962176800000003 2 0.20910873999999999 
-		56 0.131176028
-		4 0 0.41990688999999992 1 0.26543996600000003 2 0.096452309 
-		56 0.21820083500000001
-		2 0 0.403334409 1 0.25916371900000001;
-	setAttr ".wl[3650:4028].w"
-		2 2 0.089736382000000003 56 0.24776549
-		4 0 0.31179839199999998 1 0.33000311800000015 2 0.249897591 
-		56 0.10830089900000001
-		4 0 0.328088249 1 0.33704378099999999 2 0.25775751099999999 
-		56 0.077110459000000006
-		4 0 0.38720030100000008 1 0.267497388 2 0.071996625999999994 
-		56 0.27330568500000002
-		4 0 0.36696665199999995 1 0.27338680300000001 2 0.070570042999999999 
-		56 0.28907650200000001
-		4 0 0.36187552499999992 1 0.28561248500000003 2 0.069947365999999997 
+		4 0 0.36187552500000003 1 0.28561248500000003 2 0.069947365999999997 
 		56 0.28256462399999999
 		4 0 0.190800462 1 0.29304106800000002 2 0.49108745399999992 
 		56 0.025071016000000002
@@ -31380,7 +30357,8 @@ createNode skinCluster -n "skinCluster1";
 		1 5 1
 		1 5 1
 		1 5 1
-		1 5 1
+		1 5 1;
+	setAttr ".wl[2816:3116].w"
 		1 5 1
 		1 5 1
 		1 5 1
@@ -31435,13 +30413,12 @@ createNode skinCluster -n "skinCluster1";
 		1 5 1
 		4 0 0.46549859600000004 1 0.27475485399999999 2 0.053549174999999997 
 		56 0.20619737499999999
-		4 0 0.36043304600000003 1 0.33743097999999999 2 0.19474034400000001 
+		4 0 0.36043304599999992 1 0.33743097999999999 2 0.19474034400000001 
 		56 0.10739563000000001
 		4 0 0.235654905 1 0.303115352 2 0.40827949699999994 56 
 		0.052950245999999999
-		1 0 0.19511255499999999;
-	setAttr ".wl[4028:4310].w"
-		3 1 0.27816269399999999 2 0.5034632750000001 56 0.023261476
+		4 0 0.19511255499999999 1 0.27816269399999999 2 0.50346327499999999 
+		56 0.023261476
 		4 2 0.47823092400000006 3 0.36394251799999999 4 0.067020532999999993 
 		5 0.090806024999999999
 		4 2 0.47054026100000002 3 0.50074074499999999 4 0.028471270999999999 
@@ -31459,14 +30436,14 @@ createNode skinCluster -n "skinCluster1";
 		5 0.0097349110000000006
 		4 2 0.39437766200000002 3 0.47896103800000006 4 0.11746448499999999 
 		5 0.0091968150000000005
-		5 2 0.46185884500000002 3 0.49956688300000013 4 0.037624291999999997 
-		5 4.0113e-05 6 0.00090986699999999997
-		5 2 0.47324097300000001 3 0.45712626499999998 4 0.059182433999999999 
-		5 7.9167999999999998e-05 6 0.010371160000000001
-		5 2 0.43199109000000002 3 0.44819818999999994 4 0.081141351 
-		5 0.038669147000000001 6 2.22e-07
-		5 2 0.412310803 3 0.46300103099999995 4 0.080937125999999998 
-		5 0.043751037 6 3e-09
+		4 2 0.462768713 3 0.49956688200000016 4 0.037624291999999997 
+		5 4.0113e-05
+		4 2 0.48361213300000006 3 0.45712626499999998 4 0.059182433999999999 
+		5 7.9167999999999998e-05
+		4 2 0.43199131200000002 3 0.44819819000000005 4 0.081141351 
+		5 0.038669147000000001
+		4 2 0.41231080599999997 3 0.46300103099999995 4 0.080937125999999998 
+		5 0.043751037
 		4 2 0.25719047099999998 3 0.45403240400000006 4 0.14633551 
 		5 0.14244161499999999
 		4 2 0.27895025699999998 3 0.44558544500000002 4 0.14574875900000001 
@@ -31491,14 +30468,14 @@ createNode skinCluster -n "skinCluster1";
 		5 0.116503995
 		4 2 0.17200538500000001 3 0.35217822300000001 4 0.20028955000000001 
 		5 0.27552684199999999
-		5 2 0.45062443199999996 3 0.42675593299999998 4 0.085064239999999999 
-		5 0.037541610000000003 6 1.3784999999999999e-05
-		5 2 0.378511928 3 0.46288013999999994 4 0.15136576500000001 
-		5 0.0072224109999999998 6 1.9755999999999999e-05
+		4 2 0.45063821699999995 3 0.42675593299999998 4 0.085064239999999999 
+		5 0.037541610000000003
+		4 2 0.37853168399999998 3 0.46288014000000005 4 0.15136576500000001 
+		5 0.0072224109999999998
 		4 2 0.48693329700000004 3 0.40497444199999999 4 0.083093271999999996 
 		5 0.024998988999999999
-		5 2 0.505724858 3 0.404128563 4 0.079802313 5 0.010286498 
-		6 5.7768e-05
+		4 2 0.50578262600000001 3 0.404128563 4 0.079802313 5 
+		0.010286498
 		4 2 0.032610762000000001 3 0.097558099999999995 4 0.094443045000000003 
 		5 0.775388093
 		4 2 0.11456671 3 0.21335282 4 0.14562007199999999 5 0.526460398
@@ -31523,10 +30500,10 @@ createNode skinCluster -n "skinCluster1";
 		5 0.27713817200000002
 		4 2 0.383908684 3 0.40745149900000016 4 0.12598783299999999 
 		5 0.082651983999999998
-		5 2 0.49970799399999993 3 0.42698159000000002 4 0.070227300000000006 
-		5 0.0020317080000000001 6 0.001051408
-		5 2 0.39364248200000002 3 0.42854633000000003 4 0.153782843 
-		5 0.024028260999999999 6 8.3999999999999998e-08
+		4 2 0.50075940200000002 3 0.42698159000000002 4 0.070227300000000006 
+		5 0.0020317080000000001
+		4 2 0.393642567 3 0.42854632900000006 4 0.153782843 5 
+		0.024028260999999999
 		4 2 0.24260389700000001 3 0.31950614600000005 4 0.151249298 
 		5 0.28664065900000002
 		1 5 1
@@ -31746,7 +30723,8 @@ createNode skinCluster -n "skinCluster1";
 		1 5 1
 		1 5 1
 		1 5 1
-		1 5 1
+		1 5 1;
+	setAttr ".wl[3117:3540].w"
 		1 5 1
 		1 5 1
 		1 5 1
@@ -31764,7 +30742,7 @@ createNode skinCluster -n "skinCluster1";
 		5 0.65015620299999999
 		4 2 0.26313384699999998 3 0.04126958 4 0.024771736999999999 
 		5 0.67082483599999998
-		3 0 0.42307070099999999 1 0.110065521 56 0.46686377799999995
+		3 0 0.42307070099999999 1 0.110065521 56 0.46686377800000006
 		3 0 0.412064653 1 0.110768731 56 0.47716661599999999
 		1 5 1
 		1 5 1
@@ -31788,8 +30766,1328 @@ createNode skinCluster -n "skinCluster1";
 		1 5 1
 		1 5 1
 		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		4 2 7.3200000000000004e-05 3 3.4939999999999999e-06 4 1.906e-06 
+		5 0.99992139999999996
+		1 5 1
+		4 2 0.002546024 3 0.000124652 4 5.4242e-05 5 0.99727508200000003
+		1 5 1
+		1 5 1
+		4 2 0.061311576 3 0.013389992 4 0.012985795 5 0.91231263699999998
+		4 2 0.00022861600000000001 3 4.3420000000000001e-05 4 4.5053999999999999e-05 
+		5 0.99968290999999998
+		1 5 1
+		4 2 0.012218425 3 0.001866709 4 0.0018074440000000001 5 
+		0.98410742200000001
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		4 2 3.5884999999999999e-05 3 3.5102999999999999e-05 4 3.6022000000000002e-05 
+		5 0.99989298999999998
+		4 2 8.9000000000000003e-08 3 8.7999999999999994e-08 4 8.9999999999999999e-08 
+		5 0.999999733
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		4 2 1.7850000000000001e-06 3 1.871e-06 4 1.9149999999999999e-06 
+		5 0.99999442900000002
+		4 2 1.0999999999999999e-08 3 5.0000000000000001e-09 4 5.0000000000000001e-09 
+		5 0.99999997900000004
+		4 2 0.17150747199999999 3 0.049981701000000003 4 0.040935444000000001 
+		5 0.73757538300000003
+		4 2 0.106431655 3 0.025029695000000001 4 0.020070951 5 
+		0.84846769899999996
+		4 2 0.19952805100000001 3 0.047198954000000001 4 0.031212676000000002 
+		5 0.72206031900000001
+		4 2 0.26728915600000003 3 0.096087936999999998 4 0.058102518999999998 
+		5 0.57852038799999994
+		4 2 0.33171535099999999 3 0.139168917 4 0.073469820000000005 
+		5 0.45564591200000004
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		4 0 0.35892467499999997 1 0.289241629 2 0.071608406999999999 
+		56 0.28022528899999999
+		1 5 1
+		1 5 1
+		4 2 0.028502990999999998 3 0.001273213 4 0.00051622199999999999 
+		5 0.96970757399999996
+		4 2 0.115380995 3 0.0064299270000000002 4 0.0025589739999999999 
+		5 0.87563010399999996
+		4 2 0.0041207070000000004 3 0.000177345 4 7.1990999999999996e-05 
+		5 0.99562995700000001
+		4 2 0.50654129599999997 3 0.24394564299999999 4 0.050647383999999997 
+		5 0.19886567699999999
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
 		1 5 1;
-	setAttr ".wl[4311:4700].w"
+	setAttr ".wl[3541:3822].w"
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		5 2 0.58397294199999994 3 0.338481227 4 6.1845000000000002e-05 
+		6 0.072788289000000006 28 0.0046956970000000004
+		6 2 0.59677690800000005 3 0.34354246500000002 4 0.0019092480000000001 
+		5 5.7299999999999996e-07 6 0.057430310999999998 28 0.00034049500000000001
+		3 2 0.63959447000000003 3 0.35925619399999997 6 0.0011493359999999999
+		4 2 0.65328053800000008 3 0.28793673800000003 6 0.058753716999999997 
+		28 2.9006999999999999e-05
+		6 2 0.58985683300000014 3 0.33102318400000003 4 0.016090969 
+		5 1.3890000000000001e-05 6 0.062998529999999997 28 1.6594000000000001e-05
+		5 2 0.54722119699999983 3 0.42096258800000003 4 0.029992510999999999 
+		5 0.001530647 6 0.000293057
+		5 2 0.56562121899999995 3 0.40318743899999998 4 0.028208031000000001 
+		5 3.1190000000000001e-06 6 0.002980192
+		6 2 0.59104327599999995 3 0.34428839700000002 4 0.022699562 
+		5 0.00017863500000000001 6 0.041140098 28 0.00065003200000000004
+		6 2 0.57504146699999992 3 0.37443099200000002 4 0.027112219 
+		5 0.00042567400000000002 6 0.022502089999999999 28 0.00048755800000000002
+		4 0 0.38136504900000001 1 0.39347175299999992 2 0.118607977 
+		56 0.10655522100000001
+		4 0 0.46906965700000014 1 0.28447780299999997 2 0.016463196999999999 
+		56 0.22998934300000001
+		4 0 0.47184073900000006 1 0.27740904399999999 2 0.022312884000000002 
+		56 0.22843733299999999
+		4 0 0.37932609599999995 1 0.37906620299999999 2 0.129331109 
+		56 0.11227659199999999
+		4 0 0.46881570799999994 1 0.26397417200000001 2 0.038622601999999999 
+		56 0.22858751799999999
+		4 0 0.37778393000000005 1 0.35731199299999999 2 0.14909610500000001 
+		56 0.115807972
+		3 0 0.44714019100000008 1 0.119464193 56 0.43339561599999998
+		3 0 0.45897054900000006 1 0.11941188899999999 56 0.421617562
+		3 0 0.29376031000000002 1 0.021579981000000002 56 0.68465970899999995
+		4 0 0.43156271600000001 1 0.132929304 2 4.2400000000000001e-06 
+		56 0.43550374000000003
+		3 0 0.44551565700000006 1 0.12887501400000001 56 0.42560932899999998
+		3 0 0.36470819700000001 1 0.10657733599999999 56 0.52871446700000002
+		3 0 0.34741043700000002 1 0.11454613700000001 56 0.53804342599999999
+		3 0 0.33561438399999999 1 0.111712361 56 0.55267325499999997
+		4 0 0.257318294 1 0.36560636900000004 2 0.31266095900000002 
+		56 0.064414377999999994
+		4 0 0.25938511600000003 1 0.38205022899999996 2 0.27785817099999999 
+		56 0.080706483999999995
+		4 0 0.128444736 1 0.26518592400000002 2 0.56919351099999993 
+		56 0.037175829000000001
+		4 0 0.118662991 1 0.28349389600000002 2 0.51703390000000005 
+		56 0.080809213000000005
+		4 0 0.47369613800000004 1 0.27519188300000003 2 0.044648271000000003 
+		56 0.206463708
+		4 0 0.37225411099999989 1 0.358568779 2 0.158775638 56 
+		0.110401472
+		4 0 0.258279447 1 0.33636010999999999 2 0.34362417300000003 
+		56 0.061736270000000003
+		4 0 0.25005929399999999 1 0.31897757199999999 2 0.35447218700000005 
+		56 0.076490947000000004
+		3 0 0.43816675100000002 1 0.110650282 56 0.45118296699999993
+		4 0 0.41314350700000002 1 0.13215337499999999 2 0.00013950900000000001 
+		56 0.45456360899999992
+		4 0 0.38924050900000001 1 0.122396238 2 1.3969999999999999e-06 
+		56 0.48836185599999993
+		4 0 0.13045311900000001 1 0.24513183799999999 2 0.58262634499999999 
+		56 0.041788697999999999
+		4 0 0.20086077399999999 1 0.28383495399999997 2 0.48986560899999998 
+		56 0.025438663
+		4 0 0.22222935999999999 1 0.28747523600000002 2 0.46395931400000007 
+		56 0.02633609
+		4 0 0.34542258399999998 1 0.33586099699999999 2 0.233718443 
+		56 0.084997976000000003
+		4 0 0.33845091900000002 1 0.34936337499999992 2 0.24053918299999999 
+		56 0.071646523000000004
+		4 0 0.45603646300000006 1 0.26746141899999998 2 0.081982115999999994 
+		56 0.194520002
+		4 0 0.43526193399999996 1 0.27516654899999998 2 0.090257219999999999 
+		56 0.199314297
+		4 0 0.186356198 1 0.32120980399999999 2 0.47186740900000002 
+		56 0.020566589
+		4 0 0.30392375300000002 1 0.35601584199999986 2 0.22777330900000001 
+		56 0.112287096
+		4 0 0.28505613000000002 1 0.37274733699999996 2 0.207312415 
+		56 0.134884118
+		4 0 0.17156216199999999 1 0.33260522199999998 2 0.45044455699999997 
+		56 0.045388059000000001
+		4 0 0.16529649199999999 1 0.332327857 2 0.463015285 56 
+		0.039360366000000001
+		4 0 0.28009346400000001 1 0.37962176800000003 2 0.20910873999999999 
+		56 0.131176028
+		4 0 0.41990688999999992 1 0.26543996600000003 2 0.096452309 
+		56 0.21820083500000001
+		4 0 0.403334409 1 0.25916371900000001 2 0.089736382000000003 
+		56 0.24776549
+		4 0 0.31179839199999998 1 0.33000311800000004 2 0.249897591 
+		56 0.10830089900000001
+		4 0 0.328088249 1 0.33704378099999999 2 0.25775751099999999 
+		56 0.077110459000000006
+		4 0 0.38720030099999997 1 0.267497388 2 0.071996625999999994 
+		56 0.27330568500000002
+		4 0 0.36696665200000006 1 0.27338680300000001 2 0.070570042999999999 
+		56 0.28907650200000001
+		4 0 0.36187552500000003 1 0.28561248500000003 2 0.069947365999999997 
+		56 0.28256462399999999
+		4 0 0.190800462 1 0.29304106800000002 2 0.49108745399999992 
+		56 0.025071016000000002
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		4 2 0.204057718 3 0.015615599000000001 4 0.0091776949999999996 
+		5 0.77114898799999998
+		4 2 0.092918448000000001 3 0.006825757 4 0.0040917330000000002 
+		5 0.89616406199999998
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		4 2 0.11000995700000001 3 0.0065632240000000003 4 0.0028467140000000002 
+		5 0.88058010499999995
+		4 2 0.229174926 3 0.014629207999999999 4 0.0060227529999999996 
+		5 0.750173113
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		4 2 0.389144983 3 0.113034123 4 0.043202728000000003 5 
+		0.45461816599999993
+		4 2 0.42207665699999997 3 0.17644906599999999 4 0.058497900999999998 
+		5 0.34297637600000003
+		4 2 0.400412563 3 0.103613899 4 0.029882158999999998 5 
+		0.46609137899999992
+		4 2 0.43909352599999996 3 0.16590416399999999 4 0.042531069999999997 
+		5 0.35247124000000002
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		4 2 0.0040033430000000004 3 0.0051612200000000002 4 0.0052525999999999996 
+		5 0.98558283700000004
+		4 2 0.000447467 3 0.00055913200000000005 4 0.00056867699999999996 
+		5 0.99842472400000004
+		4 2 0.000101252 3 0.000107849 4 0.00011031000000000001 5 
+		0.99968058900000001
+		4 2 0.0011138949999999999 3 0.0010903950000000001 4 0.0011188350000000001 
+		5 0.99667687500000002
+		4 2 0.463170472 3 0.26239188499999999 4 0.074478193999999998 
+		5 0.19995944900000001
+		4 2 0.49847209300000006 3 0.24785722099999999 4 0.054627075999999997 
+		5 0.19904361000000001
+		4 2 0.0090504039999999997 3 0.068690738000000001 4 0.062513421999999999 
+		5 0.85974543599999997
+		4 2 0.0032568919999999999 3 0.024555054 4 0.023430197999999999 
+		5 0.94875785599999996
+		4 2 0.0050925750000000002 3 0.082371145000000007 4 0.070532517000000003 
+		5 0.84200376300000002
+		1 2 0.0023626300000000001;
+	setAttr ".wl[3822:4122].w"
+		3 3 0.036215711999999997 4 0.032034537000000002 5 0.92938712099999998
+		4 2 0.0028432599999999998 3 0.031708294999999997 4 0.029000537999999999 
+		5 0.93644790700000002
+		4 2 0.006862178 3 0.078668330999999994 4 0.069480376999999996 
+		5 0.84498911399999999
+		4 2 4.6847000000000001e-05 3 8.6017e-05 4 8.8703999999999996e-05 
+		5 0.99977843200000005
+		4 2 0.0046879799999999996 3 0.0091423129999999991 4 0.0093903140000000003 
+		5 0.97677939300000005
+		4 2 2e-08 3 1.68e-07 4 2.8500000000000002e-07 5 0.99999952700000005
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		4 2 4.6999999999999997e-08 3 8.78e-07 4 1.689e-06 5 0.99999738599999999
+		4 2 4.301e-06 3 5.6820000000000001e-05 4 0.000101314 5 
+		0.99983756499999998
+		4 2 5.5980999999999998e-05 3 0.0009795610000000001 4 0.001693604 
+		5 0.99727085400000004
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		4 2 0.39308653599999993 3 0.18580824800000001 4 0.077033521999999993 
+		5 0.34407169399999998
+		4 2 0.42241052700000004 3 0.27382547600000001 4 0.101277354 
+		5 0.20248664299999999
+		4 2 0.37070041999999997 3 0.121699312 4 0.056642828999999999 
+		5 0.45095743900000007
+		4 2 0.17266256799999999 3 0.018938702000000002 4 0.01258861 
+		5 0.79581011999999995
+		4 2 0.068768030999999993 3 0.0063461899999999998 4 0.0043806660000000001 
+		5 0.92050511300000004
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		4 0 0.46549859600000004 1 0.27475485399999999 2 0.053549174999999997 
+		56 0.20619737499999999
+		4 0 0.36043304599999992 1 0.33743097999999999 2 0.19474034400000001 
+		56 0.10739563000000001
+		4 0 0.235654905 1 0.303115352 2 0.40827949699999994 56 
+		0.052950245999999999
+		4 0 0.19511255499999999 1 0.27816269399999999 2 0.50346327499999999 
+		56 0.023261476
+		4 2 0.47823092400000006 3 0.36394251799999999 4 0.067020532999999993 
+		5 0.090806024999999999
+		4 2 0.47054026100000002 3 0.50074074499999999 4 0.028471270999999999 
+		5 0.00024772299999999999
+		4 2 0.43643349799999998 3 0.47196244100000001 4 0.063850113999999999 
+		5 0.027753947000000001
+		2 2 0.64542364600000002 3 0.35457635399999998
+		4 2 0.45942622899999996 3 0.37066276799999998 4 0.086895032999999997 
+		5 0.083015969999999994
+		4 2 0.42443328899999999 3 0.37896369499999999 4 0.11759926800000001 
+		5 0.079003747999999999
+		4 2 0.45341854799999998 3 0.51669583000000008 4 0.029882649000000001 
+		5 2.9730000000000002e-06
+		4 2 0.42769933399999999 3 0.47215356899999994 4 0.090412186000000005 
+		5 0.0097349110000000006
+		4 2 0.39437766200000002 3 0.47896103800000006 4 0.11746448499999999 
+		5 0.0091968150000000005
+		5 2 0.46185884500000002 3 0.49956688300000002 4 0.037624291999999997 
+		5 4.0113e-05 6 0.00090986699999999997
+		6 2 0.47323997100000004 3 0.45712529699999999 4 0.059182309000000002 
+		5 7.9167999999999998e-05 6 0.010371138 28 2.1169999999999998e-06
+		5 2 0.43199109000000002 3 0.44819819000000005 4 0.081141351 
+		5 0.038669147000000001 6 2.22e-07
+		5 2 0.412310803 3 0.46300103099999995 4 0.080937125999999998 
+		5 0.043751037 6 3e-09
+		4 2 0.25719047099999998 3 0.45403240400000006 4 0.14633551 
+		5 0.14244161499999999
+		4 2 0.27895025699999998 3 0.44558544500000002 4 0.14574875900000001 
+		5 0.12971553899999999
+		4 2 0.14326425100000001 3 0.36009007699999995 4 0.19938830199999999 
+		5 0.29725737000000002
+		4 2 0.15335473599999999 3 0.35495104899999996 4 0.20738155 
+		5 0.28431266500000002
+		4 2 0.0183749 3 0.14669051899999999 4 0.12702208400000001 5 
+		0.70791249700000003
+		4 2 0.088359505000000005 3 0.23993895800000001 4 0.17986911999999999 
+		5 0.49183241700000002
+		4 2 0.076728769000000002 3 0.249936718 4 0.18905512099999999 
+		5 0.48427939200000009
+		4 2 0.013189263 3 0.16247921800000001 4 0.13431552799999999 
+		5 0.690015991
+		4 2 0.070868656000000002 3 0.25679737699999999 4 0.18502918900000001 
+		5 0.48730477800000005
+		4 2 0.0095167069999999993 3 0.169322956 4 0.13373486900000001 
+		5 0.68742546800000004
+		4 2 0.30948993200000002 3 0.43177972299999995 4 0.14222635 
+		5 0.116503995
+		4 2 0.17200538500000001 3 0.35217822300000001 4 0.20028955000000001 
+		5 0.27552684199999999
+		5 2 0.45062443199999996 3 0.42675593299999998 4 0.085064239999999999 
+		5 0.037541610000000003 6 1.3784999999999999e-05
+		5 2 0.378511928 3 0.46288014000000005 4 0.15136576500000001 
+		5 0.0072224109999999998 6 1.9755999999999999e-05
+		4 2 0.48693329700000004 3 0.40497444199999999 4 0.083093271999999996 
+		5 0.024998988999999999
+		5 2 0.505724858 3 0.404128563 4 0.079802313 5 0.010286498 
+		6 5.7768e-05
+		4 2 0.032610762000000001 3 0.097558099999999995 4 0.094443045000000003 
+		5 0.775388093
+		4 2 0.11456671 3 0.21335282 4 0.14562007199999999 5 0.526460398
+		4 2 0.013553703 3 0.040212749999999998 4 0.040568529999999998 
+		5 0.90566501700000002
+		4 2 0.0044404839999999998 3 0.01375231 4 0.013846036000000001 
+		5 0.96796117000000004
+		4 2 6.9299999999999997e-07 3 1.9819999999999998e-06 4 2.0600000000000002e-06 
+		5 0.99999526500000002
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		4 2 0.35663483400000001 3 0.4089115989999999 4 0.12731372899999999 
+		5 0.107139838
+		4 2 0.210322961 3 0.34210968899999994 4 0.17042917799999999 
+		5 0.27713817200000002
+		4 2 0.383908684 3 0.40745149900000016 4 0.12598783299999999 
+		5 0.082651983999999998
+		5 2 0.49970799400000004 3 0.42698159000000002 4 0.070227300000000006 
+		5 0.0020317080000000001 6 0.001051408
+		5 2 0.39364248200000002 3 0.42854632999999992 4 0.153782843 
+		5 0.024028260999999999 6 8.3999999999999998e-08
+		4 2 0.24260389700000001 3 0.31950614600000005 4 0.151249298 
+		5 0.28664065900000002
+		1 5 1
+		1 5 1
+		1 5 1
+		4 2 0.013903034999999999 3 0.0015495350000000001 4 0.0014376860000000001 
+		5 0.98310974399999995
+		1 5 1
+		4 2 0.20482737200000001 3 0.198257181 4 0.120176739 5 
+		0.47673870799999996
+		4 2 0.28962573899999999 3 0.26680123700000002 4 0.14073427899999999 
+		5 0.30283874499999996
+		4 2 0.34039593400000001 3 0.35844882499999997 4 0.170818627 
+		5 0.13033661399999999
+		4 2 0.39123798800000004 3 0.37010498200000003 4 0.157725272 
+		5 0.080931758000000006
+		4 2 0.35998531300000008 3 0.282909623 4 0.132224904 5 
+		0.22488016
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1;
+	setAttr ".wl[4123:4511].w"
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 5 1
+		1 5 1
+		1 5 1
+		4 2 0.033890482999999999 3 0.004022538 4 0.0030350709999999999 
+		5 0.95905190799999995
+		4 2 0.111257627 3 0.016732298 4 0.012200299 5 0.85980977599999997
+		4 2 0.34103115099999998 3 0.19276864399999999 4 0.097094115999999994 
+		5 0.36910608900000008
+		4 2 0.34981279700000001 3 0.065466441 4 0.028829599000000001 
+		5 0.55589116299999997
+		4 2 0.32057514399999998 3 0.075840807999999996 4 0.039771406000000002 
+		5 0.56381264200000003
+		4 2 0.362648105 3 0.059685756999999999 4 0.019219045000000001 
+		5 0.55844709300000006
+		4 2 0.280994252 3 0.16948328300000001 4 0.099745527 5 
+		0.44977693800000002
+		4 2 0.20734037899999999 3 0.105756373 4 0.078739127000000006 
+		5 0.60816412100000006
+		4 2 0.123757327 3 0.100643465 4 0.084798626000000002 5 
+		0.69080058199999994
+		4 2 0.10886997399999999 3 0.043392039 4 0.039750315000000001 
+		5 0.80798767199999999
+		4 2 0.013932912 3 0.015217397000000001 4 0.015406159000000001 
+		5 0.95544353199999998
+		4 2 0.0047585650000000002 3 0.0034135279999999999 4 0.0035447460000000001 
+		5 0.98828316100000002
+		4 2 0.014906167 3 0.026073348 4 0.027079071999999999 5 
+		0.931941413
+		4 2 0.023182454000000002 3 0.011739238000000001 4 0.011388907 
+		5 0.95368940099999999
+		4 2 0.044113185999999999 3 0.039476403 4 0.038143756000000001 
+		5 0.87826665500000001
+		4 2 0.041459441 3 0.065593446 4 0.066075303000000002 5 
+		0.82687180999999998
+		4 2 0.120512024 3 0.16950198499999999 4 0.12889719699999999 
+		5 0.58108879400000002
+		1 56 1
+		1 56 1
+		1 56 1
+		1 56 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		4 2 0.31310443900000001 3 0.030637368000000002 4 0.011222085999999999 
+		5 0.64503610699999991
+		4 2 0.29600832599999999 3 0.035702797000000001 4 0.018132674000000001 
+		5 0.65015620299999999
+		4 2 0.26313384699999998 3 0.04126958 4 0.024771736999999999 
+		5 0.67082483599999998
+		3 0 0.42307070099999999 1 0.110065521 56 0.46686377800000006
+		3 0 0.412064653 1 0.110768731 56 0.47716661599999999
+		1 5 1
+		1 5 1
+		4 2 0.0037211129999999999 3 0.000173924 4 0.000111877 5 
+		0.99599308600000003
+		1 5 1
+		4 2 0.025104408000000002 3 0.0012602100000000001 4 0.00054938100000000004 
+		5 0.97308600099999998
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
 		1 5 1
 		1 5 1
 		1 5 1
@@ -32001,7 +32299,8 @@ createNode skinCluster -n "skinCluster1";
 		1 5 1
 		1 5 1
 		1 5 1
-		1 5 1
+		1 5 1;
+	setAttr ".wl[4512:4843].w"
 		1 5 1
 		1 5 1
 		1 5 1
@@ -32108,7 +32407,7 @@ createNode skinCluster -n "skinCluster1";
 		1 5 1
 		1 5 1
 		1 5 1
-		3 2 0.72727878299999993 3 0.27244968600000002 6 0.00027153099999999999
+		3 2 0.72727878300000004 3 0.27244968600000002 6 0.00027153099999999999
 		3 2 0.95137930900000001 3 0.043362280000000003 6 0.0052584110000000002
 		3 2 0.83703568800000006 3 0.162957833 4 6.4790000000000001e-06
 		2 2 0.999831 3 0.000169
@@ -32117,14 +32416,16 @@ createNode skinCluster -n "skinCluster1";
 		1 2 1
 		1 2 1
 		1 2 1
-		4 2 0.60214536200000002 3 0.162957833 4 6.4790000000000001e-06 
-		6 0.23489032600000001
-		3 2 0.471345352 3 0.000169 6 0.52848564799999997
-		2 2 0.29299357599999998 6 0.70700642400000002
-		2 2 0.16023613 6 0.83976386999999997
-		2 2 0.043019439999999999 6 0.95698055999999998
-		2 2 0.017804876000000001 6 0.98219512399999997
-		1 6 1
+		5 2 0.549899743 3 0.14881866699999999 4 5.9170000000000003e-06 
+		6 0.21450988100000001 28 0.086765791999999994
+		4 2 0.35880083499999998 3 0.00012864699999999999 6 0.40229757399999994 
+		28 0.23877294399999999
+		3 2 0.175527497 6 0.42355559499999995 28 0.40091690800000002
+		3 2 0.073128258000000002 6 0.38324983000000001 28 0.54362191199999998
+		3 2 0.013041726999999999 6 0.29011719499999999 28 0.69684107800000006
+		4 2 0.0035377960000000002 6 0.19516039399999999 28 0.78075375899999999 
+		30 0.020548051000000001
+		3 6 0.122661571 28 0.73435105900000008 30 0.14298737
 		4 0 0.42666767100000003 1 0.129473845 2 1.8204999999999999e-05 
 		56 0.44384027899999995
 		4 0 0.42973067600000003 1 0.27160035199999999 2 0.093947644999999996 
@@ -32206,8 +32507,6 @@ createNode skinCluster -n "skinCluster1";
 		1 56 1
 		1 56 1
 		1 56 1
-		1 56 1;
-	setAttr ".wl[4701:4994].w"
 		1 56 1
 		1 56 1
 		1 56 1
@@ -32237,6 +32536,7 @@ createNode skinCluster -n "skinCluster1";
 		1 56 1
 		1 56 1
 		1 56 1
+		1 56 1
 		1 2 1
 		1 2 1
 		1 2 1
@@ -32253,22 +32553,25 @@ createNode skinCluster -n "skinCluster1";
 		1 2 1
 		1 2 1
 		1 2 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
+		3 6 0.059033723000000003 28 0.59895658799999996 30 0.34200968900000001
+		4 6 0.0010168149999999999 8 0.018193594 28 0.44500677700000002 
+		30 0.53578281400000005
+		3 8 0.123853651 28 0.29937572299999998 30 0.57677062599999995
+		3 8 0.22628445 28 0.24783086700000001 30 0.52588468300000002
+		3 8 0.42049596300000003 28 0.17910722000000001 30 0.40039681700000002
+		3 8 0.63837881800000007 28 0.13537854299999999 30 0.226242639
+		3 8 0.84704190499999998 28 0.109667996 30 0.043290098999999999
+		4 8 0.96959161199999999 26 3.5000000000000002e-08 28 0.029495424999999999 
+		30 0.00091292800000000003
+		4 8 0.98381105000000002 26 1.8400000000000001e-07 28 0.016068255 
+		30 0.000120511
+		3 8 0.97122634699999999 28 0.020118042999999999 30 0.0086556099999999993
+		3 8 0.82145904000000003 28 0.080820355999999996 30 0.097720604000000003
+		3 8 0.63361762100000008 28 0.104001515 30 0.26238086399999999
+		3 8 0.42411628899999998 28 0.144050603 30 0.43183310800000008
+		3 8 0.28669475999999999 28 0.18787900900000001 30 0.52542623100000008
+		3 8 0.15149759099999999 28 0.27799870900000001 30 0.57050370000000006
+		3 8 0.031823851 28 0.410604839 30 0.55757131000000004
 		1 2 1
 		1 2 1
 		1 2 1
@@ -32285,30 +32588,35 @@ createNode skinCluster -n "skinCluster1";
 		1 2 1
 		1 2 1
 		1 2 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		2 2 6.5295000000000004e-05 6 0.99993470500000003
-		2 2 0.013984999 6 0.98601500099999995
-		2 2 0.039337698999999997 6 0.96066230100000005
-		2 2 0.131332587 6 0.86866741300000005
-		2 2 0.251774954 6 0.74822504600000006
-		2 2 0.43619644899999999 6 0.56380355100000001
-		2 2 0.64496794200000007 6 0.35503205799999998
-		2 2 0.80644195799999996 6 0.19355804200000001
+		4 6 0.042219254999999997 8 2.6523e-05 28 0.6158259370000001 
+		30 0.341928285
+		4 6 0.00041259000000000001 8 0.009630085 28 0.43942656600000002 
+		30 0.55053075900000004
+		3 8 0.12788555500000001 28 0.344820291 30 0.52729415400000001
+		3 8 0.22939572999999999 28 0.26675364400000001 30 0.50385062599999997
+		3 8 0.37377439699999998 28 0.21241386500000001 30 0.4138117380000001
+		3 8 0.54368348 28 0.18434757399999999 30 0.27196894599999999
+		3 8 0.69927391100000003 28 0.193601198 30 0.107124891
+		3 8 0.93429805200000005 28 0.059835816 30 0.0058661319999999996
+		3 8 0.95635516300000001 28 0.039012721 30 0.0046321160000000004
+		3 8 0.88907011999999996 28 0.078635752000000003 30 0.032294127999999998
+		3 8 0.75365325900000002 28 0.11633755799999999 30 0.130009183
+		3 8 0.57491865099999995 28 0.133465945 30 0.29161540400000002
+		3 8 0.39016751199999999 28 0.16766219399999999 30 0.44217029399999996
+		3 8 0.27676263400000001 28 0.21268018 30 0.510557186
+		3 8 0.14702022200000001 28 0.291287407 30 0.56169237100000002
+		3 8 0.034842998 28 0.42485563199999998 30 0.54030137
+		4 2 7.3649999999999998e-06 6 0.112799281 28 0.70842245799999992 
+		30 0.17877089600000001
+		4 2 0.0029154250000000001 6 0.20555262399999999 28 0.72532870199999999 
+		30 0.066203249000000006
+		4 2 0.012367407 6 0.302023296 28 0.68298179000000003 30 
+		0.0026275069999999998
+		3 2 0.056820930999999998 6 0.37582821399999999 28 0.56735085499999993
+		3 2 0.14805017100000001 6 0.43997563600000006 28 0.41197419299999999
+		3 2 0.33751629999999999 6 0.43625501599999994 28 0.22622868400000001
+		3 2 0.59003943399999992 6 0.32479585500000002 28 0.085164711000000004
+		3 2 0.79993383900000004 6 0.191995996 28 0.0080701650000000007
 		2 2 0.91149771199999996 6 0.088502287999999998
 		2 2 0.99075213500000003 6 0.0092478649999999992
 		1 2 1
@@ -32350,6 +32658,8 @@ createNode skinCluster -n "skinCluster1";
 		1 2 1
 		1 2 1
 		1 2 1
+		1 2 1;
+	setAttr ".wl[4844:4994].w"
 		1 2 1
 		1 2 1
 		1 2 1
@@ -32387,75 +32697,137 @@ createNode skinCluster -n "skinCluster1";
 		1 2 1
 		1 2 1
 		1 2 1
+		1 25 1
+		1 25 1
+		6 10 0.010023776999999999 11 0.00064255699999999998 23 0.028755593999999999 
+		24 0.101393053 25 0.85730889599999993 26 0.0018761229999999999
+		6 10 0.047663773999999999 11 0.002899272 23 0.13726026299999999 
+		24 0.47219149800000015 25 0.33082731199999998 26 0.0091578809999999997
+		6 10 0.078649260999999998 11 0.003783851 23 0.23370392000000001 
+		24 0.61153970199999996 25 0.055878789999999998 26 0.016444476
+		6 10 0.33277011899999986 11 0.0098358990000000004 23 0.311504224 
+		24 0.29390973300000001 25 0.034499279000000001 26 0.017480745999999998
+		6 10 0.71463138700000006 11 0.0038289890000000001 23 0.15289783800000001 
+		24 0.106557999 25 0.013775756 26 0.0083080310000000004
+		6 10 0.97182477099999998 11 0.00027455099999999999 23 0.015897637999999999 
+		24 0.0097484370000000004 25 0.0013024060000000001 26 0.000952197
+		1 10 1
+		1 10 1
+		1 10 1
+		1 10 1
+		1 10 1
+		11 10 0.90110111700000006 11 0.00045218800000000001 12 9.4120000000000007e-06 
+		14 0.0036206580000000001 15 6e-09 17 0.034106094000000003 19 4.9439999999999996e-06 
+		20 0.060639810000000002 23 6.4917000000000002e-05 24 1.3000000000000001e-08 
+		26 8.4099999999999997e-07
+		10 10 0.62977250500000004 11 0.00022993300000000001 12 5.7610000000000004e-06 
+		14 0.0034739049999999998 17 0.076610293999999995 19 1.3799e-05 20 
+		0.28988191600000002 23 1.1755e-05 24 6e-09 26 1.2599999999999999e-07
+		8 10 0.256495892 11 1.5699999999999999e-05 12 4.0400000000000002e-07 
+		14 0.00024448500000000001 17 0.0082820600000000008 20 0.73496083299999992 
+		23 6.2300000000000001e-07 26 3e-09
+		9 10 0.106593111 11 1.6256000000000002e-05 12 4.27e-07 14 
+		0.000233224 17 0.008757641 19 1.2759999999999999e-06 20 0.70649696299999998 
+		21 0.17790049199999999 23 6.0999999999999998e-07
+		9 10 0.0055289149999999997 11 7.9999999999999996e-07 12 2.0999999999999999e-08 
+		14 1.1433e-05 17 0.00042997199999999998 19 6.4000000000000004e-08 20 
+		0.388319678 21 0.60570908800000001 23 2.9000000000000002e-08
+		11 10 0.0025358630000000002 11 3.96e-07 12 1e-08 14 4.9540000000000003e-06 
+		17 0.000195618 19 6.1000000000000004e-08 20 0.15562769500000001 21 
+		0.47758644999999994 22 0.36404890099999998 23 1.3000000000000001e-08 26 
+		3.8999999999999998e-08
+		10 10 0.00087855799999999999 11 1.42e-07 12 3e-09 14 1.6920000000000001e-06 
+		17 6.7595999999999995e-05 19 2.4999999999999999e-08 20 0.049809526999999999 
+		21 0.192092453 22 0.75715 23 4.0000000000000002e-09
+		8 10 5.3739000000000002e-05 11 8.0000000000000005e-09 14 9.8000000000000004e-08 
+		17 3.8999999999999999e-06 19 1.0000000000000001e-09 20 0.003025383 21 
+		0.01182356 22 0.98509331099999997
+		1 22 1
+		1 22 1
+		1 22 1
+		1 22 1
+		2 21 2.0000000000000001e-09 22 0.99999999799999995
+		4 10 1e-08 20 2.1199999999999999e-07 21 2.6630000000000002e-06 
+		22 0.99999711499999999
+		1 22 1
+		11 10 0.0080876779999999992 11 3.8530000000000002e-06 12 1.11e-07 
+		14 3.2839000000000002e-05 17 0.00097192700000000003 19 4.1800000000000001e-07 
+		20 0.073710706000000001 21 0.22454278999999999 22 0.69238874699999997 
+		23 1.03e-07 26 0.000260828
+		12 10 0.031609150000000003 11 1.4863e-05 12 4.3000000000000001e-07 
+		14 0.00012459 17 0.0034699829999999998 19 1.3599999999999999e-06 20 
+		0.25109667099999999 21 0.46433022300000004 22 0.24877876099999999 23 
+		3.9499999999999998e-07 24 2.0000000000000001e-09 26 0.00057357199999999995
+		11 10 0.094292905999999996 11 4.2466000000000003e-05 12 1.2359999999999999e-06 
+		14 0.00034317800000000003 17 0.0080791660000000005 19 2.193e-06 20 
+		0.67936742999999999 21 0.21787031100000001 23 1.1069999999999999e-06 24 
+		6e-09 26 1.0000000000000001e-09
+		8 10 0.27092591700000002 11 0.00011245 12 3.2930000000000001e-06 
+		14 0.00086615699999999999 17 0.014925445000000001 20 0.71316385900000001 
+		23 2.8619999999999999e-06 24 1.7e-08
+		11 10 0.704627381 11 0.00037160699999999998 12 1.0886e-05 14 
+		0.002853408 17 0.046304731000000002 19 1.0000000000000001e-09 20 0.24582243600000001 
+		23 9.4520000000000003e-06 24 5.7000000000000001e-08 25 1.0000000000000001e-09 
+		26 4.0000000000000001e-08
+		12 10 0.91400157599999998 11 0.00027798699999999999 12 6.2360000000000001e-06 
+		14 0.0014518560000000001 15 1.0000000000000001e-09 17 0.016466939999999999 
+		19 6.5741999999999995e-05 20 0.067713211999999995 23 1.6229e-05 24 
+		1.31e-07 25 2.0000000000000001e-09 26 8.7999999999999994e-08
+		1 10 1
+		1 10 1
+		3 10 0.99962220700000004 23 0.00036225599999999998 26 1.5537e-05
+		3 10 0.95631846900000006 23 0.041760354999999999 26 0.0019211759999999999
+		6 10 0.76189482300000011 11 8.1224999999999996e-05 23 0.22317058100000001 
+		24 0.00032486199999999998 25 5.7259999999999997e-05 26 0.014471249
+		8 10 0.43134001 11 0.0097174719999999996 12 1.0000000000000001e-09 
+		14 1.0999999999999999e-08 23 0.49232524800000005 24 0.048272422000000002 
+		25 0.0099042709999999992 26 0.0084405650000000006
+		7 10 0.19097748000000001 11 0.014176276 14 6e-09 23 0.38032233399999993 
+		24 0.37388575800000001 25 0.033223349999999999 26 0.0074147960000000004
+		7 10 0.095037404000000006 11 0.0080519730000000005 14 3e-09 23 
+		0.23572090500000001 24 0.58357550099999989 25 0.071015586000000006 26 
+		0.0065986279999999996
+		7 10 0.045709531999999997 11 0.0037270189999999998 14 1.0000000000000001e-09 
+		23 0.125051404 24 0.69004246499999999 25 0.13019329700000001 26 0.0052762820000000002
+		6 10 0.0058665870000000004 11 0.00047318600000000001 23 0.016459079000000001 
+		24 0.088016312999999999 25 0.88846894599999993 26 0.00071588900000000004
+		1 25 1
+		1 25 1
+		1 25 1
+		1 25 1
+		1 25 1
+		6 10 0.0013958480000000001 11 2.0432e-05 23 0.0080540309999999997 
+		24 0.019488729999999999 25 0.97051723599999995 26 0.00052372300000000003
+		6 10 0.018223621999999998 11 0.00024166899999999999 23 0.107322364 
+		24 0.25629000200000002 25 0.610968383 26 0.0069539600000000003
+		6 10 0.040986342000000002 11 0.00031232999999999999 23 0.26217790099999999 
+		24 0.56040976900000006 25 0.11892978899999999 26 0.017183869000000001
+		6 10 0.094918459999999996 11 0.00029355400000000002 23 0.67573513299999999 
+		24 0.161396601 25 0.036980253999999997 26 0.030675997999999999
+		6 10 0.299681688 11 0.00027478499999999999 23 0.64467374100000008 
+		24 0.036727106000000002 25 0.0097043919999999992 26 0.0089382880000000008
+		2 10 0.929633563 26 0.070366437000000004
+		2 10 0.47628003800000002 26 0.52371996200000004
+		5 8 0.0011697470000000001 10 0.28790022300000001 26 0.71091501499999998 
+		28 8.4500000000000004e-06 30 6.5649999999999998e-06
+		5 8 0.052165005 10 0.126850983 26 0.82030770900000005 28 
+		0.00038288900000000003 30 0.00029341399999999998
+		5 8 0.37742328600000002 10 0.0010407319999999999 26 0.61651359699999997 
+		28 0.002872524 30 0.0021498609999999999
+		4 8 0.6234971090000001 26 0.36622613399999998 28 0.0056987549999999998 
+		30 0.0045780020000000003
+		4 8 0.84730865399999999 26 0.127635427 28 0.012711269000000001 
+		30 0.01234465
+		4 8 0.95071651299999993 26 0.0066531480000000002 28 0.019657343000000001 
+		30 0.022972995999999999
+		4 8 0.79727512199999995 26 4.5499999999999998e-07 28 0.079161154999999997 
+		30 0.123563268
+		3 8 0.59023872700000002 28 0.15532423300000001 30 0.25443704
+		3 8 0.42370258000000005 28 0.20220152199999999 30 0.37409589799999998
+		3 8 0.28670347299999999 28 0.26987772700000001 30 0.44341880000000006
+		3 8 0.14752030799999999 28 0.31005062999999999 30 0.54242906200000007
+		3 8 0.049412852 28 0.44570248299999998 30 0.50488466500000007
 		1 2 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
 		1 2 1
 		1 2 1
 		1 2 1
@@ -32478,273 +32850,283 @@ createNode skinCluster -n "skinCluster1";
 		1 2 1
 		1 2 1
 		1 2 1
-		1 2 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1
-		1 6 1;
+		8 10 0.64135087899999998 11 0.093020191000000002 12 2.4e-08 14 
+		2.3900000000000001e-07 23 0.25879776100000002 24 0.0057573800000000003 25 
+		0.00045976799999999999 26 0.00061375799999999995
+		8 10 0.89293489200000009 11 0.039973343000000001 12 2.53e-07 14 
+		2.4830000000000002e-06 23 0.064504373000000004 24 0.0017559839999999999 25 
+		4.4901999999999998e-05 26 0.00078377000000000004
+		3 10 0.99792812900000005 23 0.0020673979999999998 26 4.4730000000000002e-06
+		2 10 0.99999935399999995 26 6.4600000000000004e-07
+		1 10 1
+		1 10 1
+		1 10 1
+		1 10 1
+		1 10 1
+		1 10 1
+		1 10 1
+		1 10 1
+		1 10 1
+		1 10 1
+		1 10 1
+		1 10 1
+		1 10 1
+		1 10 1
+		1 10 1
+		6 10 0.99052579900000004 11 0.0032534500000000002 23 0.005327521 
+		24 0.00069981199999999996 25 0.00011882799999999999 26 7.4590000000000002e-05
+		7 10 0.52565045300000013 11 0.10522730199999999 14 1.0000000000000001e-09 
+		23 0.33209621099999997 24 0.028555888000000001 25 0.0053564119999999996 
+		26 0.003113733
+		7 10 0.37670964899999998 11 0.11066912600000001 14 8.0000000000000005e-09 
+		23 0.47602685800000005 24 0.027693334 25 0.0066671580000000003 26 
+		0.0022338670000000001
+		8 10 0.39114257400000002 11 0.11223996899999999 12 3e-09 14 
+		3.7e-08 23 0.46101217500000002 24 0.027637153000000001 25 0.0065119720000000004 
+		26 0.001456117;
 	setAttr -s 81 ".pm";
-	setAttr ".pm[0]" -type "matrix" -3.1225022567594921e-17 4.2257863874795052e-14 1.0000000000000002 -0
+	setAttr ".pm[0]" -type "matrix" -3.1225022567594921e-17 4.2257863874795052e-14 1.0000000000000002 0
 		 1.0000000000000002 6.9931040125400486e-18 2.0209528495129783e-16 0 -2.9278879667970934e-16 1.0000000000000004 -4.2396641752873197e-14 0
 		 -5.9295759201049796 5.0757383898714991e-16 -3.1813976087960093e-16 1;
-	setAttr ".pm[1]" -type "matrix" -3.1225022567594915e-17 4.2257863874795046e-14 0.99999999999999967 -0
+	setAttr ".pm[1]" -type "matrix" -3.1225022567594915e-17 4.2257863874795046e-14 0.99999999999999967 0
 		 1.0000000000000002 6.9931040125400486e-18 2.0209528495129771e-16 0 -2.9278879667970934e-16 1.0000000000000004 -4.2396641752873165e-14 0
 		 -6.819241507659231 8.8442742647940857e-16 -5.8246437069273919e-16 1;
-	setAttr ".pm[2]" -type "matrix" -3.1225022567594934e-17 4.2257863874795052e-14 0.99999999999999878 -0
+	setAttr ".pm[2]" -type "matrix" -3.1225022567594934e-17 4.2257863874795052e-14 0.99999999999999878 0
 		 1.0000000000000007 6.9931040125400486e-18 2.0209528495129751e-16 0 -2.9278879667970949e-16 1.0000000000000004 -4.2396641752873134e-14 0
 		 -7.454941178033704 0.039239973833233424 -1.1275028693007803e-15 1;
-	setAttr ".pm[3]" -type "matrix" -3.1225022567594977e-17 4.2257863874795027e-14 0.99999999999999756 -0
+	setAttr ".pm[3]" -type "matrix" -3.1225022567594977e-17 4.2257863874795027e-14 0.99999999999999756 0
 		 1.000000000000002 6.9931040125400455e-18 2.0209528495129726e-16 0 -2.9278879667970988e-16 1 -4.2396641752873083e-14 0
 		 -9.4698677062988423 0.076780363917352379 -6.261051423599581e-15 1;
-	setAttr ".pm[4]" -type "matrix" -3.1225022567595063e-17 4.2257863874794958e-14 0.99999999999999678 -0
+	setAttr ".pm[4]" -type "matrix" -3.1225022567595063e-17 4.2257863874794958e-14 0.99999999999999678 0
 		 1.0000000000000047 6.9931040125400332e-18 2.0209528495129711e-16 0 -2.9278879667971067e-16 0.99999999999999833 -4.2396641752873045e-14 0
 		 -9.6474961262542944 0.076780363917352212 -6.2527214090375007e-15 1;
-	setAttr ".pm[5]" -type "matrix" -3.1225022567595168e-17 4.2257863874794768e-14 0.99999999999999745 -0
+	setAttr ".pm[5]" -type "matrix" -3.1225022567595168e-17 4.2257863874794768e-14 0.99999999999999745 0
 		 1.000000000000008 6.9931040125400023e-18 2.0209528495129726e-16 0 -2.9278879667971166e-16 0.99999999999999389 -4.2396641752873077e-14 0
 		 -9.8847005595801924 0.058815104177128902 -7.6117001052668632e-15 1;
-	setAttr ".pm[6]" -type "matrix" 1 4.2257863874795021e-14 4.3329922982948593e-14 -0
-		 4.3500793245332491e-14 6.9931040125400439e-18 -0.99999999999999956 0 -4.2396641752873197e-14 0.99999999999999978 2.9278879667787341e-16 -0
+	setAttr ".pm[6]" -type "matrix" 1 4.2257863874795021e-14 4.3329922982948593e-14 0
+		 4.3500793245332491e-14 6.9931040125400439e-18 -0.99999999999999956 0 -4.2396641752873197e-14 0.99999999999999978 2.9278879667787341e-16 0
 		 -0.15523469536262033 0.1385956918129074 9.0847054933262683 1;
-	setAttr ".pm[7]" -type "matrix" 0.98377686945736542 -0.065327923328851428 -0.16707882437402116 -0
-		 -0.16743649389946816 -2.8328034362701236e-15 -0.98588286348361476 0 0.064405680116885536 0.99786384964760566 -0.010938278435918635 -0
+	setAttr ".pm[7]" -type "matrix" 0.98377686945736542 -0.065327923328851428 -0.16707882437402116 0
+		 -0.16743649389946816 -2.8328034362701236e-15 -0.98588286348361476 0 0.064405680116885536 0.99786384964760566 -0.010938278435918635 0
 		 0.27357343108999171 0.22173541414390391 9.1683298817687451 1;
-	setAttr ".pm[8]" -type "matrix" 0.97969908864956967 -0.11078972039407665 -0.16707882437402119 -0
-		 -0.16725706624564227 0.007749405154427921 -0.98588286348361476 0 0.11052044828946105 0.99381365686669665 -0.010938278435918637 -0
+	setAttr ".pm[8]" -type "matrix" 0.97969908864956967 -0.11078972039407665 -0.16707882437402119 0
+		 -0.16725706624564227 0.007749405154427921 -0.98588286348361476 0 0.11052044828946105 0.99381365686669665 -0.010938278435918637 0
 		 -1.3166130831248024 0.28297500125256009 9.1683298817687415 1;
-	setAttr ".pm[9]" -type "matrix" 0.97969911075946203 -0.11078952487899749 -0.16707882437402094 -0
-		 -0.16725706779216026 0.0077493717755274874 -0.98588286348361343 0 0.11052024995758739 0.99381367892285177 -0.01093827843591862 -0
+	setAttr ".pm[9]" -type "matrix" 0.97969911075946203 -0.11078952487899749 -0.16707882437402094 0
+		 -0.16725706779216026 0.0077493717755274874 -0.98588286348361343 0 0.11052024995758739 0.99381367892285177 -0.01093827843591862 0
 		 -3.0416787285481712 0.28297439423551579 9.1683298817687344 1;
-	setAttr ".pm[10]" -type "matrix" 0.97969911075946225 -0.11078952487899789 -0.16707882437402036 -0
-		 -0.16725706779216026 0.0077493717755275134 -0.98588286348361021 0 0.11052024995758741 0.99381367892285544 -0.010938278435918583 -0
+	setAttr ".pm[10]" -type "matrix" 0.97969911075946225 -0.11078952487899789 -0.16707882437402036 0
+		 -0.16725706779216026 0.0077493717755275134 -0.98588286348361021 0 0.11052024995758741 0.99381367892285544 -0.010938278435918583 0
 		 -3.0416787285481863 0.2829743942353265 9.1683298817685124 1;
-	setAttr ".pm[11]" -type "matrix" 0.96821903903287665 -0.030739303275093798 0.24820754962009911 -0
-		 -0.018157564083252482 -0.99843885180104863 -0.052821984824201931 0 0.24944377186214853 0.046636406898125454 -0.96726565649298946 -0
+	setAttr ".pm[11]" -type "matrix" 0.96821903903287665 -0.030739303275093798 0.24820754962009911 0
+		 -0.018157564083252482 -0.99843885180104863 -0.052821984824201931 0 0.24944377186214853 0.046636406898125454 -0.96726565649298946 0
 		 -4.9525544965507553 8.6525317363601939 -0.54154137727061635 1;
-	setAttr ".pm[12]" -type "matrix" 0.99057241762513015 -0.030739303275093801 0.13349674405942097 -0
-		 -0.024199027070409829 -0.99843885180104874 -0.050341496829665364 0 0.13483579839623788 0.046636406898125468 -0.98976984851149974 -0
+	setAttr ".pm[12]" -type "matrix" 0.99057241762513015 -0.030739303275093801 0.13349674405942097 0
+		 -0.024199027070409829 -0.99843885180104874 -0.050341496829665364 0 0.13483579839623788 0.046636406898125468 -0.98976984851149974 0
 		 -5.2618024738823923 8.6525317363601921 0.073135897557393609 1;
-	setAttr ".pm[13]" -type "matrix" 0.99057241762513004 -0.030739303275093773 0.13349674405942086 -0
-		 -0.024199027070409825 -0.99843885180104786 -0.050341496829665315 0 0.13483579839623783 0.046636406898125427 -0.98976984851149885 -0
+	setAttr ".pm[13]" -type "matrix" 0.99057241762513004 -0.030739303275093773 0.13349674405942086 0
+		 -0.024199027070409825 -0.99843885180104786 -0.050341496829665315 0 0.13483579839623783 0.046636406898125427 -0.98976984851149885 0
 		 -5.4233818913474048 8.6525317363601886 0.073135897557394164 1;
-	setAttr ".pm[14]" -type "matrix" 0.99987214336833852 0.0012415682316500119 0.015942252799757976 -0
-		 0.0012417260372191913 -0.99999922905792871 1.0076315555052928e-11 0 0.015942240509216048 1.9795900318560677e-05 -0.99987291421243374 -0
+	setAttr ".pm[14]" -type "matrix" 0.99987214336833852 0.0012415682316500119 0.015942252799757976 0
+		 0.0012417260372191913 -0.99999922905792871 1.0076315555052928e-11 0 0.015942240509216048 1.9795900318560677e-05 -0.99987291421243374 0
 		 -5.2375907578074372 8.525622906334819 0.073996263255518627 1;
-	setAttr ".pm[15]" -type "matrix" 0.9998721433683383 0.0012415682316500119 0.015942252799757972 -0
-		 0.0012417260372191909 -0.99999922905792871 1.0076315551664791e-11 0 0.015942240509216044 1.9795900318560673e-05 -0.99987291421243352 -0
+	setAttr ".pm[15]" -type "matrix" 0.9998721433683383 0.0012415682316500119 0.015942252799757972 0
+		 0.0012417260372191909 -0.99999922905792871 1.0076315551664791e-11 0 0.015942240509216044 1.9795900318560673e-05 -0.99987291421243352 0
 		 -5.5384539541509881 8.5256229063348208 0.073996263255518127 1;
-	setAttr ".pm[16]" -type "matrix" 0.9998721433683383 0.0012415682316500119 0.015942252799757972 -0
-		 0.0012417260372191909 -0.99999922905792871 1.0076315551664791e-11 0 0.015942240509216044 1.9795900318560673e-05 -0.99987291421243352 -0
+	setAttr ".pm[16]" -type "matrix" 0.9998721433683383 0.0012415682316500119 0.015942252799757972 0
+		 0.0012417260372191909 -0.99999922905792871 1.0076315551664791e-11 0 0.015942240509216044 1.9795900318560673e-05 -0.99987291421243352 0
 		 -5.7337560842102944 8.5256229063348172 0.07399626325551821 1;
-	setAttr ".pm[17]" -type "matrix" 0.99393749394592246 0.01572123399429742 -0.10881682282715378 -0
-		 0.01581514709709848 -0.9998749327402402 -1.0160538404559157e-09 0 -0.10880321342128291 -0.0017209530497561134 -0.99406181853534636 -0
+	setAttr ".pm[17]" -type "matrix" 0.99393749394592246 0.01572123399429742 -0.10881682282715378 0
+		 0.01581514709709848 -0.9998749327402402 -1.0160538404559157e-09 0 -0.10880321342128291 -0.0017209530497561134 -0.99406181853534636 0
 		 -5.3115094760433914 8.4121805066257966 0.54306015553322695 1;
-	setAttr ".pm[18]" -type "matrix" 0.99393749394592246 0.015721233994297423 -0.10881682282715376 -0
-		 0.015815147097098477 -0.99987493274024042 -1.0160538400222348e-09 0 -0.10880321342128292 -0.0017209530497561138 -0.99406181853534614 -0
+	setAttr ".pm[18]" -type "matrix" 0.99393749394592246 0.015721233994297423 -0.10881682282715376 0
+		 0.015815147097098477 -0.99987493274024042 -1.0160538400222348e-09 0 -0.10880321342128292 -0.0017209530497561138 -0.99406181853534614 0
 		 -5.7129507897117264 8.4121805066257931 0.5430601555332274 1;
-	setAttr ".pm[19]" -type "matrix" 0.99393749394592235 0.01572123399429742 -0.10881682282715374 -0
-		 0.015815147097098477 -0.9998749327402402 -1.016053840239075e-09 0 -0.10880321342128289 -0.0017209530497561136 -0.99406181853534603 -0
+	setAttr ".pm[19]" -type "matrix" 0.99393749394592235 0.01572123399429742 -0.10881682282715374 0
+		 0.015815147097098477 -0.9998749327402402 -1.016053840239075e-09 0 -0.10880321342128289 -0.0017209530497561136 -0.99406181853534603 0
 		 -5.5513142475247079 8.4121805066257931 0.54306015553322717 1;
-	setAttr ".pm[20]" -type "matrix" 0.92726760551602749 -0.066147340645594688 -0.36850958886586221 -0
-		 -0.071154943916813082 -0.9974652745615743 2.2583032319167777e-09 0 -0.36757551838604602 0.026221277034507828 -0.92962394704197782 -0
+	setAttr ".pm[20]" -type "matrix" 0.92726760551602749 -0.066147340645594688 -0.36850958886586221 0
+		 -0.071154943916813082 -0.9974652745615743 2.2583032319167777e-09 0 -0.36757551838604602 0.026221277034507828 -0.92962394704197782 0
 		 -4.2345502555929304 8.7795097436170302 1.742996570990115 1;
-	setAttr ".pm[21]" -type "matrix" 0.96795898902804156 -0.069050058155702393 -0.24142801210403489 -0
-		 -0.071154910063549834 -0.99746527697652232 2.3776388635710057e-09 0 -0.2408160591274244 0.017178786186628332 -0.97041873177071714 -0
+	setAttr ".pm[21]" -type "matrix" 0.96795898902804156 -0.069050058155702393 -0.24142801210403489 0
+		 -0.071154910063549834 -0.99746527697652232 2.3776388635710057e-09 0 -0.2408160591274244 0.017178786186628332 -0.97041873177071714 0
 		 -4.6120344838848109 8.7928324318188089 1.0564532514395355 1;
-	setAttr ".pm[22]" -type "matrix" 0.96795898902804145 -0.069050058155702365 -0.24142801210403481 -0
-		 -0.071154910063549834 -0.9974652769765221 2.3776388635710036e-09 0 -0.24081605912742438 0.017178786186628325 -0.97041873177071669 -0
+	setAttr ".pm[22]" -type "matrix" 0.96795898902804145 -0.069050058155702365 -0.24142801210403481 0
+		 -0.071154910063549834 -0.9974652769765221 2.3776388635710036e-09 0 -0.24081605912742438 0.017178786186628325 -0.97041873177071669 0
 		 -4.7390186700635395 8.7928324318188036 1.0564532514395335 1;
-	setAttr ".pm[23]" -type "matrix" 4.1819412516241826e-14 4.4880765770471713e-14 0.99999999999999323 -0
-		 -2.341876692550598e-16 -1.0000000000000016 4.3298697960380891e-14 0 1.0000000000000051 6.9388939037133584e-17 -4.3207191297023246e-14 -0
+	setAttr ".pm[23]" -type "matrix" 4.1819412516241826e-14 4.4880765770471713e-14 0.99999999999999323 0
+		 -2.341876692550598e-16 -1.0000000000000016 4.3298697960380891e-14 0 1.0000000000000051 6.9388939037133584e-17 -4.3207191297023246e-14 0
 		 -0.26945285372315764 8.495222196242155 -4.7220780912803146 1;
-	setAttr ".pm[24]" -type "matrix" 0.69784303463493469 0.39393322388282215 0.59819036613170162 -0
-		 -0.10463807461840718 -0.77013729150449783 0.62923717752073893 0 0.70856613830444148 -0.50170226963350084 -0.49621453051370668 -0
+	setAttr ".pm[24]" -type "matrix" 0.69784303463493469 0.39393322388282215 0.59819036613170162 0
+		 -0.10463807461840718 -0.77013729150449783 0.62923717752073893 0 0.70856613830444148 -0.50170226963350084 -0.49621453051370668 0
 		 -2.8054442856269626 4.8786181216036475 -7.9740154414583024 1;
-	setAttr ".pm[25]" -type "matrix" 0.62377522567785082 0.75261701124951952 0.21088409662272214 -0
-		 0.023103137459395042 -0.2874457171717511 0.95751825294306048 0 0.78126225614073019 -0.59240408004794931 -0.19668933136411118 -0
+	setAttr ".pm[25]" -type "matrix" 0.62377522567785082 0.75261701124951952 0.21088409662272214 0
+		 0.023103137459395042 -0.2874457171717511 0.95751825294306048 0 0.78126225614073019 -0.59240408004794931 -0.19668933136411118 0
 		 -3.8189444432427764 -0.93008720355321117 -9.0167086800256193 1;
-	setAttr ".pm[26]" -type "matrix" 0.97969908864956956 -0.11078972039407674 -0.16707882437402097 -0
-		 -0.16725706624564224 0.0077494051544279279 -0.98588286348361354 0 0.11052044828946105 0.99381365686669731 -0.010938278435918623 -0
+	setAttr ".pm[26]" -type "matrix" 0.97969908864956956 -0.11078972039407674 -0.16707882437402097 0
+		 -0.16725706624564224 0.0077494051544279279 -0.98588286348361354 0 0.11052044828946105 0.99381365686669731 -0.010938278435918623 0
 		 -2.1791458343571617 0.28297500125246527 9.1683298817686367 1;
-	setAttr ".pm[27]" -type "matrix" 0.97969908864956956 -0.11078972039407674 -0.16707882437402097 -0
-		 -0.16725706624564224 0.0077494051544279279 -0.98588286348361354 0 0.11052044828946105 0.99381365686669731 -0.010938278435918623 -0
+	setAttr ".pm[27]" -type "matrix" 0.97969908864956956 -0.11078972039407674 -0.16707882437402097 0
+		 -0.16725706624564224 0.0077494051544279279 -0.98588286348361354 0 0.11052044828946105 0.99381365686669731 -0.010938278435918623 0
 		 -3.0416786720759279 0.28297500125237002 9.1683298817685426 1;
-	setAttr ".pm[28]" -type "matrix" 0.98377686945736542 -0.065327923328851442 -0.16707882437402113 -0
-		 -0.16743649389946816 -2.8310687127941468e-15 -0.98588286348361454 0 0.06440568011688555 0.99786384964760588 -0.010938278435918634 -0
+	setAttr ".pm[28]" -type "matrix" 0.98377686945736542 -0.065327923328851442 -0.16707882437402113 0
+		 -0.16743649389946816 -2.8310687127941468e-15 -0.98588286348361454 0 0.06440568011688555 0.99786384964760588 -0.010938278435918634 0
 		 0.27357343108999188 0.22173541414390388 9.1683298817687433 1;
-	setAttr ".pm[29]" -type "matrix" 0.98377686945736542 -0.065327923328851456 -0.16707882437402111 -0
-		 -0.16743649389946813 -2.8310687127941468e-15 -0.98588286348361431 0 0.06440568011688555 0.99786384964760622 -0.010938278435918632 -0
+	setAttr ".pm[29]" -type "matrix" 0.98377686945736542 -0.065327923328851456 -0.16707882437402111 0
+		 -0.16743649389946813 -2.8310687127941468e-15 -0.98588286348361431 0 0.06440568011688555 0.99786384964760622 -0.010938278435918632 0
 		 0.27357343108999183 0.22173541414390399 9.1683298817687398 1;
-	setAttr ".pm[30]" -type "matrix" 0.98377686945736542 -0.065327923328851442 -0.16707882437402113 -0
-		 -0.16743649389946816 -2.8310687127941468e-15 -0.98588286348361454 0 0.06440568011688555 0.99786384964760588 -0.010938278435918634 -0
+	setAttr ".pm[30]" -type "matrix" 0.98377686945736542 -0.065327923328851442 -0.16707882437402113 0
+		 -0.16743649389946816 -2.8310687127941468e-15 -0.98588286348361454 0 0.06440568011688555 0.99786384964760588 -0.010938278435918634 0
 		 -0.5273627909864248 0.22173541414390402 9.1683298817687415 1;
-	setAttr ".pm[31]" -type "matrix" 1 -4.2257863874795015e-14 -9.6509605862493484e-14 -0
+	setAttr ".pm[31]" -type "matrix" 1 -4.2257863874795015e-14 -9.6509605862493484e-14 0
 		 9.6569453822415075e-14 -1.294577839272754e-16 0.99999999999999978 0 -4.239664175287321e-14 -1 -4.1525347659035414e-16 0
 		 0.15523499999911605 -0.13859600000000666 -9.0847100000000029 1;
 	setAttr ".pm[32]" -type "matrix" -0.98377466882355336 0.065361050796979236 -0.16707882576742847 0
-		 -0.16743649516175951 5.6388295303425032e-06 0.98588286325310914 0 0.064439282033974629 0.99786168029788513 0.010938277927881908 -0
+		 -0.16743649516175951 5.6388295303425032e-06 0.98588286325310914 0 0.064439282033974629 0.99786168029788513 0.010938277927881908 0
 		 0.27358569716570441 0.22172623716843054 -9.1683336397501058 1;
 	setAttr ".pm[33]" -type "matrix" -0.97970259270383719 0.11075872800622302 -0.16707882576742833 0
-		 -0.16725731263848764 0.0077441147203224873 0.98588286325310848 0 0.11048900949112739 0.99381715262800885 0.010938277927881901 -0
+		 -0.16725731263848764 0.0077441147203224873 0.98588286325310848 0 0.11048900949112739 0.99381715262800885 0.010938277927881901 0
 		 -1.3166197324669635 0.28287927305261967 -9.1683336397501023 1;
-	setAttr ".pm[34]" -type "matrix" 0.97969911092439999 -0.11078952131911424 -0.16707882576742761 -0
+	setAttr ".pm[34]" -type "matrix" 0.97969911092439999 -0.11078952131911424 -0.16707882576742761 0
 		 0.16725706914794677 -0.0077493718383527428 0.98588286325310837 0 -0.11052024644371694 -0.9938136793192156 0.010938277927881955 0
 		 3.0416764286403182 -0.28297487716557679 -9.168333639750097 1;
-	setAttr ".pm[35]" -type "matrix" 0.97969911092439976 -0.11078952629845147 -0.16707882246564168 -0
+	setAttr ".pm[35]" -type "matrix" 0.97969911092439976 -0.11078952629845147 -0.16707882246564168 0
 		 0.16725706914794675 -0.0077493424567541061 0.98588286348405219 0 -0.11052024644371693 -0.99381367899323192 0.01093830754583729 0
 		 3.0416764286403151 -0.28297425831276929 -9.1683250316215652 1;
-	setAttr ".pm[36]" -type "matrix" 0.96821904313807317 -0.030739312844372483 0.24820753242125645 -0
-		 0.018157554231064833 0.99843884775925273 0.052822064608688275 -0 -0.24944375664494084 -0.046636487121505518 0.96726565654933694 -0
+	setAttr ".pm[36]" -type "matrix" 0.96821904313807317 -0.030739312844372483 0.24820753242125645 0
+		 0.018157554231064833 0.99843884775925273 0.052822064608688275 0 -0.24944375664494084 -0.046636487121505518 0.96726565654933694 0
 		 4.952550875961534 -8.6525291898711831 0.54154020436225248 1;
-	setAttr ".pm[37]" -type "matrix" 0.99057241969475196 -0.030739312844372479 0.13349672649896832 -0
-		 0.024199026598312526 0.99843884775925273 0.050341577218762812 -0 -0.13483578327647144 -0.046636487121505511 0.98976984679125257 -0
+	setAttr ".pm[37]" -type "matrix" 0.99057241969475196 -0.030739312844372479 0.13349672649896832 0
+		 0.024199026598312526 0.99843884775925273 0.050341577218762812 0 -0.13483578327647144 -0.046636487121505511 0.98976984679125257 0
 		 5.2618075916140121 -8.6525291898711849 -0.073137680010716979 1;
-	setAttr ".pm[38]" -type "matrix" 0.99057241969475218 -0.030739312844372486 0.13349672649896835 -0
-		 0.024199026598312533 0.99843884775925296 0.050341577218762826 -0 -0.13483578327647147 -0.046636487121505518 0.98976984679125279 -0
+	setAttr ".pm[38]" -type "matrix" 0.99057241969475218 -0.030739312844372486 0.13349672649896835 0
+		 0.024199026598312533 0.99843884775925296 0.050341577218762826 0 -0.13483578327647147 -0.046636487121505518 0.98976984679125279 0
 		 5.4233808579546237 -8.6525291898711814 -0.073137816791075047 1;
-	setAttr ".pm[39]" -type "matrix" 0.99987214365566102 0.001241557843722356 0.015942235588357667 -0
-		 -0.0012417169227603878 0.9999992290692431 7.9964248336430396e-08 0 -0.01594222319871692 -1.9875697741558143e-05 0.99987291448685278 -0
+	setAttr ".pm[39]" -type "matrix" 0.99987214365566102 0.001241557843722356 0.015942235588357667 0
+		 -0.0012417169227603878 0.9999992290692431 7.9964248336430396e-08 0 -0.01594222319871692 -1.9875697741558143e-05 0.99987291448685278 0
 		 5.2375956188478554 -8.5256227350573361 -0.073997024854798199 1;
-	setAttr ".pm[40]" -type "matrix" 0.99987214365566102 0.001241557843722356 0.015942235588357667 -0
-		 -0.0012417169227603878 0.9999992290692431 7.9964248336430396e-08 0 -0.01594222319871692 -1.9875697741558143e-05 0.99987291448685278 -0
+	setAttr ".pm[40]" -type "matrix" 0.99987214365566102 0.001241557843722356 0.015942235588357667 0
+		 -0.0012417169227603878 0.9999992290692431 7.9964248336430396e-08 0 -0.01594222319871692 -1.9875697741558143e-05 0.99987291448685278 0
 		 5.5384540754400344 -8.5256227350573379 -0.073996666864134392 1;
-	setAttr ".pm[41]" -type "matrix" 0.99987214365566102 0.001241557843722356 0.015942235588357667 -0
-		 -0.0012417169227603878 0.9999992290692431 7.9964248336430396e-08 0 -0.01594222319871692 -1.9875697741558143e-05 0.99987291448685278 -0
+	setAttr ".pm[41]" -type "matrix" 0.99987214365566102 0.001241557843722356 0.015942235588357667 0
+		 -0.0012417169227603878 0.9999992290692431 7.9964248336430396e-08 0 -0.01594222319871692 -1.9875697741558143e-05 0.99987291448685278 0
 		 5.733759062165463 -8.5256227350573361 -0.073997067992252641 1;
-	setAttr ".pm[42]" -type "matrix" 0.99393749223732075 0.015721223577696394 -0.10881683993852449 -0
-		 -0.015815128087250965 0.99987493304091846 7.9230510901433532e-08 0 0.10880323179285924 0.0017208735115019276 0.99406181666221416 -0
+	setAttr ".pm[42]" -type "matrix" 0.99393749223732075 0.015721223577696394 -0.10881683993852449 0
+		 -0.015815128087250965 0.99987493304091846 7.9230510901433532e-08 0 0.10880323179285924 0.0017208735115019276 0.99406181666221416 0
 		 5.3115079096086859 -8.4121796299529716 -0.54306051190719229 1;
-	setAttr ".pm[43]" -type "matrix" 0.99393749223732097 0.01572122357769639 -0.10881683993852447 -0
-		 -0.015815128087250968 0.99987493304091835 7.9230510901216678e-08 0 0.10880323179285926 0.0017208735115019271 0.99406181666221405 -0
+	setAttr ".pm[43]" -type "matrix" 0.99393749223732097 0.01572122357769639 -0.10881683993852447 0
+		 -0.015815128087250968 0.99987493304091835 7.9230510901216678e-08 0 0.10880323179285926 0.0017208735115019271 0.99406181666221405 0
 		 5.5513116897411727 -8.4121796299529663 -0.54306043769358014 1;
-	setAttr ".pm[44]" -type "matrix" 0.99393749223732097 0.01572122357769639 -0.10881683993852447 -0
-		 -0.015815128087250968 0.99987493304091835 7.9230510901216678e-08 0 0.10880323179285926 0.0017208735115019271 0.99406181666221405 -0
+	setAttr ".pm[44]" -type "matrix" 0.99393749223732097 0.01572122357769639 -0.10881683993852447 0
+		 -0.015815128087250968 0.99987493304091835 7.9230510901216678e-08 0 0.10880323179285926 0.0017208735115019271 0.99406181666221405 0
 		 5.712951652888254 -8.4121796299529645 -0.54306078087373821 1;
-	setAttr ".pm[45]" -type "matrix" 0.92726759844955686 -0.066147350556177917 -0.36850960486802542 -0
-		 0.071154982888984059 0.99746527178146249 6.8115035594534735e-08 -0 0.36757552866814014 -0.026221357789677185 0.92962394069860299 -0
+	setAttr ".pm[45]" -type "matrix" 0.92726759844955686 -0.066147350556177917 -0.36850960486802542 0
+		 0.071154982888984059 0.99746527178146249 6.8115035594534735e-08 0 0.36757552866814014 -0.026221357789677185 0.92962394069860299 0
 		 4.2345477327744705 -8.7795124851556352 -1.7429961543207768 1;
-	setAttr ".pm[46]" -type "matrix" 0.96795898414355586 -0.06905006822193388 -0.24142802880842468 -0
-		 0.071154939340639323 0.99746527488801673 7.2572074082816066e-08 -0 0.24081607010996686 -0.017178866991785818 0.97041872761487047 -0
+	setAttr ".pm[46]" -type "matrix" 0.96795898414355586 -0.06905006822193388 -0.24142802880842468 0
+		 0.071154939340639323 0.99746527488801673 7.2572074082816066e-08 0 0.24081607010996686 -0.017178866991785818 0.97041872761487047 0
 		 4.6120319507727174 -8.7928359460410661 -1.0564537056368979 1;
-	setAttr ".pm[47]" -type "matrix" 0.96795898414355619 -0.069050068221933922 -0.24142802880842473 -0
-		 0.07115493934063935 0.99746527488801706 7.2572074082816119e-08 -0 0.24081607010996692 -0.017178866991785825 0.9704187276148708 -0
+	setAttr ".pm[47]" -type "matrix" 0.96795898414355619 -0.069050068221933922 -0.24142802880842473 0
+		 0.07115493934063935 0.99746527488801706 7.2572074082816119e-08 0 0.24081607010996692 -0.017178866991785825 0.9704187276148708 0
 		 4.7390208651791355 -8.7928359460410714 -1.0564537056368983 1;
-	setAttr ".pm[48]" -type "matrix" 1.7213629366938887e-08 -1.0388232426978663e-08 0.9999999999999919 -0
-		 -7.9818854777296481e-08 0.99999999999999845 1.0388236090857031e-08 0 -1.0000000000000016 -7.9818855356979519e-08 1.7213629344646035e-08 -0
+	setAttr ".pm[48]" -type "matrix" 1.7213629366938887e-08 -1.0388232426978663e-08 0.9999999999999919 0
+		 -7.9818854777296481e-08 0.99999999999999845 1.0388236090857031e-08 0 -1.0000000000000016 -7.9818855356979519e-08 1.7213629344646035e-08 0
 		 0.26945385755268364 -8.4952198211474812 4.722081135894804 1;
-	setAttr ".pm[49]" -type "matrix" 0.69784304574489053 0.39393320724632602 0.59819036412675852 -0
-		 0.10463802531085756 0.77013733564208431 -0.62923713169929263 0 -0.70856613464414986 0.50170221494302569 0.49621459103569748 -0
+	setAttr ".pm[49]" -type "matrix" 0.69784304574489053 0.39393320724632602 0.59819036412675852 0
+		 0.10463802531085756 0.77013733564208431 -0.62923713169929263 0 -0.70856613464414986 0.50170221494302569 0.49621459103569748 0
 		 2.8054456873327283 -4.8786202645341019 7.9740184444902722 1;
-	setAttr ".pm[50]" -type "matrix" 0.62377523936617896 0.75261699806605342 0.21088410318395689 -0
-		 -0.023103193338902359 0.28744577227516038 -0.95751823505281697 0 -0.78126224355925411 0.59240407005959683 0.1966894114221924 -0
+	setAttr ".pm[50]" -type "matrix" 0.62377523936617896 0.75261699806605342 0.21088410318395689 0
+		 -0.023103193338902359 0.28744577227516038 -0.95751823505281697 0 -0.78126224355925411 0.59240407005959683 0.1966894114221924 0
 		 3.8189443530498495 0.93008708784027572 9.016712393422269 1;
 	setAttr ".pm[51]" -type "matrix" -0.97970104446381445 0.11075927900317768 -0.16708753870713383 0
-		 -0.16726567156061989 0.0077478482642248311 0.98588141577202193 0 0.11049008369028705 0.99381706212057708 0.010935650147228068 -0
+		 -0.16726567156061989 0.0077478482642248311 0.98588141577202193 0 0.11049008369028705 0.99381706212057708 0.010935650147228068 0
 		 -2.1790751662416965 0.28284855382012641 -9.1683469738994958 1;
 	setAttr ".pm[52]" -type "matrix" -0.9797010444638149 0.11075867952799225 -0.16708793608674005 0
-		 -0.16726567156061786 0.0077513853965447323 0.98588138796804892 0 0.11049008369028707 0.99381710134896262 0.010932084543380145 -0
+		 -0.16726567156061786 0.0077513853965447323 0.98588138796804892 0 0.11049008369028707 0.99381710134896262 0.010932084543380145 0
 		 -3.0416071697585858 0.28281616464599857 -9.1683528866836941 1;
 	setAttr ".pm[53]" -type "matrix" -0.98377466882355336 0.06536105079697925 -0.16707882576742841 0
-		 -0.16743649516175951 5.6388295303425032e-06 0.98588286325310892 0 0.064439282033974629 0.99786168029788536 0.010938277927881906 -0
+		 -0.16743649516175951 5.6388295303425032e-06 0.98588286325310892 0 0.064439282033974629 0.99786168029788536 0.010938277927881906 0
 		 0.27358569716570413 0.22172623716843062 -9.1683336397501058 1;
 	setAttr ".pm[54]" -type "matrix" -0.98377466882355336 0.065361050796979264 -0.16707882576742838 0
-		 -0.16743649516175949 5.6388295303425032e-06 0.9858828632531087 0 0.064439282033974629 0.99786168029788558 0.010938277927881903 -0
+		 -0.16743649516175949 5.6388295303425032e-06 0.9858828632531087 0 0.064439282033974629 0.99786168029788558 0.010938277927881903 0
 		 0.27358569716570452 0.22172623716843068 -9.1683336397501058 1;
 	setAttr ".pm[55]" -type "matrix" -0.98377466882355336 0.06536105079697925 -0.16707882576742841 0
-		 -0.16743649516175951 5.6388295303425032e-06 0.98588286325310892 0 0.064439282033974629 0.99786168029788536 0.010938277927881906 -0
+		 -0.16743649516175951 5.6388295303425032e-06 0.98588286325310892 0 0.064439282033974629 0.99786168029788536 0.010938277927881906 0
 		 -0.52735052491071277 0.22172623330515168 -9.1683336397501076 1;
-	setAttr ".pm[56]" -type "matrix" 1.9350840374521299e-15 0.067834210129050748 -0.99769660715879394 -0
-		 0.9949731228386115 0.099911655755329953 0.0067930753720319018 0 0.10014232286491864 -0.99268130887027239 -0.067493215887391877 -0
+	setAttr ".pm[56]" -type "matrix" 1.9350840374521299e-15 0.067834210129050748 -0.99769660715879394 0
+		 0.9949731228386115 0.099911655755329953 0.0067930753720319018 0 0.10014232286491864 -0.99268130887027239 -0.067493215887391877 0
 		 -5.9000648077318347 -0.58949822544240149 -0.040080467557417634 1;
-	setAttr ".pm[57]" -type "matrix" 0.043902439390840098 4.516196021791756e-16 0.99903582308920913 -0
-		 -0.99903582308920857 -1.6160721897634375e-16 0.043902439390840257 0 5.1248194483923729e-16 -1.0000000000000002 2.9697624970054251e-16 -0
+	setAttr ".pm[57]" -type "matrix" 0.043902439390840098 4.516196021791756e-16 0.99903582308920913 0
+		 -0.99903582308920857 -1.6160721897634375e-16 0.043902439390840257 0 5.1248194483923729e-16 -1.0000000000000002 2.9697624970054251e-16 0
 		 5.638252348096505 -0.034571745151155728 -0.98292846701518555 1;
-	setAttr ".pm[58]" -type "matrix" 0.043902439390827989 3.2565625315768137e-08 0.99903582308920869 -0
-		 -0.99903582308893313 -7.4105736034458253e-07 0.043902439390840237 0 7.4177256067102016e-07 -0.99999999999972589 2.9697624302080487e-16 -0
+	setAttr ".pm[58]" -type "matrix" 0.043902439390827989 3.2565625315768137e-08 0.99903582308920869 0
+		 -0.99903582308893313 -7.4105736034458253e-07 0.043902439390840237 0 7.4177256067102016e-07 -0.99999999999972589 2.9697624302080487e-16 0
 		 5.2765443922389066 -0.03456783115532186 -0.98292846701518499 1;
-	setAttr ".pm[59]" -type "matrix" 0.043892216487954029 -0.0009473733376882226 0.99903582308920802 -0
-		 -0.99880319259439199 0.021558253147729182 0.043902439390840209 0 -0.021579059178345187 -0.99976714499176378 2.9696297504377971e-16 -0
+	setAttr ".pm[59]" -type "matrix" 0.043892216487954029 -0.0009473733376882226 0.99903582308920802 0
+		 -0.99880319259439199 0.021558253147729182 0.043902439390840209 0 -0.021579059178345187 -0.99976714499176378 2.9696297504377971e-16 0
 		 3.3629779141191767 -0.10716518022773577 -0.98292846701518399 1;
-	setAttr ".pm[60]" -type "matrix" 0.043892217004679303 -0.00094734939728173236 0.99903582308920547 -0
-		 -0.99880320435289704 0.021557708364249389 0.043902439390840098 0 -0.021578513869090793 -0.99976715676161754 2.9696297504377962e-16 -0
+	setAttr ".pm[60]" -type "matrix" 0.043892217004679303 -0.00094734939728173236 0.99903582308920547 0
+		 -0.99880320435289704 0.021557708364249389 0.043902439390840098 0 -0.021578513869090793 -0.99976715676161754 2.9696297504377962e-16 0
 		 0.7592329888977456 -0.10716476611455393 -0.98292846701518821 1;
-	setAttr ".pm[61]" -type "matrix" -2.094047450815549e-08 8.6815349045532132e-16 0.99999999999999267 -0
-		 -0.72147850153365423 -0.69243683598199535 -1.5108101720205077e-08 0 0.69243683598200023 -0.72147850153365456 1.4499956409232378e-08 -0
+	setAttr ".pm[61]" -type "matrix" -2.094047450815549e-08 8.6815349045532132e-16 0.99999999999999267 0
+		 -0.72147850153365423 -0.69243683598199535 -1.5108101720205077e-08 0 0.69243683598200023 -0.72147850153365456 1.4499956409232378e-08 0
 		 0.64275934405936341 0.49109370378437944 -0.94855475645221965 1;
 	setAttr ".pm[62]" -type "matrix" -1.4499956538743009e-08 -1.5108101568406152e-08 0.99999999999998712 0
-		 -2.5009795920057845e-15 -0.99999999999999978 -1.5108101720204991e-08 0 1.0000000000000124 7.8013390799450732e-16 1.4499956409232297e-08 -0
+		 -2.5009795920057845e-15 -0.99999999999999978 -1.5108101720204991e-08 0 1.0000000000000124 7.8013390799450732e-16 1.4499956409232297e-08 0
 		 -0.42689608152188457 0.26442463638971947 -0.94855475645221399 1;
 	setAttr ".pm[63]" -type "matrix" -1.4499956538743246e-08 -1.5108101568406159e-08 0.99999999999997158 0
-		 -2.5009795920058247e-15 -1 -1.5108101720204756e-08 0 1.0000000000000286 7.8013390799450762e-16 1.4499956409232072e-08 -0
+		 -2.5009795920058247e-15 -1 -1.5108101720204756e-08 0 1.0000000000000286 7.8013390799450762e-16 1.4499956409232072e-08 0
 		 -1.1567182677461021 0.26442463638971997 -0.94855475645219967 1;
-	setAttr ".pm[64]" -type "matrix" 0.043892217004679303 -0.00094734939728173485 0.99903582308920547 -0
-		 -0.99880320435289704 0.021557708364249445 0.043902439390840098 0 -0.021578513869090845 -0.99976715676161754 2.9696297504377962e-16 -0
+	setAttr ".pm[64]" -type "matrix" 0.043892217004679303 -0.00094734939728173485 0.99903582308920547 0
+		 -0.99880320435289704 0.021557708364249445 0.043902439390840098 0 -0.021578513869090845 -0.99976715676161754 2.9696297504377962e-16 0
 		 2.0611059175131863 -0.10716477024040805 -0.9829284670151881 1;
-	setAttr ".pm[65]" -type "matrix" 0.043892217004679303 -0.00094734939728173485 0.99903582308920547 -0
-		 -0.99880320435289704 0.021557708364249445 0.043902439390840098 0 -0.021578513869090845 -0.99976715676161754 2.9696297504377962e-16 -0
+	setAttr ".pm[65]" -type "matrix" 0.043892217004679303 -0.00094734939728173485 0.99903582308920547 0
+		 -0.99880320435289704 0.021557708364249445 0.043902439390840098 0 -0.021578513869090845 -0.99976715676161754 2.9696297504377962e-16 0
 		 0.75923386787380387 -0.10716477436626207 -0.98292846701518821 1;
-	setAttr ".pm[66]" -type "matrix" 0.043902439390827983 3.2565625315806267e-08 0.99903582308920857 -0
-		 -0.99903582308893302 -7.4105736034545021e-07 0.04390243939084023 0 7.4177256067188752e-07 -0.99999999999972744 2.9697624302080521e-16 -0
+	setAttr ".pm[66]" -type "matrix" 0.043902439390827983 3.2565625315806267e-08 0.99903582308920857 0
+		 -0.99903582308893302 -7.4105736034545021e-07 0.04390243939084023 0 7.4177256067188752e-07 -0.99999999999972744 2.9697624302080521e-16 0
 		 5.2765443922389039 -0.034567831155321908 -0.9829284670151851 1;
-	setAttr ".pm[67]" -type "matrix" 0.043902439390827976 3.2565625316110954e-08 0.99903582308920846 -0
-		 -0.99903582308893291 -7.410573603523836e-07 0.043902439390840223 0 7.4177256067882621e-07 -0.99999999999972888 2.9697624963825046e-16 -0
+	setAttr ".pm[67]" -type "matrix" 0.043902439390827976 3.2565625316110954e-08 0.99903582308920846 0
+		 -0.99903582308893291 -7.410573603523836e-07 0.043902439390840223 0 7.4177256067882621e-07 -0.99999999999972888 2.9697624963825046e-16 0
 		 5.2765443922389039 -0.034567831155321915 -0.98292846701518499 1;
-	setAttr ".pm[68]" -type "matrix" 0.043902439390827983 3.2565625315806267e-08 0.99903582308920857 -0
-		 -0.99903582308893302 -7.4105736034545021e-07 0.04390243939084023 0 7.4177256067188752e-07 -0.99999999999972744 2.9697624302080521e-16 -0
+	setAttr ".pm[68]" -type "matrix" 0.043902439390827983 3.2565625315806267e-08 0.99903582308920857 0
+		 -0.99903582308893302 -7.4105736034545021e-07 0.04390243939084023 0 7.4177256067188752e-07 -0.99999999999972744 2.9697624302080521e-16 0
 		 4.3205258847582835 -0.034567831155322047 -0.98292846701518488 1;
-	setAttr ".pm[69]" -type "matrix" 0.043902439390840584 -1.0296288294026307e-15 0.99903582308920924 -0
-		 0.99903582308920869 5.9394850712334898e-16 -0.043902439390840403 0 -8.5046810797015798e-16 1.0000000000000002 9.5419162941731118e-16 -0
+	setAttr ".pm[69]" -type "matrix" 0.043902439390840584 -1.0296288294026307e-15 0.99903582308920924 0
+		 0.99903582308920869 5.9394850712334898e-16 -0.043902439390840403 0 -8.5046810797015798e-16 1.0000000000000002 9.5419162941731118e-16 0
 		 -5.6382533019739274 0.034571699999996826 0.98292879110545206 1;
 	setAttr ".pm[70]" -type "matrix" -0.043902804277281895 -3.6038536097117466e-06 0.99903580704777717 0
-		 -0.99903580705427619 1.5837183745635337e-07 -0.043902804276996089 0 1.435255687923934e-13 -0.99999999999349476 -3.6073317673672416e-06 -0
+		 -0.99903580705427619 1.5837183745635337e-07 -0.043902804276996089 0 1.435255687923934e-13 -0.99999999999349476 -3.6073317673672416e-06 0
 		 5.2765441872010053 -0.034575245756224511 0.98293059358513624 1;
-	setAttr ".pm[71]" -type "matrix" -0.043892659151327285 0.00094377381955912745 0.99903580704777617 -0
-		 -0.99880317529578477 0.021558311521787586 -0.043902804276996055 0 -0.021578959467038011 -0.99976714713742798 -3.607331767367248e-06 -0
+	setAttr ".pm[71]" -type "matrix" -0.043892659151327285 0.00094377381955912745 0.99903580704777617 0
+		 -0.99880317529578477 0.021558311521787586 -0.043902804276996055 0 -0.021578959467038011 -0.99976714713742798 -3.607331767367248e-06 0
 		 3.3629776393086837 -0.10716975870877657 0.98293059358513568 1;
-	setAttr ".pm[72]" -type "matrix" 0.043892247489459892 -0.00094401316724818823 0.99903582490792531 -0
-		 0.99880320301325054 -0.02155785497410544 -0.043902397877391405 0 0.021578513868970608 0.99976715675604377 -3.3393307312466333e-06 -0
+	setAttr ".pm[72]" -type "matrix" 0.043892247489459892 -0.00094401316724818823 0.99903582490792531 0
+		 0.99880320301325054 -0.02155785497410544 -0.043902397877391405 0 0.021578513868970608 0.99976715675604377 -3.3393307312466333e-06 0
 		 -0.75923310884068262 0.1071691809740412 0.98293002943869956 1;
-	setAttr ".pm[73]" -type "matrix" -2.0928826978975133e-08 -1.1823149786123595e-11 0.99999999999999289 -0
-		 0.72147850153314552 0.69243683598252337 1.5107885866887984e-08 -0 -0.69243683598252792 0.7214785015331483 -1.4483360714275555e-08 -0
+	setAttr ".pm[73]" -type "matrix" -2.0928826978975133e-08 -1.1823149786123595e-11 0.99999999999999289 0
+		 0.72147850153314552 0.69243683598252337 1.5107885866887984e-08 0 -0.69243683598252792 0.7214785015331483 -1.4483360714275555e-08 0
 		 -0.64275905855229232 -0.49109340654208689 0.94855481993281943 1;
 	setAttr ".pm[74]" -type "matrix" -1.4483360585745174e-08 -1.5107885512077267e-08 -0.99999999999998712 0
 		 -7.3069005201082994e-13 1.0000000000000002 -1.5107885866887904e-08 0 -1.0000000000000127 -7.3202878293603043e-13 1.4483360714275474e-08 0
 		 0.4268959862619387 -0.26442500700873028 -0.94855481992410651 1;
-	setAttr ".pm[75]" -type "matrix" -1.4483360585745364e-08 -1.5107885512077261e-08 0.9999999999999748 -0
+	setAttr ".pm[75]" -type "matrix" -1.4483360585745364e-08 -1.5107885512077261e-08 0.9999999999999748 0
 		 -7.3069005201083943e-13 0.99999999999999967 1.5107885866887716e-08 0 -1.0000000000000258 -7.3202878293602993e-13 -1.4483360714275295e-08 0
 		 1.156719986261951 -0.26442500700855648 0.94855481992005453 1;
-	setAttr ".pm[76]" -type "matrix" -0.043892217004679525 0.00094734939728213991 0.99903582308920635 -0
-		 -0.99880320435289605 0.021557708364249153 -0.04390243939084007 0 -0.021578513869090585 -0.99976715676161787 -1.3303160656397137e-16 -0
+	setAttr ".pm[76]" -type "matrix" -0.043892217004679525 0.00094734939728213991 0.99903582308920635 0
+		 -0.99880320435289605 0.021557708364249153 -0.04390243939084007 0 -0.021578513869090585 -0.99976715676161787 -1.3303160656397137e-16 0
 		 2.0611057102812156 -0.10716477415688216 0.98292848968434265 1;
-	setAttr ".pm[77]" -type "matrix" -0.043892217004679525 0.00094734939728213991 0.99903582308920635 -0
-		 -0.99880320435289605 0.021557708364249153 -0.04390243939084007 0 -0.021578513869090585 -0.99976715676161787 -1.3303160656397137e-16 -0
+	setAttr ".pm[77]" -type "matrix" -0.043892217004679525 0.00094734939728213991 0.99903582308920635 0
+		 -0.99880320435289605 0.021557708364249153 -0.04390243939084007 0 -0.021578513869090585 -0.99976715676161787 -1.3303160656397137e-16 0
 		 0.75923345340986381 -0.10716478219921091 0.98292851235349621 1;
 	setAttr ".pm[78]" -type "matrix" -0.043902804277281875 -0.70642791838423891 0.7064220692361638 0
-		 -0.99903580705427564 0.031044099138124823 -0.031043842096486505 0 1.4353102040232115e-13 -0.70710385378388163 -0.70710970857709665 -0
+		 -0.99903580705427564 0.031044099138124823 -0.031043842096486505 0 1.4353102040232115e-13 -0.70710385378388163 -0.70710970857709665 0
 		 4.3205256797203848 -0.71948563607212379 0.67058811420321551 1;
-	setAttr ".pm[79]" -type "matrix" -0.043902804277281882 0.99903580705115114 2.4997312998285398e-06 -0
-		 -0.99903580705427564 -0.043902804277144367 -1.0985098832691968e-07 0 1.4352556877915861e-13 -2.5021438430837445e-06 0.99999999999687061 -0
+	setAttr ".pm[79]" -type "matrix" -0.043902804277281882 0.99903580705115114 2.4997312998285398e-06 0
+		 -0.99903580705427564 -0.043902804277144367 -1.0985098832691968e-07 0 1.4352556877915861e-13 -2.5021438430837445e-06 0.99999999999687061 0
 		 5.2765441872010035 0.9829306317966815 0.03457415943318095 1;
-	setAttr ".pm[80]" -type "matrix" -0.043902804277281854 0.98673560920793257 0.15628621595536246 -0
-		 -0.99903580705427519 -0.043362269919269322 -0.0068680252516825227 0 1.4352494887015535e-13 -0.15643705145682082 0.98768793094352336 -0
+	setAttr ".pm[80]" -type "matrix" -0.043902804277281854 0.98673560920793257 0.15628621595536246 0
+		 -0.99903580705427519 -0.043362269919269322 -0.0068680252516825227 0 1.4352494887015535e-13 -0.15643705145682082 0.98768793094352336 0
 		 5.2765441872010026 0.96542051260991324 0.18791283419912899 1;
 	setAttr ".gm" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1;
 	setAttr -s 81 ".ma";
@@ -32871,7 +33253,7 @@ createNode dagPose -n "bindPose1";
 		 0 0 0 0.12698418617872864 0 1.5543122344752192e-15 0 0 0 0 0 0 0 0 0 0 0 0 0
 		 0 0 0 0 0 1 0 0 0 1 1.0000000000000009 1.0000000000000002 0.99999999999999933 no;
 	setAttr ".xm[26]" -type "matrix" "xform" 0.99999999999999989 0.99999999999999323
-		 1.0000000000000069 -8.3266726846886741e-16 1.27675647831893e-15 -5.315566646508771e-31 0 0.19343102037443405
+		 1.0000000000000069 -8.3266726846886741e-16 1.27675647831893e-15 -5.3155666465087718e-31 0 0.19343102037443405
 		 0.093436173029964265 0.0011292905748234716 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
 		0.56686604372356475 0.51205693107331884 0.42724416246563257 0.48365588330134895 1.0000000000000002
 		 1.0000000000000036 0.99999999999999667 no;
@@ -33027,9 +33409,8 @@ createNode dagPose -n "bindPose1";
 		 -4.4408920985006262e-16 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 -0.39214994837307077 0.91990130883209309 1.0000000000000036
 		 1.0000000000000004 0.99999999999999645 no;
 	setAttr ".xm[66]" -type "matrix" "xform" 0.9999999999999839 0.99999999999999989 1.0000000000000158 0
-		 -0 0 0 0.72982218622419892 -4.4408920985006262e-16 4.4408920985006262e-16 0
-		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1.0000000000000071 0.999999999999998
-		 0.99999999999999445 no;
+		 0 0 0 0.72982218622419892 -4.4408920985006262e-16 4.4408920985006262e-16 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1.0000000000000071 0.999999999999998 0.99999999999999445 no;
 	setAttr ".xm[67]" -type "matrix" "xform" 0.99999999999999922 0.99999999999999878
 		 1.0000000000000024 0 0 -5.4543625871430947e-07 0 1.3018720550578493 7.1421455664910649e-07
 		 6.5503158452884236e-15 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1 1.0000000000000016
@@ -33080,11 +33461,11 @@ createNode dagPose -n "bindPose1";
 		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1.0000000000000069 0.99999999999999956
 		 -0.99999999999999423 no;
 	setAttr ".xm[79]" -type "matrix" "xform" 0.99999999999999967 0.99999999999999822
-		 1.000000000000002 3.5986105182555303e-06 -4.429944143331164e-07 -4.4570332449414834e-07 0 1.3018724122248084
+		 1.000000000000002 3.5986105182555303e-06 -4.4299441433311635e-07 -4.4570332449414834e-07 0 1.3018724122248084
 		 -5.287343243232101e-07 1.5764932185247105e-06 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
 		0 0 0 1 0.99999999999999933 1.0000000000000013 0.99999999999999911 no;
 	setAttr ".xm[80]" -type "matrix" "xform" 0.99999999999999967 0.99999999999999822
-		 1.000000000000002 3.5986105182555303e-06 -4.429944143331164e-07 -4.4570332449414834e-07 0 2.6037446690959163
+		 1.000000000000002 3.5986105182555303e-06 -4.4299441433311635e-07 -4.4570332449414834e-07 0 2.6037446690959163
 		 -1.1009407069606514e-06 2.1305462317711132e-06 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
 		0 0 0 1 0.99999999999999933 1.0000000000000013 0.99999999999999911 no;
 	setAttr ".xm[81]" -type "matrix" "xform" 1.0000000000000004 0.99999999999999867 1 -0.78539869602966628
@@ -33108,8 +33489,8 @@ createNode dagPose -n "bindPose1";
 	setAttr ".bp" yes;
 createNode ngst2SkinLayerData -n "ngSkinToolsData_skinCluster1";
 	rename -uid "B59A815E-47E6-05FA-8B6B-42A12F11EB6A";
-	setAttr ".ld" -type "ngst2SkinLayerDataStorage" 16 34823 {
-"1vEaZIMTAAAEAAAADAAAAEJhc2Ugd2VpZ2h0cwEAEQEE8D8RCgEsARgAOBERFRwRJP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAA==",
+	setAttr ".ld" -type "ngst2SkinLayerDataStorage" 16 108472 {
+"q8dQZIMTAAAGAAAADAAAAEJhc2Ugd2VpZ2h0cwEAEQEE8D8RCgEsARgAOBERFRwRJP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAA==",
 "/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggABQgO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",
@@ -33142,8 +33523,79 @@ createNode ngst2SkinLayerData -n "ngSkinToolsData_skinCluster1";
 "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",
-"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",
-"AAAAQwAAAA=="};
+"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teh+P7w/Av7NHk7CoT/gksAxQkRK/kgC/kgC/kgC/kgCYkgC8EbA6iMPlO0OP+fdsI4MeYo/zK6oNiWHrj9NeyUw8lPAP31BRbmNMc0/23HPCRYJ1j8x7NRVotPEP8EfTxO/v6A/NL0qd0QkCv5gAf5gAf5gAf5gAWJgAQ==",
+"/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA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Fhw0NwSFFTBYigsB8eMIkj4UhTDJBMa+P8tHbKAX838VIFiG4D0o49jNPn2VNuMJcr4/r27WFVgzgRUgEQF0jJOcFYA51j/ENbmPqfflP4EknSnH0+4/WbP1pRn6mcAJMH54Ef4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAA==",
+"/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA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AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQ==",
+"AP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4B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FUJAABEBWA8wcPswtcw/XB5Q/QACzz940nku5sjEDTAmcAsJMP4QAP4QAP4QAP4QAP4QAP4QABEQ/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEAEQHmEAUYn1MXfiRR661Y/gEA/gEA/gEA/g==",
+"AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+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AP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAA==",
+"/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA7gEABQEAAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BANYBAMBPvVYp5fS5P+vR3K1iON4/teARtLuR4z8bzg/Fas/SP0GEmZNiR7s/Ed11Iv32gz8Amicw8EBSAPAf6AFMPgZSzC0CHDo+N6Rks5zOAD7BKS2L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/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/g==",
+"AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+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AP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAA==",
+"/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA0gEAAAD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQAZAcDa7CpOYt2ZPd2JpU4rfrk9z/DNJZPdrz3TqVJ6pVnGPT2NTgj8m7A9YsbfOQs3cT0AmnsE8D6mQg0ddr3jPn8MFyFXKtg+AFkPo88dmz5lqYpIN6ycPgOHtbWPm1Y+lHVTv2QXRz6ID0bUQMgwPuT5dbg0Fe+CaAA4hikwMS05iDy3ztv3MtsyFTDAuQF7ADjrfT5BWstmT+mcPvCpAewHv7Q+tolYcDmgyz5uISRXu9TmPtmq8EJ/KNo+AHrQALjFJ/pkDQ==",
+"XK89SY2w7JEDFD5Xb5F17qkHPs1ax+YB6fU9h+1+Z+EG4j0hAhi4lMmxFYh+AQCYAUUTg7y2Zj2Ap3R0ItGhPeraYKZRHqQ95oQNgHGhsz2zi61XFnW7olAA/gEA/gEA/gEA/gEAOOWd2dXLR1o+UXVLR1kAkYLYAf4BAJ4BAIDDCVhrAXmAPQEQ7yFLweo9iX4gbb3gDj6CMvLjUTswPg3+iQCeiQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQCqAQA8AWY6PM4XtD+AYvE8e+SpPz57G7hqQM4g8g3JP8EqIm8f6cA/2JtYOiTs5D+Q1TMYomnkP5ltzPUATOw/0Z97FUuQ7Q1AAPBiCAA4cxqk/7t5qD+gMNNrc8q2DSgZAbjIaYCQjonPP40jt/6dA9E/3QbXSgOT6D+ng6LiQPvpPy4Ojm3lO+0/LHzddqyB7Q1AZnAAGVoJARjaWbxPiw65FRhYMkQ6QxvIzz+uQyXZbpHmP1SG9esdhOwNID5YACAAAOkKJIJYDK0NIGAAABLh2HZUoM4/VoRsZXA25D8+ViVo11rtDSBGQAAYq4gED1JPrA0gXAAAqoA8mI/C0D9HT0mFpbrjP+Tt5eUzh2aAABh7fUSUc2ijFUBUHzr+ug8v0D9xRqct9Z/kPy8Q83HrxV5AABGQ/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/g==",
+"AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQ==",
+"AP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAEYBAAAO/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+/lN+ylN+OPGj17RJj3s/lfulhuNhxCJUkFgacS3GVCUgPtD5c1qUbmM+HKASZgfWOqKorhiISpiBSmngIhCw8E/z/TZvYfHQP2h3pdObEZw/NdDQXwo4zz/PH3j6AnqoP7G4VjEVyYs/wNJ6fXxTsj+DJmkvl0SLP3J10znolHI/QeXo5ZknQT/0NRoD93xAPz5rEjhMtuRG4fgnPuJ6dpN+mNsVeBEBmGUEkeDzHQk+aj50zMGzSz5eRJ+5ga0YPqyd8LssddY9xLDddElk/UI4AD4BALiIzpp3hrYlP0XPHk8DAe0+IpYOLqzaET68GVTKSersPUI0f7a3RMo9dhJ+reJuMTUwmHyrcNzvmwU+9dyPT2bWNj5h3MNo+AQhPhOpLY/2cdA/kSwUkKdVsTWAPgEAeHxeswvbf8k9kzWlsu+fkj0knSFvN378Pd9Zf18JASAVaF4BADgQZJ3Hg46VP0v0anihd9sVaHh7BEKwGDisP942nZTBn5w/5eqbetYGsT+prVix1trSFSgRAbjyUZJ13GUzP3lobYmwsTM/8HsJM34OVD+Apf4+abZQP6YJ70tm+iA/2+LKr6c/0WKYADigjdYIOC3RPRFfgLopMZ01eFjZpOJHL17PPcBH4m6458U9+PKnVaTh3BUgEQE4L8XgJ+qPgj/e0SmfCE+IFajYqBea/JP8xz1u0M2qQ2bVPaHprCnyYg==",
+"BT64iW8L4xoEPrQB+8d/r+k9qgniIEaa1j22R02r7/qsQmAAPgEAeC0CC+lVxPw9GHAtQxKfEj6OdoyHUt/WPVnu+px/1uWCQAA4hDgg8UKgGz4UmVoct8noQjAAOHQZuCkohsc9O4+xVJLfk0IgADjYX9lqJMfJPZuZ/fpfO5lCIAA4Dw49cEaJ3z0X7R5dRBbDQiAAEQHwcRsTRLi2TOM/OXh3C1mU5z8Ae+scghTOP4pOug0009A/Vki6kGMrzT9LzOXLMq3nP4cfXvmex+Q/IrlMNRQNtz+Dp7cjiu6zP1qa0H9DeYc/RKMclUVfZz/I7wWUnitiPxyR9rjs3Tw/khpIQVOhSD8AABF6NgEAmM6O7xAyA+c/2wAXHh+e0j+hZQy0J03pP5Yv+WQWTbs/SOCr8zP3kzXYPgEAmDy8EYZV5OY/cNr53uyw5j84OmxoSAzVP+oASXG+TL4/DknB/9YKnmJAAJitp7oEBZvoP0p1JZVtO9Q/kDGWOfxG5j/atg7Cnle8P4YCb5y6EpdiQACY2RoYL9Qw0T+7DKHtfyjlPzZXiZNqgLc/RL0NWFc6dj/NzY2TCAk2QkAAuHe7hwWK0dA/ubNTwxta5j8EUUNhY9e1PxsL24mgQlk/ttctUIbnQj9cGSRRBjAMFUDwPhubpDQtOOQ/6PxoHGFh4z/AVaPUztHRPxLr4iS+teU/Qrpwin1euT+JWMSJP3+PPx+ckShIeW8/Ajnk91TZUhVIEQHwWIAS99enA1k/LDrodJupXz+hNxlrze93P8YcrPr36yQ/JplfNTIUIj8tJp54l0ZGP/cD+QIeR0A/mHhLCi8lBj94bGb6DfUDPyYROcHPY7A+YccSJka1wT4AEWGaAQC4bWjVW6D+Vj9mlRhrQQfvPp2qi5yeCUA/JPv2GtXm3j6DjGGHY87APiTS62cmbG5CUAS4LDI4kARUUT7BG1+GyNvIPu8nSURr+/o+TjxLDtz8xz62UjNWh4WyPnG3GeCEc4FCQAC4xF6KjI/3Wj7PqK0N0HW8Ptb57tkfYrw+xs/PkIVjwD7CjUBp+wajPvkuldQ00HtCQADYwOYcT1ZNmT6dXm50BYrRPmKOGZadrdU+Wy4Hrxd5zD69lK7tEfyyPgKQtsrRaY8+IgKTvWzWz3Wg2CzOyyWxMkA+LWyi5ScZ5D6nOLUG4zEBP2nuNUh44ds+zrvnBd7ttj4qIGtwYceTPl8Za5UTxBoViNgjoAYA9Fc3PzeAyWeJQQY/M/HH10vPJj9i8EJCGMXyPmHChCBVrnQ++IhlDiKQUz5Ct0PPiHboFYARAfBp9crDSh2hvT+kjyDpJafAP7Fzpzzq1tQ/5CFGk7tkhw==",
+"P+20TbWLaIQ/5R+Etf9FqT9ZjxPMK2akP6JCGuurYm4//KZCsMFCaj/UHMrJ4U9QPx48f9Fd9FA/jVe32pjQHj9kU/jkF1AVPwAAEXJWAQC408yIqv9yuT8tVVOwf2SLPwxEMI+gmKQ/bh1/K9LabD9Icsg3I9FUP4WtgYEDoS1C2AK4ptPQRRF7pz+Ht/71OUmFP8aJFLMhHps/7I6AWQojZj80NkTxqzFRP5FvKmWCNiVCQAC4dxVT9DGCjT/xwH0QLpB6P9dTmF77vok/BmAglo8uXz9OZTKkHgVGP1kCN/1yKSZCQACYSQDpai1Idj/FdB9oyhN/P9/IrGQ99FY/jQtzb4DNND/Izj0m0wTxNcARAZhNQhVv86N+P06qtvITf4s/rASeSD/mYT9AUYfyu6soP/eOAQSrtw1CcADYBrFTY/GRjz/c/8TuGiCrP6C07bmdlYQ/Qdr2jc4slz96oQSRYaFjP96AoiXS7jw/uEaoCyIyFkJIAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAD4BADi365mtJDfoP9PPgmXnAWj+MAL+MAL+MAL+MAL+MAL+MAL+MAL+MAKCMAL+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQAU8OEaHfMVRgyj/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/g==",
+"AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQAFAQAA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA7gEACQHAzZhIq0uwzz1aNhA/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AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQA+AQAYtiYosPswSf7IDv7IDv7IDv7IDu7IDhLIDv4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAA==",
+"/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/g==",
+"AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQC+AQDwPt3/m0ojkjw+eXo9tWysAj5M5hBziv+vPdN5XrvAXbE9EkTGQfRtaz3VMY2r8D5dPVk6HEy9j0U9EMxpryD2A4KIfTiS1wmJ5QShO25j3uM2b0oiiHu4aXU1OiG4lD2M+lOrZhi0PQ2p0D1XFc09cWHkQ22b4z1bC84NaFAAPisWFHiDIRv+WHb+WHb+WHb+WHb+WHb+WHb+WHb+WHb+WHbuWHYSWHYAEP6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd/6Zd+qZdzj0lRZ891GXP19xAbvcm29CTJrYvE/KRy2myT+waS4kGWjCP1fL0xUuL+s/jRFZlIma7j85cPH3bQLvP3yvKjaxvO8/npVTQQ6E7w1IAPBaCAAgAABuTC/VHVh7DSBAAAD038BDUfvJP/jVMAZjIukNGGZAABEBWPOFJ4Vi5Yc/J+nrCqqYwz897mZ1HmHmgkAAGCAYKYydaaENKEAAAEyjZD2KRsk/z6f171kK6A0YRoAAGAmlHVqixJkNIGAAAJp2zaomf84/a8LJGYCF7T8Ig7C/cdXvDSAZQBjZk/do/6GIDRh8AABgBYF69obOP98tlzkebu8/o8keSDPI7z/GQxd0V/g+QAAZARhI1ZarTAygFUh0wP2kFQ==",
+"Y5/PP8n2nm5w6Oo/BBlHS+eZ7j+wBrpdnlM+SAARkP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BALoBAAAA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/g==",
+"AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQDmAQAAEf47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eP47eKo7ePBACQdfmqpGyD+n5ydEtiOcP1rHMyzvvaA/1VFf6kW70D9qpRkhi27JP7TpMgMaNKU/gCuHUsL4ej+L3nXkyMOAPwD+bBLabBI4xbZdnt0cYT/lQSUamdYs/ogA4ogAvgEAGCPCCVOtH29CsAB4/yFhHg5D1T+2STyuuLW2P7IL1aPRKqk/TIq2pM09z0IwALj4p5zJe7F6PwwdnghdtW4/j12/asUyjD9nO/ljkwiXP+0UNc8MjVo/TOQWJQ71DUJAAP4BABEBOCWpIg==",
+"HpKfsD+xzPQJ2v3O/mgAYmgA/gEA/gEA/gEA/gEA/gEA/gEA/gEAXgEAGJfDcrFqwDX+OAL+OAKiOAIYzjfMRz/aNP6wABWw8FiqYU7hTKCcP2eD8kmGDrw/iPweIAGL0z/DACDjCwx0P26KXr0/nXk/PhV7PyFyoT/ERO6vKOCLP5hvORqEFFY/EMrbYA34WT+hguye46r9Pl4oYO5X5xc/ALoxA8CXWjuF23apP2oteHb/GUM/71/P/b/Qkz+YOdDMCPUzP0GR1mrBqRU/yVtCEYeOwz4AOmAAuFbrFcjTt5s+wbbkPomoGj+Jfu3N1f5MPy3SKWj+/Bo/jbsymIyYBT+6OFAGjlXUQkAAuPfbnbJ3aJc+gbnYMz6WAT+embnjsacAP9/bzjRuwAk/Solpzsk/8D5N3WMJDe3IQkAA2DGVX3dnwNU+WbPP/m9CFz+pGHA5pzwXP+KXuw6kNBY/mo9VPCPR/T5ZqYttHOnXPm5lHzZtMhgVSNgsWac9vQWAPnsJqN5rDS0/BP9TR1Z2RT/A9A0cI1UnP28wfqsMkQI/fnSOP5tg3j76oWp9jotkFUDYXESLHOTVeD9ptM5YVWRRPwquPOswSm4/mIVxZOtwQD+SLzbqyMLBPpiHaMRv9Zs+vqYGhIJrMRVAEQHwadmrLjVs390/z0iPmWQB4D/JMDFwUxLPPypywkV+ts0/rLF2v3aJyT/Rqcl5GsXiPzQ4xsn85uI/37x+EZ2mtz+QydfX0XezP47C2BdQcZo/HMfvnstvmj/LfOOA4cNpPymBGceK1GA/AAARclYBALgN+1vOpwzkPyR0nd+SitE/n6N5o4+l5T+cSEy58o22P0FvsepeZ6E/Scig7rK2eUIQA7jSHWa+CxLlPwgqdYPaudE/40oduvp25D8e7umbGJ21P+P3ZVD7PKE/ZYhGxhBndkJAALgHI1HQJXDlP2MGOoSQL9E/B4ryKFWV5D8HQsb6sma1P1u2t4iNr5w/SLbHyfqBe0JAAJjveN/RWdbRPylZP5AcIuM/+ajJWpcTtD/gO2dpkbWQP6PZQk1DNkhCOACY+MG3+D1h0j+NN1cZn6XhPxF6mRbJgro/30zKNJykgT+kPYxEonVjQjgA2GJgE4YsYeM/MTLbQTv53z/4RCXj4PTRP/bJu6hwheM/B4pKpXWZtT83RO8j2baNP1Z7H3IjVWdCSAD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQA+AQA4KuGc1ADE4D7xCBXjbbPq/jAC/jAC/jAC/jAC/jAC/jAC/jAC/jACgjAC/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEAGPV+0x+qRQ==",
+"Xv5oBf5oBf5oBf5oBf5oBf5oBf5oBf5oBf5oBf5oBf5oBf5oBf5oBf5oBf5oBf5oBf5oBf5oBf5oBf5oBf5oBYJoBf4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4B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/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/g==",
+"AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQ==",
+"AP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAN4BAPA+ZU6axri81D6Ff9dswvDsPiyomYBmlsE9HAYU4zNqtT5RSbrjSltxPsFAzrjkknA+1OBkeGgFWz6zmXutI2AYQlCAPgEAONmhCh6h2ZI8kFVe1DyqQSK4f1jasjUAjw2cPkDRpnhj1bY+yqg70LxlwhVQOHDPGvg5kyA+IPz6Q+47Ef7wff7wff7wff7wff7wff7wff7wff7wff7wfe7wfRLwfQASPtkC/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA7gEADQE4rlQJTy9spz8W56GjvzeMQmQcuBRItFfeI9A/HKopKuHlyj9FZtJX+ZfnP4+pZDw20uY/RPupI0yk7j/Ixri2EOjuDUAA8HoIACAAAJVVJ9KhSK0NKGAAAG9JJh+nKdE/bKRMwzT55T/VjBYUlwDuDSA+UAAgAAAeXe7BYnixDSBcAACwVQxlmk/QPyoxIw+saeY/eGgTRL5xZkAAGLVlJ8S4hLUVQFRTzMDYEtDUPyO8ZveWQug//epMTLUhRkAAmAj5OPDHz7k/ca/A+aaOOj8cvfTJ+mHQP0+XyN//reo/D4ovZDPD7w1YGbiYOUGHML12vT+2BbU4Spx6P+HCctSGNdI/nHiW/txQ7D9rW4EJWPzuQjgAPmMbmEXp5F1uRrY/SsiwUk2K7T5S96w6nPHKPwZKD4dOaeo/EQliIZvH7g04GYAJSBEQ/gEA/gEA/gEA/gEA/gEA/g==",
+"AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQDuAQANAQAA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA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AP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAA==",
+"/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA8D5nerNlLgyvP7/LVeFsjdI/mZ1UksyE5z/6kCGDn5vmP8oRZsg62tg/QRBou5vrwz+8CoZoooCpP82xYHGwyGhCUIA+AQA4DpoqF6kS6T2sNjcLrn2MIrh/uHBKtHO03rI/DbxOxvcR0D/6YSTBYL3lPyurtgE90uY/i5BaDxx3zz9lWMcxp1WxgmgA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEAfgEAABX+YQL+YQL+YQL+YQL+YQL+YQL+YQL+YQL+YQ==",
+"An5hAv4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAM4BAAAA/gEAtgEA8EDpESXXY7TaP3wYVuCkC+I/Pv10pyuNyj+Hzft15XLLP6EY9tv5vc8/41QC8Zwu2j/UyAIMOnmqP9MPMcVVBMY/ANqvAJjmTVzdkL/jP93zb8jbVcc/utxHcowe4T+3DWtvOaDIPx4hUiIspXZiYACYMcMQ9ad04z8w5G4Qz3nFP8iQ5mvA6t0/KP6jbMCByj/0EjtwLLiZYkAAmHAfC/8VL+Q/1XY6hTSOyT88t2iDQ/jiP5hDslp8ftE/by9JcQHirGJAAMD25NIblH/kP/fmsBy3rM0/EISkSBZj4T/a0XCUTsjQP7/32AzMj7I/wrlflE708j4AOigBuEZn8edOTeg/qlbmbk3HzD+qa4rzZUPgP3a8mdfCRcc/g0uXmsD+qj+mEMKevEcyQogAuD8YRznLEOc/PgcG9nU/zT9JZi5JcRfUP6bsUbJq4mY/6YJEhCWraj/gNLHQtOsAQkAA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/g==",
+"AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQ==",
+"AP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAD4BAJjZ5OR9ccXGP7FzpAP4YeM/vAJBvMaQ3j+B2yNLfJbIP28EjnvzNoiCiH845DBklOvVIT4H6qHeDVfGIjiAWD6dJXLRvcw/apgOFpa33T8XFViiLOPLglAA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA3gEAABb+eQL+eQL+eQL+eQL+eQL+eQL+eQL+eQL+eQLeeQL+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQAdATh/ZBPsjwjQPzi4LDhLZ7QibBqY7lA7p78oAT8LlOY2NZbkP5CSv5N8kNw/Ny6Lsxou7j/cDXe4l9PpDTAA8LoIAEYBAFhrDN9FmkvUPxntn9mYX+g/JGM2dMPH71pYAEYBAFQsy1yXUL7XPwGLs8ujyuc/Bifag9gCpkAAWFivki6HPtA/CVIQrKsI5j/Q3xpKR/rtYoAAuNRJ6mNSBKo/KAWW+szgOj/w2WIQuy/VP+qfzcR1WeY/bfMwgrZm7T8eaCyP1f/vOkgAwAAAArARxrAZtT8vS7fj92pvP8a8w1x5Adw/QIkVkmKE6T/yGD/2IB/uPySeKcF0/e9CQACw10ow2vIDwT/dDROKE1dCP7YuCtUZUOQ/OC/ZaAfm7z9PTZeM1eLvP+MsAfy1QoAAMbD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQ==",
+"AP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BANoBAAAA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/g==",
+"AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQCGAQBctABRw5NM1z+Nh0WgkjroP8gcfGbihe8/FvodAPBiCAA0JGLI/v//7z/zUp3y+f8ZMDjZ+LBvDCjmP1sBAoP7188NQP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAHIBAAABap4CBJqZAQEEuT8BJER4DAAAAGNsb3Nlc3RQb2ludFEdOQEhAQQIAgAABQQIAwAABQQIBAAABQQIBQAABQTw0AYAAAAfAAAABwAAACAAAAAIAAAAIQAAAAkAAAAiAAAACgAAACMAAAALAAAAJAAAAAwAAAAlAAAADQAAACYAAAAOAAAAJwAAAA8AAAAoAAAAEAAAACkAAAARAAAAKgAAABIAAAAsAAAAEwAAACsAAAAUAAAALQAAABUAAAAuAAAAFgAAAC8AAAAXAAAAMAAAABgAAAAxAAAAGQAAADIAAAAaAAAAMwAAABsAAAA0AAAAHAAAADUAAAAdAAAANgAAAB4AAAA3AAAAHwAAAAYAAAAgDcwBxAHMAcQBzAAjDcwAJA3MACUNzAAmDcwBxAQOAAnECA8AAAXEAcwBxAQRAAm8BBMACcwEEgAJxAQUAAnEBBUACcQMFgAAAAHEABcNxAgYAAAFxBwZAAAAMwAAAAHMADQNzCg1AAAAHAAAADYAAAXMADcNzAg4AAAFBPBeOQAAAEUAAAA6AAAARgAAADsAAABHAAAAPAAAAEgAAAA9AAAASQAAAD4AAABKAAAAPwAAAEsAAABAAAAATAAAAEEAAABNAAAAQgAAAE8AAABDAAAAUAAAAEQAAABOAAAFXAFkAVwBZAFcAWQBXAFkAEkNZABKDWQASw1kAEwNZAFcAEENTAREAAlkLEIAAABQAAAAQwAAAA=="};
 	setAttr ".imo" -type "string" "{}";
 createNode polyMergeVert -n "polyMergeVert1";
 	rename -uid "7DAA63C8-4DC6-A28D-D6D5-46B01B4FCB7B";
@@ -33151,6 +33603,41 @@ createNode polyMergeVert -n "polyMergeVert1";
 	setAttr ".ix" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1;
 	setAttr ".d" 0.001;
 	setAttr ".am" yes;
+createNode nodeGraphEditorInfo -n "MayaNodeEditorSavedTabsInfo";
+	rename -uid "DCF952C0-4184-2A4E-AB2A-ED9AEDA618CD";
+	setAttr -s 2 ".tgi";
+	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
+	setAttr ".tgi[0].vl" -type "double2" -358.91834411765848 -1154.4362207618622 ;
+	setAttr ".tgi[0].vh" -type "double2" 821.48308132802811 -362.21230647618427 ;
+	setAttr -s 4 ".tgi[0].ni";
+	setAttr ".tgi[0].ni[0].x" -280;
+	setAttr ".tgi[0].ni[0].y" 7.1428570747375488;
+	setAttr ".tgi[0].ni[0].nvs" 18306;
+	setAttr ".tgi[0].ni[1].x" 291.57977294921875;
+	setAttr ".tgi[0].ni[1].y" -330.22073364257812;
+	setAttr ".tgi[0].ni[1].nvs" 18306;
+	setAttr ".tgi[0].ni[2].x" -587.14288330078125;
+	setAttr ".tgi[0].ni[2].y" -20;
+	setAttr ".tgi[0].ni[2].nvs" 18306;
+	setAttr ".tgi[0].ni[3].x" 320.927001953125;
+	setAttr ".tgi[0].ni[3].y" 378.86822509765625;
+	setAttr ".tgi[0].ni[3].nvs" 18306;
+	setAttr ".tgi[1].tn" -type "string" "Untitled_2";
+	setAttr ".tgi[1].vl" -type "double2" -654.4569611254575 -793.26681816593828 ;
+	setAttr ".tgi[1].vh" -type "double2" 1237.895397140356 476.78145537544043 ;
+	setAttr -s 4 ".tgi[1].ni";
+	setAttr ".tgi[1].ni[0].x" 315.31390380859375;
+	setAttr ".tgi[1].ni[0].y" 490.75930786132812;
+	setAttr ".tgi[1].ni[0].nvs" 18306;
+	setAttr ".tgi[1].ni[1].x" -587.14288330078125;
+	setAttr ".tgi[1].ni[1].y" 245.71427917480469;
+	setAttr ".tgi[1].ni[1].nvs" 18306;
+	setAttr ".tgi[1].ni[2].x" -280;
+	setAttr ".tgi[1].ni[2].y" 294.28570556640625;
+	setAttr ".tgi[1].ni[2].nvs" 18306;
+	setAttr ".tgi[1].ni[3].x" 312.53802490234375;
+	setAttr ".tgi[1].ni[3].y" -200.374755859375;
+	setAttr ".tgi[1].ni[3].nvs" 18306;
 select -ne :time1;
 	setAttr ".o" 0;
 select -ne :hardwareRenderingGlobals;
@@ -33203,7 +33690,7 @@ select -ne :hardwareRenderGlobals;
 	setAttr ".btrs" 512;
 select -ne :defaultHideFaceDataSet;
 select -ne :ikSystem;
-	setAttr -s 4 ".sol";
+	setAttr -s 2 ".sol";
 connectAttr "Geo_Layer.di" "Geo.do";
 connectAttr "Controls_Layer.di" "Controls.do";
 connectAttr "TRANSFORM_Ctrl.MasterScale" "TRANSFORM_Ctrl.sx" -l on;
@@ -42275,15 +42762,15 @@ connectAttr "L_Foot_01_RK_Jnt_parentConstraint1.crx" "L_Foot_01_RK_Jnt.rx";
 connectAttr "L_Foot_01_RK_Jnt_parentConstraint1.cry" "L_Foot_01_RK_Jnt.ry";
 connectAttr "L_Foot_01_RK_Jnt_parentConstraint1.crz" "L_Foot_01_RK_Jnt.rz";
 connectAttr "L_Foot_01_RK_Jnt.s" "L_Foot_02_RK_Jnt.is";
-connectAttr "L_Foot_02_RK_Jnt_scaleConstraint2.csx" "L_Foot_02_RK_Jnt.sx";
-connectAttr "L_Foot_02_RK_Jnt_scaleConstraint2.csy" "L_Foot_02_RK_Jnt.sy";
-connectAttr "L_Foot_02_RK_Jnt_scaleConstraint2.csz" "L_Foot_02_RK_Jnt.sz";
-connectAttr "L_Foot_02_RK_Jnt_parentConstraint2.ctx" "L_Foot_02_RK_Jnt.tx";
-connectAttr "L_Foot_02_RK_Jnt_parentConstraint2.cty" "L_Foot_02_RK_Jnt.ty";
-connectAttr "L_Foot_02_RK_Jnt_parentConstraint2.ctz" "L_Foot_02_RK_Jnt.tz";
-connectAttr "L_Foot_02_RK_Jnt_parentConstraint2.crx" "L_Foot_02_RK_Jnt.rx";
-connectAttr "L_Foot_02_RK_Jnt_parentConstraint2.cry" "L_Foot_02_RK_Jnt.ry";
-connectAttr "L_Foot_02_RK_Jnt_parentConstraint2.crz" "L_Foot_02_RK_Jnt.rz";
+connectAttr "L_Foot_02_RK_Jnt_scaleConstraint1.csx" "L_Foot_02_RK_Jnt.sx";
+connectAttr "L_Foot_02_RK_Jnt_scaleConstraint1.csy" "L_Foot_02_RK_Jnt.sy";
+connectAttr "L_Foot_02_RK_Jnt_scaleConstraint1.csz" "L_Foot_02_RK_Jnt.sz";
+connectAttr "L_Foot_02_RK_Jnt_parentConstraint1.ctx" "L_Foot_02_RK_Jnt.tx";
+connectAttr "L_Foot_02_RK_Jnt_parentConstraint1.cty" "L_Foot_02_RK_Jnt.ty";
+connectAttr "L_Foot_02_RK_Jnt_parentConstraint1.ctz" "L_Foot_02_RK_Jnt.tz";
+connectAttr "L_Foot_02_RK_Jnt_parentConstraint1.crx" "L_Foot_02_RK_Jnt.rx";
+connectAttr "L_Foot_02_RK_Jnt_parentConstraint1.cry" "L_Foot_02_RK_Jnt.ry";
+connectAttr "L_Foot_02_RK_Jnt_parentConstraint1.crz" "L_Foot_02_RK_Jnt.rz";
 connectAttr "L_Foot_02_RK_Jnt.s" "L_Foot_03_RK_Jnt.is";
 connectAttr "L_Foot_03_RK_Jnt_parentConstraint1.ctx" "L_Foot_03_RK_Jnt.tx";
 connectAttr "L_Foot_03_RK_Jnt_parentConstraint1.cty" "L_Foot_03_RK_Jnt.ty";
@@ -42299,131 +42786,115 @@ connectAttr "L_Foot_03_RK_Jnt.pim" "L_Foot_03_RK_Jnt_parentConstraint1.cpim";
 connectAttr "L_Foot_03_RK_Jnt.rp" "L_Foot_03_RK_Jnt_parentConstraint1.crp";
 connectAttr "L_Foot_03_RK_Jnt.rpt" "L_Foot_03_RK_Jnt_parentConstraint1.crt";
 connectAttr "L_Foot_03_RK_Jnt.jo" "L_Foot_03_RK_Jnt_parentConstraint1.cjo";
-connectAttr "L_Foot_03_FK_Jnt.t" "L_Foot_03_RK_Jnt_parentConstraint1.tg[0].tt";
-connectAttr "L_Foot_03_FK_Jnt.rp" "L_Foot_03_RK_Jnt_parentConstraint1.tg[0].trp"
+connectAttr "L_Foot_03_IK_Jnt.t" "L_Foot_03_RK_Jnt_parentConstraint1.tg[0].tt";
+connectAttr "L_Foot_03_IK_Jnt.rp" "L_Foot_03_RK_Jnt_parentConstraint1.tg[0].trp"
 		;
-connectAttr "L_Foot_03_FK_Jnt.rpt" "L_Foot_03_RK_Jnt_parentConstraint1.tg[0].trt"
+connectAttr "L_Foot_03_IK_Jnt.rpt" "L_Foot_03_RK_Jnt_parentConstraint1.tg[0].trt"
 		;
-connectAttr "L_Foot_03_FK_Jnt.r" "L_Foot_03_RK_Jnt_parentConstraint1.tg[0].tr";
-connectAttr "L_Foot_03_FK_Jnt.ro" "L_Foot_03_RK_Jnt_parentConstraint1.tg[0].tro"
+connectAttr "L_Foot_03_IK_Jnt.r" "L_Foot_03_RK_Jnt_parentConstraint1.tg[0].tr";
+connectAttr "L_Foot_03_IK_Jnt.ro" "L_Foot_03_RK_Jnt_parentConstraint1.tg[0].tro"
 		;
-connectAttr "L_Foot_03_FK_Jnt.s" "L_Foot_03_RK_Jnt_parentConstraint1.tg[0].ts";
-connectAttr "L_Foot_03_FK_Jnt.pm" "L_Foot_03_RK_Jnt_parentConstraint1.tg[0].tpm"
+connectAttr "L_Foot_03_IK_Jnt.s" "L_Foot_03_RK_Jnt_parentConstraint1.tg[0].ts";
+connectAttr "L_Foot_03_IK_Jnt.pm" "L_Foot_03_RK_Jnt_parentConstraint1.tg[0].tpm"
 		;
-connectAttr "L_Foot_03_FK_Jnt.jo" "L_Foot_03_RK_Jnt_parentConstraint1.tg[0].tjo"
+connectAttr "L_Foot_03_IK_Jnt.jo" "L_Foot_03_RK_Jnt_parentConstraint1.tg[0].tjo"
 		;
-connectAttr "L_Foot_03_FK_Jnt.ssc" "L_Foot_03_RK_Jnt_parentConstraint1.tg[0].tsc"
+connectAttr "L_Foot_03_IK_Jnt.ssc" "L_Foot_03_RK_Jnt_parentConstraint1.tg[0].tsc"
 		;
-connectAttr "L_Foot_03_FK_Jnt.is" "L_Foot_03_RK_Jnt_parentConstraint1.tg[0].tis"
+connectAttr "L_Foot_03_IK_Jnt.is" "L_Foot_03_RK_Jnt_parentConstraint1.tg[0].tis"
 		;
-connectAttr "L_Foot_03_IK_Jnt.t" "L_Foot_03_RK_Jnt_parentConstraint1.tg[1].tt";
-connectAttr "L_Foot_03_IK_Jnt.rp" "L_Foot_03_RK_Jnt_parentConstraint1.tg[1].trp"
+connectAttr "L_Foot_03_RK_Jnt_parentConstraint1.w0" "L_Foot_03_RK_Jnt_parentConstraint1.tg[0].tw"
 		;
-connectAttr "L_Foot_03_IK_Jnt.rpt" "L_Foot_03_RK_Jnt_parentConstraint1.tg[1].trt"
+connectAttr "L_Foot_03_FK_Jnt.t" "L_Foot_03_RK_Jnt_parentConstraint1.tg[1].tt";
+connectAttr "L_Foot_03_FK_Jnt.rp" "L_Foot_03_RK_Jnt_parentConstraint1.tg[1].trp"
 		;
-connectAttr "L_Foot_03_IK_Jnt.r" "L_Foot_03_RK_Jnt_parentConstraint1.tg[1].tr";
-connectAttr "L_Foot_03_IK_Jnt.ro" "L_Foot_03_RK_Jnt_parentConstraint1.tg[1].tro"
+connectAttr "L_Foot_03_FK_Jnt.rpt" "L_Foot_03_RK_Jnt_parentConstraint1.tg[1].trt"
 		;
-connectAttr "L_Foot_03_IK_Jnt.s" "L_Foot_03_RK_Jnt_parentConstraint1.tg[1].ts";
-connectAttr "L_Foot_03_IK_Jnt.pm" "L_Foot_03_RK_Jnt_parentConstraint1.tg[1].tpm"
+connectAttr "L_Foot_03_FK_Jnt.r" "L_Foot_03_RK_Jnt_parentConstraint1.tg[1].tr";
+connectAttr "L_Foot_03_FK_Jnt.ro" "L_Foot_03_RK_Jnt_parentConstraint1.tg[1].tro"
 		;
-connectAttr "L_Foot_03_IK_Jnt.jo" "L_Foot_03_RK_Jnt_parentConstraint1.tg[1].tjo"
+connectAttr "L_Foot_03_FK_Jnt.s" "L_Foot_03_RK_Jnt_parentConstraint1.tg[1].ts";
+connectAttr "L_Foot_03_FK_Jnt.pm" "L_Foot_03_RK_Jnt_parentConstraint1.tg[1].tpm"
 		;
-connectAttr "L_Foot_03_IK_Jnt.ssc" "L_Foot_03_RK_Jnt_parentConstraint1.tg[1].tsc"
+connectAttr "L_Foot_03_FK_Jnt.jo" "L_Foot_03_RK_Jnt_parentConstraint1.tg[1].tjo"
 		;
-connectAttr "L_Foot_03_IK_Jnt.is" "L_Foot_03_RK_Jnt_parentConstraint1.tg[1].tis"
+connectAttr "L_Foot_03_FK_Jnt.ssc" "L_Foot_03_RK_Jnt_parentConstraint1.tg[1].tsc"
 		;
-connectAttr "TRANSFORM_Ctrl.L_Leg_IKFK" "L_Foot_03_RK_Jnt_parentConstraint1.w0";
-connectAttr "L_Foot_IKFK_Rev.ox" "L_Foot_03_RK_Jnt_parentConstraint1.w1";
+connectAttr "L_Foot_03_FK_Jnt.is" "L_Foot_03_RK_Jnt_parentConstraint1.tg[1].tis"
+		;
+connectAttr "L_Foot_03_RK_Jnt_parentConstraint1.w1" "L_Foot_03_RK_Jnt_parentConstraint1.tg[1].tw"
+		;
+connectAttr "L_Foot_IKFK_Rev.ox" "L_Foot_03_RK_Jnt_parentConstraint1.w0";
+connectAttr "TRANSFORM_Ctrl.L_Leg_IKFK" "L_Foot_03_RK_Jnt_parentConstraint1.w1";
 connectAttr "L_Foot_03_RK_Jnt.ssc" "L_Foot_03_RK_Jnt_scaleConstraint1.tsc";
 connectAttr "L_Foot_03_RK_Jnt.pim" "L_Foot_03_RK_Jnt_scaleConstraint1.cpim";
-connectAttr "L_Foot_03_FK_Jnt.s" "L_Foot_03_RK_Jnt_scaleConstraint1.tg[0].ts";
-connectAttr "L_Foot_03_FK_Jnt.pm" "L_Foot_03_RK_Jnt_scaleConstraint1.tg[0].tpm";
-connectAttr "L_Foot_03_IK_Jnt.s" "L_Foot_03_RK_Jnt_scaleConstraint1.tg[1].ts";
-connectAttr "L_Foot_03_IK_Jnt.pm" "L_Foot_03_RK_Jnt_scaleConstraint1.tg[1].tpm";
-connectAttr "TRANSFORM_Ctrl.L_Leg_IKFK" "L_Foot_03_RK_Jnt_scaleConstraint1.w0";
-connectAttr "L_Foot_IKFK_Rev.ox" "L_Foot_03_RK_Jnt_scaleConstraint1.w1";
-connectAttr "L_Foot_02_RK_Jnt.ro" "L_Foot_02_RK_Jnt_parentConstraint2.cro";
-connectAttr "L_Foot_02_RK_Jnt.pim" "L_Foot_02_RK_Jnt_parentConstraint2.cpim";
-connectAttr "L_Foot_02_RK_Jnt.rp" "L_Foot_02_RK_Jnt_parentConstraint2.crp";
-connectAttr "L_Foot_02_RK_Jnt.rpt" "L_Foot_02_RK_Jnt_parentConstraint2.crt";
-connectAttr "L_Foot_02_RK_Jnt.jo" "L_Foot_02_RK_Jnt_parentConstraint2.cjo";
-connectAttr "L_Foot_IK_Toe_Tap_Ctrl.t" "L_Foot_02_RK_Jnt_parentConstraint2.tg[0].tt"
+connectAttr "L_Foot_03_IK_Jnt.s" "L_Foot_03_RK_Jnt_scaleConstraint1.tg[0].ts";
+connectAttr "L_Foot_03_IK_Jnt.pm" "L_Foot_03_RK_Jnt_scaleConstraint1.tg[0].tpm";
+connectAttr "L_Foot_03_RK_Jnt_scaleConstraint1.w0" "L_Foot_03_RK_Jnt_scaleConstraint1.tg[0].tw"
 		;
-connectAttr "L_Foot_IK_Toe_Tap_Ctrl.rp" "L_Foot_02_RK_Jnt_parentConstraint2.tg[0].trp"
+connectAttr "L_Foot_03_FK_Jnt.s" "L_Foot_03_RK_Jnt_scaleConstraint1.tg[1].ts";
+connectAttr "L_Foot_03_FK_Jnt.pm" "L_Foot_03_RK_Jnt_scaleConstraint1.tg[1].tpm";
+connectAttr "L_Foot_03_RK_Jnt_scaleConstraint1.w1" "L_Foot_03_RK_Jnt_scaleConstraint1.tg[1].tw"
 		;
-connectAttr "L_Foot_IK_Toe_Tap_Ctrl.rpt" "L_Foot_02_RK_Jnt_parentConstraint2.tg[0].trt"
+connectAttr "L_Foot_IKFK_Rev.ox" "L_Foot_03_RK_Jnt_scaleConstraint1.w0";
+connectAttr "TRANSFORM_Ctrl.L_Leg_IKFK" "L_Foot_03_RK_Jnt_scaleConstraint1.w1";
+connectAttr "L_Foot_02_RK_Jnt.ro" "L_Foot_02_RK_Jnt_parentConstraint1.cro";
+connectAttr "L_Foot_02_RK_Jnt.pim" "L_Foot_02_RK_Jnt_parentConstraint1.cpim";
+connectAttr "L_Foot_02_RK_Jnt.rp" "L_Foot_02_RK_Jnt_parentConstraint1.crp";
+connectAttr "L_Foot_02_RK_Jnt.rpt" "L_Foot_02_RK_Jnt_parentConstraint1.crt";
+connectAttr "L_Foot_02_RK_Jnt.jo" "L_Foot_02_RK_Jnt_parentConstraint1.cjo";
+connectAttr "L_Foot_02_IK_Jnt.t" "L_Foot_02_RK_Jnt_parentConstraint1.tg[0].tt";
+connectAttr "L_Foot_02_IK_Jnt.rp" "L_Foot_02_RK_Jnt_parentConstraint1.tg[0].trp"
 		;
-connectAttr "L_Foot_IK_Toe_Tap_Ctrl.r" "L_Foot_02_RK_Jnt_parentConstraint2.tg[0].tr"
+connectAttr "L_Foot_02_IK_Jnt.rpt" "L_Foot_02_RK_Jnt_parentConstraint1.tg[0].trt"
 		;
-connectAttr "L_Foot_IK_Toe_Tap_Ctrl.ro" "L_Foot_02_RK_Jnt_parentConstraint2.tg[0].tro"
+connectAttr "L_Foot_02_IK_Jnt.r" "L_Foot_02_RK_Jnt_parentConstraint1.tg[0].tr";
+connectAttr "L_Foot_02_IK_Jnt.ro" "L_Foot_02_RK_Jnt_parentConstraint1.tg[0].tro"
 		;
-connectAttr "L_Foot_IK_Toe_Tap_Ctrl.s" "L_Foot_02_RK_Jnt_parentConstraint2.tg[0].ts"
+connectAttr "L_Foot_02_IK_Jnt.s" "L_Foot_02_RK_Jnt_parentConstraint1.tg[0].ts";
+connectAttr "L_Foot_02_IK_Jnt.pm" "L_Foot_02_RK_Jnt_parentConstraint1.tg[0].tpm"
 		;
-connectAttr "L_Foot_IK_Toe_Tap_Ctrl.pm" "L_Foot_02_RK_Jnt_parentConstraint2.tg[0].tpm"
+connectAttr "L_Foot_02_IK_Jnt.jo" "L_Foot_02_RK_Jnt_parentConstraint1.tg[0].tjo"
 		;
-connectAttr "L_Foot_02_RK_Jnt_parentConstraint2.w0" "L_Foot_02_RK_Jnt_parentConstraint2.tg[0].tw"
+connectAttr "L_Foot_02_IK_Jnt.ssc" "L_Foot_02_RK_Jnt_parentConstraint1.tg[0].tsc"
 		;
-connectAttr "L_Foot_02_FK_Jnt.t" "L_Foot_02_RK_Jnt_parentConstraint2.tg[1].tt";
-connectAttr "L_Foot_02_FK_Jnt.rp" "L_Foot_02_RK_Jnt_parentConstraint2.tg[1].trp"
+connectAttr "L_Foot_02_IK_Jnt.is" "L_Foot_02_RK_Jnt_parentConstraint1.tg[0].tis"
 		;
-connectAttr "L_Foot_02_FK_Jnt.rpt" "L_Foot_02_RK_Jnt_parentConstraint2.tg[1].trt"
+connectAttr "L_Foot_02_RK_Jnt_parentConstraint1.w0" "L_Foot_02_RK_Jnt_parentConstraint1.tg[0].tw"
 		;
-connectAttr "L_Foot_02_FK_Jnt.r" "L_Foot_02_RK_Jnt_parentConstraint2.tg[1].tr";
-connectAttr "L_Foot_02_FK_Jnt.ro" "L_Foot_02_RK_Jnt_parentConstraint2.tg[1].tro"
+connectAttr "L_Foot_02_FK_Jnt.t" "L_Foot_02_RK_Jnt_parentConstraint1.tg[1].tt";
+connectAttr "L_Foot_02_FK_Jnt.rp" "L_Foot_02_RK_Jnt_parentConstraint1.tg[1].trp"
 		;
-connectAttr "L_Foot_02_FK_Jnt.s" "L_Foot_02_RK_Jnt_parentConstraint2.tg[1].ts";
-connectAttr "L_Foot_02_FK_Jnt.pm" "L_Foot_02_RK_Jnt_parentConstraint2.tg[1].tpm"
+connectAttr "L_Foot_02_FK_Jnt.rpt" "L_Foot_02_RK_Jnt_parentConstraint1.tg[1].trt"
 		;
-connectAttr "L_Foot_02_FK_Jnt.jo" "L_Foot_02_RK_Jnt_parentConstraint2.tg[1].tjo"
+connectAttr "L_Foot_02_FK_Jnt.r" "L_Foot_02_RK_Jnt_parentConstraint1.tg[1].tr";
+connectAttr "L_Foot_02_FK_Jnt.ro" "L_Foot_02_RK_Jnt_parentConstraint1.tg[1].tro"
 		;
-connectAttr "L_Foot_02_FK_Jnt.ssc" "L_Foot_02_RK_Jnt_parentConstraint2.tg[1].tsc"
+connectAttr "L_Foot_02_FK_Jnt.s" "L_Foot_02_RK_Jnt_parentConstraint1.tg[1].ts";
+connectAttr "L_Foot_02_FK_Jnt.pm" "L_Foot_02_RK_Jnt_parentConstraint1.tg[1].tpm"
 		;
-connectAttr "L_Foot_02_FK_Jnt.is" "L_Foot_02_RK_Jnt_parentConstraint2.tg[1].tis"
+connectAttr "L_Foot_02_FK_Jnt.jo" "L_Foot_02_RK_Jnt_parentConstraint1.tg[1].tjo"
 		;
-connectAttr "L_Foot_02_RK_Jnt_parentConstraint2.w1" "L_Foot_02_RK_Jnt_parentConstraint2.tg[1].tw"
+connectAttr "L_Foot_02_FK_Jnt.ssc" "L_Foot_02_RK_Jnt_parentConstraint1.tg[1].tsc"
 		;
-connectAttr "L_Foot_02_IK_Jnt.t" "L_Foot_02_RK_Jnt_parentConstraint2.tg[2].tt";
-connectAttr "L_Foot_02_IK_Jnt.rp" "L_Foot_02_RK_Jnt_parentConstraint2.tg[2].trp"
+connectAttr "L_Foot_02_FK_Jnt.is" "L_Foot_02_RK_Jnt_parentConstraint1.tg[1].tis"
 		;
-connectAttr "L_Foot_02_IK_Jnt.rpt" "L_Foot_02_RK_Jnt_parentConstraint2.tg[2].trt"
+connectAttr "L_Foot_02_RK_Jnt_parentConstraint1.w1" "L_Foot_02_RK_Jnt_parentConstraint1.tg[1].tw"
 		;
-connectAttr "L_Foot_02_IK_Jnt.r" "L_Foot_02_RK_Jnt_parentConstraint2.tg[2].tr";
-connectAttr "L_Foot_02_IK_Jnt.ro" "L_Foot_02_RK_Jnt_parentConstraint2.tg[2].tro"
+connectAttr "L_Foot_IKFK_Rev.ox" "L_Foot_02_RK_Jnt_parentConstraint1.w0";
+connectAttr "TRANSFORM_Ctrl.L_Leg_IKFK" "L_Foot_02_RK_Jnt_parentConstraint1.w1";
+connectAttr "L_Foot_02_RK_Jnt.ssc" "L_Foot_02_RK_Jnt_scaleConstraint1.tsc";
+connectAttr "L_Foot_02_RK_Jnt.pim" "L_Foot_02_RK_Jnt_scaleConstraint1.cpim";
+connectAttr "L_Foot_02_IK_Jnt.s" "L_Foot_02_RK_Jnt_scaleConstraint1.tg[0].ts";
+connectAttr "L_Foot_02_IK_Jnt.pm" "L_Foot_02_RK_Jnt_scaleConstraint1.tg[0].tpm";
+connectAttr "L_Foot_02_RK_Jnt_scaleConstraint1.w0" "L_Foot_02_RK_Jnt_scaleConstraint1.tg[0].tw"
 		;
-connectAttr "L_Foot_02_IK_Jnt.s" "L_Foot_02_RK_Jnt_parentConstraint2.tg[2].ts";
-connectAttr "L_Foot_02_IK_Jnt.pm" "L_Foot_02_RK_Jnt_parentConstraint2.tg[2].tpm"
+connectAttr "L_Foot_02_FK_Jnt.s" "L_Foot_02_RK_Jnt_scaleConstraint1.tg[1].ts";
+connectAttr "L_Foot_02_FK_Jnt.pm" "L_Foot_02_RK_Jnt_scaleConstraint1.tg[1].tpm";
+connectAttr "L_Foot_02_RK_Jnt_scaleConstraint1.w1" "L_Foot_02_RK_Jnt_scaleConstraint1.tg[1].tw"
 		;
-connectAttr "L_Foot_02_IK_Jnt.jo" "L_Foot_02_RK_Jnt_parentConstraint2.tg[2].tjo"
-		;
-connectAttr "L_Foot_02_IK_Jnt.ssc" "L_Foot_02_RK_Jnt_parentConstraint2.tg[2].tsc"
-		;
-connectAttr "L_Foot_02_IK_Jnt.is" "L_Foot_02_RK_Jnt_parentConstraint2.tg[2].tis"
-		;
-connectAttr "L_Foot_02_RK_Jnt_parentConstraint2.w2" "L_Foot_02_RK_Jnt_parentConstraint2.tg[2].tw"
-		;
-connectAttr "L_Foot_IKFK_Rev.ox" "L_Foot_02_RK_Jnt_parentConstraint2.w0";
-connectAttr "TRANSFORM_Ctrl.L_Leg_IKFK" "L_Foot_02_RK_Jnt_parentConstraint2.w1";
-connectAttr "L_Foot_IKFK_Rev.ox" "L_Foot_02_RK_Jnt_parentConstraint2.w2";
-connectAttr "L_Foot_02_RK_Jnt.ssc" "L_Foot_02_RK_Jnt_scaleConstraint2.tsc";
-connectAttr "L_Foot_02_RK_Jnt.pim" "L_Foot_02_RK_Jnt_scaleConstraint2.cpim";
-connectAttr "L_Foot_IK_Toe_Tap_Ctrl.s" "L_Foot_02_RK_Jnt_scaleConstraint2.tg[0].ts"
-		;
-connectAttr "L_Foot_IK_Toe_Tap_Ctrl.pm" "L_Foot_02_RK_Jnt_scaleConstraint2.tg[0].tpm"
-		;
-connectAttr "L_Foot_02_RK_Jnt_scaleConstraint2.w0" "L_Foot_02_RK_Jnt_scaleConstraint2.tg[0].tw"
-		;
-connectAttr "L_Foot_02_FK_Jnt.s" "L_Foot_02_RK_Jnt_scaleConstraint2.tg[1].ts";
-connectAttr "L_Foot_02_FK_Jnt.pm" "L_Foot_02_RK_Jnt_scaleConstraint2.tg[1].tpm";
-connectAttr "L_Foot_02_RK_Jnt_scaleConstraint2.w1" "L_Foot_02_RK_Jnt_scaleConstraint2.tg[1].tw"
-		;
-connectAttr "L_Foot_02_IK_Jnt.s" "L_Foot_02_RK_Jnt_scaleConstraint2.tg[2].ts";
-connectAttr "L_Foot_02_IK_Jnt.pm" "L_Foot_02_RK_Jnt_scaleConstraint2.tg[2].tpm";
-connectAttr "L_Foot_02_RK_Jnt_scaleConstraint2.w2" "L_Foot_02_RK_Jnt_scaleConstraint2.tg[2].tw"
-		;
-connectAttr "L_Foot_IKFK_Rev.ox" "L_Foot_02_RK_Jnt_scaleConstraint2.w0";
-connectAttr "TRANSFORM_Ctrl.L_Leg_IKFK" "L_Foot_02_RK_Jnt_scaleConstraint2.w1";
-connectAttr "L_Foot_IKFK_Rev.ox" "L_Foot_02_RK_Jnt_scaleConstraint2.w2";
+connectAttr "L_Foot_IKFK_Rev.ox" "L_Foot_02_RK_Jnt_scaleConstraint1.w0";
+connectAttr "TRANSFORM_Ctrl.L_Leg_IKFK" "L_Foot_02_RK_Jnt_scaleConstraint1.w1";
 connectAttr "L_Foot_01_RK_Jnt.ro" "L_Foot_01_RK_Jnt_parentConstraint1.cro";
 connectAttr "L_Foot_01_RK_Jnt.pim" "L_Foot_01_RK_Jnt_parentConstraint1.cpim";
 connectAttr "L_Foot_01_RK_Jnt.rp" "L_Foot_01_RK_Jnt_parentConstraint1.crp";
@@ -44537,17 +45008,17 @@ connectAttr "L_Lower_Leg_Twist_Aim_Loc_Grp_scaleConstraint1.csy" "L_Lower_Leg_Tw
 		;
 connectAttr "L_Lower_Leg_Twist_Aim_Loc_Grp_scaleConstraint1.csz" "L_Lower_Leg_Twist_Aim_Loc_Grp.sz"
 		;
-connectAttr "L_Lower_Leg_Twist_Aim_Loc_aimConstraint1.crx" "L_Lower_Leg_Twist_Aim_Loc.rx"
-		;
-connectAttr "L_Lower_Leg_Twist_Aim_Loc_aimConstraint1.cry" "L_Lower_Leg_Twist_Aim_Loc.ry"
-		;
-connectAttr "L_Lower_Leg_Twist_Aim_Loc_aimConstraint1.crz" "L_Lower_Leg_Twist_Aim_Loc.rz"
-		;
 connectAttr "L_Lower_Leg_Twist_Aim_Loc_pointConstraint1.ctx" "L_Lower_Leg_Twist_Aim_Loc.tx"
 		;
 connectAttr "L_Lower_Leg_Twist_Aim_Loc_pointConstraint1.cty" "L_Lower_Leg_Twist_Aim_Loc.ty"
 		;
 connectAttr "L_Lower_Leg_Twist_Aim_Loc_pointConstraint1.ctz" "L_Lower_Leg_Twist_Aim_Loc.tz"
+		;
+connectAttr "L_Lower_Leg_Twist_Aim_Loc_aimConstraint1.crx" "L_Lower_Leg_Twist_Aim_Loc.rx"
+		;
+connectAttr "L_Lower_Leg_Twist_Aim_Loc_aimConstraint1.cry" "L_Lower_Leg_Twist_Aim_Loc.ry"
+		;
+connectAttr "L_Lower_Leg_Twist_Aim_Loc_aimConstraint1.crz" "L_Lower_Leg_Twist_Aim_Loc.rz"
 		;
 connectAttr "L_Lower_Leg_Twist_Aim_Loc.pim" "L_Lower_Leg_Twist_Aim_Loc_aimConstraint1.cpim"
 		;
@@ -44629,13 +45100,13 @@ connectAttr "L_Foot_01_RK_Jnt.is" "L_Lower_Leg_Twist_Up_Loc_parentConstraint1.tg
 		;
 connectAttr "L_Lower_Leg_Twist_Up_Loc_parentConstraint1.w0" "L_Lower_Leg_Twist_Up_Loc_parentConstraint1.tg[0].tw"
 		;
-connectAttr "unitConversion9.o" "L_Lower_Leg_Twist_Mid_Loc.rx";
 connectAttr "L_Lower_Leg_Twist_Mid_Loc_pointConstraint1.ctx" "L_Lower_Leg_Twist_Mid_Loc.tx"
 		;
 connectAttr "L_Lower_Leg_Twist_Mid_Loc_pointConstraint1.cty" "L_Lower_Leg_Twist_Mid_Loc.ty"
 		;
 connectAttr "L_Lower_Leg_Twist_Mid_Loc_pointConstraint1.ctz" "L_Lower_Leg_Twist_Mid_Loc.tz"
 		;
+connectAttr "unitConversion9.o" "L_Lower_Leg_Twist_Mid_Loc.rx";
 connectAttr "L_Lower_Leg_Twist_Mid_Loc.pim" "L_Lower_Leg_Twist_Mid_Loc_pointConstraint1.cpim"
 		;
 connectAttr "L_Lower_Leg_Twist_Mid_Loc.rp" "L_Lower_Leg_Twist_Mid_Loc_pointConstraint1.crp"
@@ -44718,17 +45189,17 @@ connectAttr "R_Lower_Leg_Twist_Aim_Loc_Grp_scaleConstraint1.csy" "R_Lower_Leg_Tw
 		;
 connectAttr "R_Lower_Leg_Twist_Aim_Loc_Grp_scaleConstraint1.csz" "R_Lower_Leg_Twist_Aim_Loc_Grp.sz"
 		;
-connectAttr "R_Lower_Leg_Twist_Aim_Loc_aimConstraint1.crx" "R_Lower_Leg_Twist_Aim_Loc.rx"
-		;
-connectAttr "R_Lower_Leg_Twist_Aim_Loc_aimConstraint1.cry" "R_Lower_Leg_Twist_Aim_Loc.ry"
-		;
-connectAttr "R_Lower_Leg_Twist_Aim_Loc_aimConstraint1.crz" "R_Lower_Leg_Twist_Aim_Loc.rz"
-		;
 connectAttr "R_Lower_Leg_Twist_Aim_Loc_pointConstraint1.ctx" "R_Lower_Leg_Twist_Aim_Loc.tx"
 		;
 connectAttr "R_Lower_Leg_Twist_Aim_Loc_pointConstraint1.cty" "R_Lower_Leg_Twist_Aim_Loc.ty"
 		;
 connectAttr "R_Lower_Leg_Twist_Aim_Loc_pointConstraint1.ctz" "R_Lower_Leg_Twist_Aim_Loc.tz"
+		;
+connectAttr "R_Lower_Leg_Twist_Aim_Loc_aimConstraint1.crx" "R_Lower_Leg_Twist_Aim_Loc.rx"
+		;
+connectAttr "R_Lower_Leg_Twist_Aim_Loc_aimConstraint1.cry" "R_Lower_Leg_Twist_Aim_Loc.ry"
+		;
+connectAttr "R_Lower_Leg_Twist_Aim_Loc_aimConstraint1.crz" "R_Lower_Leg_Twist_Aim_Loc.rz"
 		;
 connectAttr "R_Lower_Leg_Twist_Aim_Loc.pim" "R_Lower_Leg_Twist_Aim_Loc_aimConstraint1.cpim"
 		;
@@ -44810,13 +45281,13 @@ connectAttr "R_Foot_01_RK_Jnt.is" "R_Lower_Leg_Twist_Up_Loc_parentConstraint1.tg
 		;
 connectAttr "R_Lower_Leg_Twist_Up_Loc_parentConstraint1.w0" "R_Lower_Leg_Twist_Up_Loc_parentConstraint1.tg[0].tw"
 		;
-connectAttr "unitConversion11.o" "R_Lower_Leg_Twist_Mid_Loc.rx";
 connectAttr "R_Lower_Leg_Twist_Mid_Loc_pointConstraint1.ctx" "R_Lower_Leg_Twist_Mid_Loc.tx"
 		;
 connectAttr "R_Lower_Leg_Twist_Mid_Loc_pointConstraint1.cty" "R_Lower_Leg_Twist_Mid_Loc.ty"
 		;
 connectAttr "R_Lower_Leg_Twist_Mid_Loc_pointConstraint1.ctz" "R_Lower_Leg_Twist_Mid_Loc.tz"
 		;
+connectAttr "unitConversion11.o" "R_Lower_Leg_Twist_Mid_Loc.rx";
 connectAttr "R_Lower_Leg_Twist_Mid_Loc.pim" "R_Lower_Leg_Twist_Mid_Loc_pointConstraint1.cpim"
 		;
 connectAttr "R_Lower_Leg_Twist_Mid_Loc.rp" "R_Lower_Leg_Twist_Mid_Loc_pointConstraint1.crp"
@@ -45099,13 +45570,13 @@ connectAttr "L_Upper_Arm_Twist_IK_01_Jnt.is" "L_Upper_Arm_Twist_Up_Loc_parentCon
 		;
 connectAttr "L_Upper_Arm_Twist_Up_Loc_parentConstraint1.w0" "L_Upper_Arm_Twist_Up_Loc_parentConstraint1.tg[0].tw"
 		;
-connectAttr "unitConversion13.o" "L_Upper_Arm_Twist_Mid_Loc.rx";
 connectAttr "L_Upper_Arm_Twist_Mid_Loc_pointConstraint1.ctx" "L_Upper_Arm_Twist_Mid_Loc.tx"
 		;
 connectAttr "L_Upper_Arm_Twist_Mid_Loc_pointConstraint1.cty" "L_Upper_Arm_Twist_Mid_Loc.ty"
 		;
 connectAttr "L_Upper_Arm_Twist_Mid_Loc_pointConstraint1.ctz" "L_Upper_Arm_Twist_Mid_Loc.tz"
 		;
+connectAttr "unitConversion13.o" "L_Upper_Arm_Twist_Mid_Loc.rx";
 connectAttr "L_Upper_Arm_Twist_Mid_Loc.pim" "L_Upper_Arm_Twist_Mid_Loc_pointConstraint1.cpim"
 		;
 connectAttr "L_Upper_Arm_Twist_Mid_Loc.rp" "L_Upper_Arm_Twist_Mid_Loc_pointConstraint1.crp"
@@ -45388,13 +45859,13 @@ connectAttr "R_Upper_Arm_Twist_IK_01_Jnt.is" "R_Upper_Arm_Twist_Up_Loc_parentCon
 		;
 connectAttr "R_Upper_Arm_Twist_Up_Loc_parentConstraint1.w0" "R_Upper_Arm_Twist_Up_Loc_parentConstraint1.tg[0].tw"
 		;
-connectAttr "unitConversion14.o" "R_Upper_Arm_Twist_Mid_Loc.rx";
 connectAttr "R_Upper_Arm_Twist_Mid_Loc_pointConstraint1.ctx" "R_Upper_Arm_Twist_Mid_Loc.tx"
 		;
 connectAttr "R_Upper_Arm_Twist_Mid_Loc_pointConstraint1.cty" "R_Upper_Arm_Twist_Mid_Loc.ty"
 		;
 connectAttr "R_Upper_Arm_Twist_Mid_Loc_pointConstraint1.ctz" "R_Upper_Arm_Twist_Mid_Loc.tz"
 		;
+connectAttr "unitConversion14.o" "R_Upper_Arm_Twist_Mid_Loc.rx";
 connectAttr "R_Upper_Arm_Twist_Mid_Loc.pim" "R_Upper_Arm_Twist_Mid_Loc_pointConstraint1.cpim"
 		;
 connectAttr "R_Upper_Arm_Twist_Mid_Loc.rp" "R_Upper_Arm_Twist_Mid_Loc_pointConstraint1.crp"
@@ -45607,13 +46078,13 @@ connectAttr "R_Leg_01_RK_Jnt.pm" "R_Upper_Leg_Twist_Aim_Loc_Grp_scaleConstraint1
 		;
 connectAttr "R_Upper_Leg_Twist_Aim_Loc_Grp_scaleConstraint1.w0" "R_Upper_Leg_Twist_Aim_Loc_Grp_scaleConstraint1.tg[0].tw"
 		;
-connectAttr "unitConversion23.o" "R_Upper_Leg_Twist_Mid_Loc.rx";
 connectAttr "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.ctx" "R_Upper_Leg_Twist_Mid_Loc.tx"
 		;
 connectAttr "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.cty" "R_Upper_Leg_Twist_Mid_Loc.ty"
 		;
 connectAttr "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.ctz" "R_Upper_Leg_Twist_Mid_Loc.tz"
 		;
+connectAttr "unitConversion23.o" "R_Upper_Leg_Twist_Mid_Loc.rx";
 connectAttr "R_Upper_Leg_Twist_Mid_Loc.pim" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.cpim"
 		;
 connectAttr "R_Upper_Leg_Twist_Mid_Loc.rp" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.crp"
@@ -45976,13 +46447,13 @@ connectAttr "L_Leg_01_RK_Jnt.pm" "L_Upper_Leg_Twist_Aim_Loc_Grp_scaleConstraint1
 		;
 connectAttr "L_Upper_Leg_Twist_Aim_Loc_Grp_scaleConstraint1.w0" "L_Upper_Leg_Twist_Aim_Loc_Grp_scaleConstraint1.tg[0].tw"
 		;
-connectAttr "unitConversion21.o" "L_Upper_Leg_Twist_Mid_Loc.rx";
 connectAttr "L_Upper_Leg_Twist_Mid_Loc_pointConstraint1.ctx" "L_Upper_Leg_Twist_Mid_Loc.tx"
 		;
 connectAttr "L_Upper_Leg_Twist_Mid_Loc_pointConstraint1.cty" "L_Upper_Leg_Twist_Mid_Loc.ty"
 		;
 connectAttr "L_Upper_Leg_Twist_Mid_Loc_pointConstraint1.ctz" "L_Upper_Leg_Twist_Mid_Loc.tz"
 		;
+connectAttr "unitConversion21.o" "L_Upper_Leg_Twist_Mid_Loc.rx";
 connectAttr "L_Upper_Leg_Twist_Mid_Loc.pim" "L_Upper_Leg_Twist_Mid_Loc_pointConstraint1.cpim"
 		;
 connectAttr "L_Upper_Leg_Twist_Mid_Loc.rp" "L_Upper_Leg_Twist_Mid_Loc_pointConstraint1.crp"
@@ -46459,245 +46930,6 @@ connectAttr "R_Upper_Leg_TwistCorrective_MD.ox" "unitConversion25.i";
 connectAttr "unitConversion26.o" "L_Upper_Leg_Twist_MD1.i1x";
 connectAttr "L_Upper_Leg_Twist_Aim_Loc.rx" "unitConversion26.i";
 connectAttr "L_Upper_Leg_Twist_MD1.ox" "unitConversion27.i";
-connectAttr "L_Upper_Arm_Twist_IK_01_Jnt.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[0].dn"
-		;
-connectAttr "L_Lower_Leg_Twist_02_Jnt_parentConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_Mid_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[2].dn"
-		;
-connectAttr "L_Lower_Leg_Twist_02_Jnt.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[3].dn"
-		;
-connectAttr "L_Upper_Arm_Twist_Aim_Loc_aimConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[4].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_IK_Jnt_Grp_parentConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[5].dn"
-		;
-connectAttr "L_Upper_Arm_Twist_IK_Jnt_Grp_scaleConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[6].dn"
-		;
-connectAttr "L_Upper_Arm_Twist_PV_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[7].dn"
-		;
-connectAttr "L_Lower_Leg_Twist_MD.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[8].dn"
-		;
-connectAttr "L_Upper_Arm_Twist_Aim_LocShape.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[9].dn"
-		;
-connectAttr "L_Upper_Arm_Twist_Aim_Grp.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[10].dn"
-		;
-connectAttr "L_Upper_Arm_Twist_Target_LocShape.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[11].dn"
-		;
-connectAttr "R_Lower_Leg_Twist_02_Jnt_parentConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[12].dn"
-		;
-connectAttr "R_Lower_Leg_Twist_02_Jnt.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[13].dn"
-		;
-connectAttr "effector9.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[14].dn";
-connectAttr "R_Upper_Arm_Twist_Target_LocShape.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[15].dn"
-		;
-connectAttr "L_Upper_Arm_Twist_Up_LocShape.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[16].dn"
-		;
-connectAttr "L_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[17].dn"
-		;
-connectAttr "|Scientist_Rig|Deformers|Limb_Twist_Loc_Grp|R_Upper_Arm_Twist_Aim_Grp|R_Upper_Arm_Twist_IK_Jnt_Grp|R_Upper_Arm_Twist_IK_Jnt_Grp.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[18].dn"
-		;
-connectAttr "R_Lower_Leg_Twist_Aim_Loc_Grp_scaleConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[19].dn"
-		;
-connectAttr "|Scientist_Rig|Deformers|Limb_Twist_Loc_Grp|R_Upper_Arm_Twist_Aim_Grp|R_Upper_Arm_Twist_IK_Jnt_Grp.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[20].dn"
-		;
-connectAttr "L_Upper_Arm_Twist_Target_Loc_pointConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[21].dn"
-		;
-connectAttr "L_Upper_Arm_Twist_IK_02_Jnt.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[22].dn"
-		;
-connectAttr "R_Lower_Leg_Twist_01_Jnt.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[23].dn"
-		;
-connectAttr "R_Lower_Leg_Twist_Mid_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[24].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_PV_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[25].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_Aim_Loc_aimConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[26].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_Aim_Loc_Grp_scaleConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[27].dn"
-		;
-connectAttr "R_Lower_Leg_Twist_MD.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[28].dn"
-		;
-connectAttr "L_Upper_Arm_Twist_Mid_Loc_pointConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[29].dn"
-		;
-connectAttr "L_Upper_Arm_Twist_IK_Handle_pointConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[30].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_IK_Handle_pointConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[31].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_IK_01_Jnt.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[32].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_IK_Handle.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[33].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_Target_Loc_pointConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[34].dn"
-		;
-connectAttr "L_Upper_Arm_Twist_Aim_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[35].dn"
-		;
-connectAttr "|Scientist_Rig|Deformers|Limb_Twist_Loc_Grp|L_Upper_Arm_Twist_Aim_Grp|L_Upper_Arm_Twist_IK_Jnt_Grp.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[36].dn"
-		;
-connectAttr "L_Upper_Arm_Twist_Aim_Loc_Grp.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[37].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_Target_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[38].dn"
-		;
-connectAttr "R_Lower_Leg_Twist_01_Jnt_parentConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[39].dn"
-		;
-connectAttr "|Scientist_Rig|Deformers|Limb_Twist_Loc_Grp|L_Upper_Arm_Twist_Aim_Grp|L_Upper_Arm_Twist_IK_Jnt_Grp|L_Upper_Arm_Twist_IK_Jnt_Grp.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[40].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[41].dn"
-		;
-connectAttr "L_Upper_Arm_Twist_Aim_Loc_Grp_scaleConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[42].dn"
-		;
-connectAttr "L_Upper_Arm_Twist_PV_LocShape.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[43].dn"
-		;
-connectAttr "R_Forearm_Twist_Aim_Loc_Grp_scaleConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[44].dn"
-		;
-connectAttr "L_Upper_Arm_Twist_IK_Handle.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[45].dn"
-		;
-connectAttr "L_Upper_Arm_Twist_Mid_LocShape.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[46].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_Up_LocShape.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[47].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_IK_Jnt_Grp_scaleConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[48].dn"
-		;
-connectAttr "L_Forearm_Twist_Aim_Loc_Grp_scaleConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[49].dn"
-		;
-connectAttr "R_Lower_Leg_Twist_Aim_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[50].dn"
-		;
-connectAttr "L_Upper_Arm_Twist_Up_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[51].dn"
-		;
-connectAttr "L_Lower_Leg_Twist_Mid_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[52].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_Up_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[53].dn"
-		;
-connectAttr "L_Lower_Leg_Twist_Aim_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[54].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_Aim_Grp.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[55].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_Up_Loc_parentConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[56].dn"
-		;
-connectAttr "effector10.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[57].dn";
-connectAttr "L_Upper_Arm_Twist_IK_Jnt_Grp_parentConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[58].dn"
-		;
-connectAttr "L_Upper_Arm_Twist_Mid_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[59].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_Aim_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[60].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_Aim_Loc_Grp.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[61].dn"
-		;
-connectAttr "L_Upper_Arm_Twist_Up_Loc_parentConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[62].dn"
-		;
-connectAttr "L_Lower_Leg_Twist_01_Jnt.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[63].dn"
-		;
-connectAttr "L_Upper_Arm_Twist_Target_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[64].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_Mid_LocShape.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[65].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_Aim_Loc_Grp_parentConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[66].dn"
-		;
-connectAttr "L_Lower_Leg_Twist_Aim_Loc_Grp_scaleConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[67].dn"
-		;
-connectAttr "L_Lower_Leg_Twist_01_Jnt_parentConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[68].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_Aim_LocShape.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[69].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_PV_LocShape.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[70].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_IK_02_Jnt.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[71].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_Mid_Loc_pointConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[72].dn"
-		;
-connectAttr "L_Upper_Arm_Twist_Aim_Loc_Grp_parentConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[73].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_Aim_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[1].ni[0].dn"
-		;
-connectAttr "L_Upper_Arm_Twist_Mid_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[1].ni[1].dn"
-		;
-connectAttr "L_Upper_Arm_Twist_Aim_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[1].ni[2].dn"
-		;
-connectAttr "L_Upper_Arm_IK_Twist_MD.msg" "MayaNodeEditorSavedTabsInfo.tgi[1].ni[3].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_01_Corrective_Jnt.msg" "MayaNodeEditorSavedTabsInfo.tgi[1].ni[4].dn"
-		;
-connectAttr "R_Upper_Arm_Twist_Mid_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[1].ni[5].dn"
-		;
-connectAttr "L_Upper_Arm_IK_Twist_Corrective_MD.msg" "MayaNodeEditorSavedTabsInfo.tgi[1].ni[6].dn"
-		;
-connectAttr "L_Upper_Arm_Twist_01_Corrective_Jnt.msg" "MayaNodeEditorSavedTabsInfo.tgi[1].ni[7].dn"
-		;
-connectAttr "R_Upper_Arm_IK_Twist_Corrective_MD.msg" "MayaNodeEditorSavedTabsInfo.tgi[1].ni[8].dn"
-		;
-connectAttr "R_Upper_Arm_IK_Twist_MD.msg" "MayaNodeEditorSavedTabsInfo.tgi[1].ni[9].dn"
-		;
-connectAttr "L_Foot_02_RK_Jnt.msg" "MayaNodeEditorSavedTabsInfo.tgi[2].ni[0].dn"
-		;
-connectAttr "L_Foot_02_IK_Jnt.msg" "MayaNodeEditorSavedTabsInfo.tgi[2].ni[1].dn"
-		;
-connectAttr "L_Foot_02_FK_Jnt_scaleConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[2].ni[2].dn"
-		;
-connectAttr "L_Foot_03_FK_Jnt.msg" "MayaNodeEditorSavedTabsInfo.tgi[2].ni[3].dn"
-		;
-connectAttr "L_Foot_03_RK_Jnt.msg" "MayaNodeEditorSavedTabsInfo.tgi[2].ni[4].dn"
-		;
-connectAttr "L_Foot_IK_Toe_Tap_Ctrl.msg" "MayaNodeEditorSavedTabsInfo.tgi[2].ni[5].dn"
-		;
-connectAttr "L_Foot_02_FK_Ctrl.msg" "MayaNodeEditorSavedTabsInfo.tgi[2].ni[6].dn"
-		;
-connectAttr "L_Foot_03_RK_Jnt_parentConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[2].ni[7].dn"
-		;
-connectAttr "L_Foot_03_IK_Jnt.msg" "MayaNodeEditorSavedTabsInfo.tgi[2].ni[8].dn"
-		;
-connectAttr "L_Foot_IKFK_Rev.msg" "MayaNodeEditorSavedTabsInfo.tgi[2].ni[9].dn";
-connectAttr "L_Foot_03_RK_Jnt_scaleConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[2].ni[10].dn"
-		;
-connectAttr "L_Foot_02_FK_Jnt.msg" "MayaNodeEditorSavedTabsInfo.tgi[2].ni[11].dn"
-		;
-connectAttr "TRANSFORM_Ctrl.msg" "MayaNodeEditorSavedTabsInfo.tgi[2].ni[12].dn";
-connectAttr "L_Foot_02_RK_Jnt_scaleConstraint2.msg" "MayaNodeEditorSavedTabsInfo.tgi[2].ni[13].dn"
-		;
-connectAttr "R_Foot_03_RK_Jnt_parentConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[3].ni[0].dn"
-		;
-connectAttr "R_Foot_IK_Toe_Tap_Ctrl.msg" "MayaNodeEditorSavedTabsInfo.tgi[3].ni[1].dn"
-		;
-connectAttr "R_Foot_02_RK_Jnt.msg" "MayaNodeEditorSavedTabsInfo.tgi[3].ni[2].dn"
-		;
-connectAttr "R_Foot_02_RK_Jnt_scaleConstraint2.msg" "MayaNodeEditorSavedTabsInfo.tgi[3].ni[3].dn"
-		;
-connectAttr "R_Foot_02_FK_Jnt.msg" "MayaNodeEditorSavedTabsInfo.tgi[3].ni[4].dn"
-		;
-connectAttr "R_Foot_03_RK_Jnt.msg" "MayaNodeEditorSavedTabsInfo.tgi[3].ni[5].dn"
-		;
-connectAttr "R_Foot_03_FK_Jnt.msg" "MayaNodeEditorSavedTabsInfo.tgi[3].ni[6].dn"
-		;
-connectAttr "R_Foot_03_IK_Jnt.msg" "MayaNodeEditorSavedTabsInfo.tgi[3].ni[7].dn"
-		;
-connectAttr "R_Foot_03_RK_Jnt_scaleConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[3].ni[8].dn"
-		;
-connectAttr "R_Foot_02_FK_Jnt_scaleConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[3].ni[9].dn"
-		;
-connectAttr "R_Foot_02_FK_Ctrl.msg" "MayaNodeEditorSavedTabsInfo.tgi[3].ni[10].dn"
-		;
-connectAttr "R_Foot_02_IK_Jnt.msg" "MayaNodeEditorSavedTabsInfo.tgi[3].ni[11].dn"
-		;
-connectAttr "R_Foot_IKFK_Rev.msg" "MayaNodeEditorSavedTabsInfo.tgi[3].ni[12].dn"
-		;
-connectAttr "TRANSFORM_Ctrl.msg" "MayaNodeEditorSavedTabsInfo.tgi[3].ni[13].dn";
-connectAttr "R_Upper_Leg_Twist_Aim_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[4].ni[0].dn"
-		;
-connectAttr "R_Upper_Leg_Twist_MD.msg" "MayaNodeEditorSavedTabsInfo.tgi[4].ni[1].dn"
-		;
-connectAttr "R_Upper_Leg_Twist_Mid_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[4].ni[2].dn"
-		;
-connectAttr "R_Upper_Leg_Twist_Corrective_Jnt.msg" "MayaNodeEditorSavedTabsInfo.tgi[4].ni[3].dn"
-		;
-connectAttr "R_Upper_Leg_TwistCorrective_MD.msg" "MayaNodeEditorSavedTabsInfo.tgi[4].ni[4].dn"
-		;
-connectAttr "L_Upper_Leg_Twist_Aim_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[5].ni[0].dn"
-		;
-connectAttr "L_Upper_Leg_Twist_MD1.msg" "MayaNodeEditorSavedTabsInfo.tgi[5].ni[1].dn"
-		;
-connectAttr "L_Upper_Leg_Twist_Corrective_Jnt.msg" "MayaNodeEditorSavedTabsInfo.tgi[5].ni[2].dn"
-		;
-connectAttr "L_Upper_Leg_Twist_MD.msg" "MayaNodeEditorSavedTabsInfo.tgi[5].ni[3].dn"
-		;
-connectAttr "L_Upper_Leg_Twist_Mid_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[5].ni[4].dn"
-		;
 connectAttr "groupParts2.og" "skinCluster1.ip[0].ig";
 connectAttr "Scientist_Body_Geo_ProxyShapeOrig.o" "skinCluster1.orggeom[0]";
 connectAttr "bindPose1.msg" "skinCluster1.bp";
@@ -47201,6 +47433,18 @@ connectAttr "R_Upper_Leg_Twist_Corrective_Jnt.bps" "bindPose1.wm[83]";
 connectAttr "skinCluster1.msg" "ngSkinToolsData_skinCluster1.sc";
 connectAttr "skinCluster1.og[0]" "polyMergeVert1.ip";
 connectAttr "Scientist_Body_Geo_ProxyShape.wm" "polyMergeVert1.mp";
+connectAttr "L_Foot_IKFK_Rev.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[0].dn";
+connectAttr "L_Foot_03_RK_Jnt_parentConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"
+		;
+connectAttr "TRANSFORM_Ctrl.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[2].dn";
+connectAttr "L_Foot_03_RK_Jnt_scaleConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[3].dn"
+		;
+connectAttr "L_Foot_02_RK_Jnt_scaleConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[1].ni[0].dn"
+		;
+connectAttr "TRANSFORM_Ctrl.msg" "MayaNodeEditorSavedTabsInfo.tgi[1].ni[1].dn";
+connectAttr "L_Foot_IKFK_Rev.msg" "MayaNodeEditorSavedTabsInfo.tgi[1].ni[2].dn";
+connectAttr "L_Foot_02_RK_Jnt_parentConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[1].ni[3].dn"
+		;
 connectAttr "L_Arm_Upper_Length_PMA.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "L_Arm_Lower_Length_PMA.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "L_Arm_Length_Denominator_PMA.msg" ":defaultRenderUtilityList1.u" -na
