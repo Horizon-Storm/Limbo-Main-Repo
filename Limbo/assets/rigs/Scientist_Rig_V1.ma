@@ -1,6 +1,6 @@
 //Maya ASCII 2026 scene
 //Name: Scientist_Rig_V1.ma
-//Last modified: Fri, Dec 11, 2026 04:41:37 PM
+//Last modified: Fri, Dec 11, 2026 05:37:59 PM
 //Codeset: 1252
 file -rdi 1 -ns "Scientist_V2_m" -rfn "Scientist_V2_mRN" -op "v=0;" -typ "mayaAscii"
 		 "C:/Users/evely/UVU/Limbo/Limbo-Main-Repo/Limbo//assets/characters/Scientist_V2_m.ma";
@@ -19,17 +19,17 @@ fileInfo "product" "Maya 2026";
 fileInfo "version" "2026";
 fileInfo "cutIdentifier" "202510291147-60ec9eda33";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26300)";
-fileInfo "UUID" "70A81913-4FC1-7A8C-06ED-72B6B4BD7FD0";
+fileInfo "UUID" "9DE05DCA-4732-5222-ED4D-FD89FF2D7E9E";
 createNode transform -s -n "persp";
 	rename -uid "E0676BC8-40C8-50F5-A30B-1BB2573F5E4E";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" -5.4075469957699376 6.7719845103420644 1.9111164388530777 ;
-	setAttr ".r" -type "double3" 11844.26164705683 656.99999999989961 7.0057736523102008e-15 ;
+	setAttr ".t" -type "double3" -7.6901729385014663 6.2949777142299714 9.8249212454812849 ;
+	setAttr ".r" -type "double3" 11864.061647055974 689.00000000012574 -9.2763532826500425e-16 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "4A97E8A1-4BDF-9D36-9734-4CA24545BC67";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999979;
-	setAttr ".coi" 6.6779807171947754;
+	setAttr ".coi" 12.632009300236021;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -12896,7 +12896,7 @@ createNode joint -n "R_Upper_Leg_Twist_02_Jnt" -p "R_Leg_01_RK_Jnt";
 		 -0.79229979014666752 4.3595132742819755 -0.034571699999863065 1;
 	setAttr ".radi" 0.1;
 createNode parentConstraint -n "R_Upper_Leg_Twist_02_Jnt_parentConstraint1" -p "R_Upper_Leg_Twist_02_Jnt";
-	rename -uid "E1AE8E18-4AC4-4C30-A19E-DCB8341AD95C";
+	rename -uid "83372200-4185-DF81-72BB-E5B1EA14F4AB";
 	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Upper_Leg_Twist_Mid_LocW0" -dv 
 		1 -min 0 -at "double";
 	setAttr -k on ".nds";
@@ -12911,8 +12911,8 @@ createNode parentConstraint -n "R_Upper_Leg_Twist_02_Jnt_parentConstraint1" -p "
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -89.999946594238281 0 0 ;
-	setAttr ".rst" -type "double3" -0.95601677068828117 0 3.3306690738754696e-16 ;
+	setAttr ".rst" -type "double3" -0.95601677068828206 0 4.4408920985006262e-16 ;
+	setAttr ".rsrr" -type "double3" 8.3335915405768901e-05 0 0 ;
 	setAttr -k on ".w0";
 createNode joint -n "R_Upper_Leg_Twist_01_Jnt" -p "R_Leg_01_RK_Jnt";
 	rename -uid "2D0B0836-424B-6AC8-A8B3-848529F94574";
@@ -12924,7 +12924,7 @@ createNode joint -n "R_Upper_Leg_Twist_01_Jnt" -p "R_Leg_01_RK_Jnt";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr -k on ".dla";
 	setAttr ".jot" -type "string" "xzy";
-	setAttr ".jo" -type "double3" -1.1299600123008393e-29 2.9969229207820748e-29 -5.6498000615042058e-30 ;
+	setAttr ".jo" -type "double3" 0 2.9969229207820748e-29 -5.6498000615042058e-30 ;
 	setAttr -k on ".jox";
 	setAttr -k on ".joy";
 	setAttr -k on ".joz";
@@ -12933,32 +12933,13 @@ createNode joint -n "R_Upper_Leg_Twist_01_Jnt" -p "R_Leg_01_RK_Jnt";
 		 0.99903580705114836 -0.04390280427714445 -2.5021438429832191e-06 0 2.4997312999422281e-06 -1.09850988029329e-07 0.99999999999686873 0
 		 -0.75032789672728673 5.3146099954617023 -0.034571699999999983 1;
 	setAttr ".radi" 0.1;
-createNode parentConstraint -n "R_Upper_Leg_Twist_01_Jnt_parentConstraint1" -p "R_Upper_Leg_Twist_01_Jnt";
-	rename -uid "C0C140BE-4053-7558-764B-06919041AD3F";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Upper_Leg_Twist_Aim_LocW0" -dv 
-		1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 179.99989666164177 0 0 ;
-	setAttr ".rsrr" -type "double3" 0 0 179.99999999999994 ;
-	setAttr -k on ".w0";
 createNode joint -n "R_Upper_Leg_Twist_Corrective_Jnt" -p "R_Upper_Leg_Twist_01_Jnt";
 	rename -uid "9D2D8B7C-40BF-59D1-48FB-578D8B18E68A";
 	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
 	setAttr ".ove" yes;
 	setAttr ".ovc" 16;
 	setAttr ".t" -type "double3" 0 -6.9388939039072284e-18 1.1102230246251565e-16 ;
-	setAttr ".r" -type "double3" -17.999990463256836 0 179.99999999999994 ;
+	setAttr ".r" -type "double3" 0 2.8249000307521022e-30 179.99999999999994 ;
 	setAttr ".s" -type "double3" 1.0000000000000004 0.99999999999999867 1 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
@@ -12973,6 +12954,25 @@ createNode joint -n "R_Upper_Leg_Twist_Corrective_Jnt" -p "R_Upper_Leg_Twist_01_
 		 0.98673560920792724 -0.043362269919269336 -0.15643705145682002 0 0.15628621595536213 -0.0068680252516822426 0.98768793094352136 0
 		 -0.75032789672728673 5.3146099954617023 -0.034571699999999872 1;
 	setAttr ".radi" 0.1;
+createNode parentConstraint -n "R_Upper_Leg_Twist_01_Jnt_parentConstraint1" -p "R_Upper_Leg_Twist_01_Jnt";
+	rename -uid "7B6E0693-4F4A-9374-F4AE-D78496957CFF";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Upper_Leg_Twist_Aim_LocW0" -dv 
+		1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".rst" -type "double3" -8.8817841970012523e-16 0 0 ;
+	setAttr ".rsrr" -type "double3" -0.00016667183602223532 0 179.99999999999994 ;
+	setAttr -k on ".w0";
 createNode parentConstraint -n "R_Leg_01_RK_Jnt_parentConstraint1" -p "R_Leg_01_RK_Jnt";
 	rename -uid "DD584ACB-4EC5-521D-CBAF-CB86C7EE2760";
 	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Leg_01_IK_JntW0" -dv 1 -min 0 -at "double";
@@ -13157,11 +13157,15 @@ createNode joint -n "R_Leg_01_FK_Jnt" -p "R_Leg_Clav_Jnt";
 	setAttr ".radi" 0.2;
 createNode joint -n "R_Leg_02_FK_Jnt" -p "R_Leg_01_FK_Jnt";
 	rename -uid "60AE6C72-4DCD-1D57-EF3A-FB9AA4DB8E11";
+	setAttr ".r" -type "double3" 0 0 9.3428793767990803e-15 ;
+	setAttr -av ".rx";
+	setAttr -av ".ry";
+	setAttr -av ".rz";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr -k on ".dla";
 	setAttr ".jot" -type "string" "xzy";
-	setAttr ".jo" -type "double3" 8.4569855884713102e-17 7.837426677124052e-15 1.2364537409842948 ;
+	setAttr ".jo" -type "double3" 0 0 1.2364537409842948 ;
 	setAttr -k on ".jox";
 	setAttr -k on ".joy";
 	setAttr -k on ".joz";
@@ -13184,7 +13188,7 @@ createNode joint -n "R_Foot_01_FK_Jnt" -p "R_Leg_03_FK_Jnt";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr -k on ".dla";
 	setAttr ".jot" -type "string" "xzy";
-	setAttr ".jo" -type "double3" -1.7427793734149843 1.8152637575415702 -45.087378096870523 ;
+	setAttr ".jo" -type "double3" -1.7427793734149841 1.81526375754157 -45.08737809687053 ;
 	setAttr -k on ".jox";
 	setAttr -k on ".joy";
 	setAttr -k on ".joz";
@@ -13196,7 +13200,7 @@ createNode joint -n "R_Foot_02_FK_Jnt" -p "R_Foot_01_FK_Jnt";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr -k on ".dla";
 	setAttr ".jot" -type "string" "xzy";
-	setAttr ".jo" -type "double3" 2.4094325159631741e-13 -5.6520219731573753e-13 -46.176683553428425 ;
+	setAttr ".jo" -type "double3" 0 0 -46.176683553428425 ;
 	setAttr -k on ".jox";
 	setAttr -k on ".joy";
 	setAttr -k on ".joz";
@@ -13234,7 +13238,7 @@ createNode parentConstraint -n "R_Foot_02_FK_Jnt_parentConstraint1" -p "R_Foot_0
 		3.3306690738754696e-16 ;
 	setAttr ".tg[0].tor" -type "double3" 2.8436374796600804e-22 1.6615736837790544e-06 
 		6.3611093629270367e-15 ;
-	setAttr ".lr" -type "double3" 3.0717374457688649e-23 -1.9737119610556837e-14 9.5416640443905497e-14 ;
+	setAttr ".lr" -type "double3" -7.1512557499562614e-24 -1.9760211615939331e-14 8.2694421718051442e-14 ;
 	setAttr ".rst" -type "double3" -0.74758060674823179 4.8514509154440333e-07 1.1102230246251565e-16 ;
 	setAttr ".rsrr" -type "double3" 6.1488777465947194e-23 -3.8595318827912111e-22 -2.0709893388350728e-46 ;
 	setAttr ".int" 2;
@@ -13277,7 +13281,7 @@ createNode parentConstraint -n "R_Foot_01_FK_Jnt_parentConstraint1" -p "R_Foot_0
 		5.5511151231257827e-16 ;
 	setAttr ".tg[0].tor" -type "double3" -8.1501713712502619e-15 -1.7095481412866407e-14 
 		-1.4132347461581059e-14 ;
-	setAttr ".lr" -type "double3" -0.00013625848507278662 -0.00013407362122132142 -8.3996738550924654e-06 ;
+	setAttr ".lr" -type "double3" -0.00013625848507278662 -0.00013407362122142081 -8.3996738487344633e-06 ;
 	setAttr ".rst" -type "double3" 4.4408920985006262e-16 -1.3877787807814457e-17 -1.1102230246251565e-16 ;
 	setAttr ".rsrr" -type "double3" 7.7526020360673267e-15 1.7194873746662136e-14 2.5842006786891074e-14 ;
 	setAttr ".int" 2;
@@ -13551,6 +13555,7 @@ createNode scaleConstraint -n "Skeleton_scaleConstraint1" -p "Skeleton";
 	setAttr -k on ".w0";
 createNode transform -n "Deformers" -p "Scientist_Rig";
 	rename -uid "A00E6A10-4A1E-2065-C6CA-8C91B2583911";
+	setAttr ".v" no;
 createNode transform -n "IK_Dist_Loc_Grp" -p "Deformers";
 	rename -uid "2D8E1DB7-4B06-9EAF-56CC-5FB0DE428CD3";
 createNode transform -n "L_Arm_Ik_Dist_01_Loc" -p "IK_Dist_Loc_Grp";
@@ -14939,12 +14944,14 @@ createNode transform -n "R_Upper_Leg_Twist_Aim_Loc_Grp" -p "R_Upper_Leg_Twist_Ai
 	rename -uid "07AE96EB-4D5C-B066-2246-E7B690AF6A0F";
 createNode transform -n "R_Upper_Leg_Twist_Aim_Loc" -p "R_Upper_Leg_Twist_Aim_Loc_Grp";
 	rename -uid "7EC32490-4BB9-90AE-3A36-5DBB3E45B580";
+	setAttr ".t" -type "double3" -8.8817841970012523e-16 6.9388939039072284e-18 -1.1102230246251565e-16 ;
+	setAttr ".s" -type "double3" 1.0000000000000011 0.99999999999999822 1.0000000000000011 ;
 createNode locator -n "R_Upper_Leg_Twist_Aim_LocShape" -p "R_Upper_Leg_Twist_Aim_Loc";
 	rename -uid "8F37F40E-4B20-00E0-8239-0B9AB2576DF7";
 	setAttr -k off ".v";
 	setAttr ".los" -type "double3" 0.5 0.5 0.5 ;
 createNode aimConstraint -n "R_Upper_Leg_Twist_Aim_Loc_aimConstraint1" -p "R_Upper_Leg_Twist_Aim_Loc";
-	rename -uid "4D80FF26-4DB7-C262-8C18-EBA4D9D9F2CC";
+	rename -uid "196F318F-4B7C-0992-22C4-1F86216FE7DA";
 	addAttr -dcb 0 -ci true -sn "w0" -ln "R_Upper_Leg_Twist_Target_LocW0" -dv 1 -at "double";
 	setAttr -k on ".nds";
 	setAttr -k off ".v";
@@ -14968,7 +14975,7 @@ createNode locator -n "R_Upper_Leg_Twist_Target_LocShape" -p "R_Upper_Leg_Twist_
 	setAttr -k off ".v";
 	setAttr ".los" -type "double3" 0.5 0.5 0.5 ;
 createNode pointConstraint -n "R_Upper_Leg_Twist_Target_Loc_pointConstraint1" -p "R_Upper_Leg_Twist_Target_Loc";
-	rename -uid "2E81088C-4A45-CBB8-B077-DD810960837C";
+	rename -uid "64E53A6C-44D0-EA11-C685-56A5880638CD";
 	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Leg_02_RK_JntW0" -dv 1 -min 0 -at "double";
 	setAttr -k on ".nds";
 	setAttr -k off ".v";
@@ -14982,20 +14989,16 @@ createNode pointConstraint -n "R_Upper_Leg_Twist_Target_Loc_pointConstraint1" -p
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".rst" -type "double3" 1.9120370149612413 -2.7395447022016128e-13 6.6613381477509392e-16 ;
+	setAttr ".rst" -type "double3" 1.9120370149612413 -2.7394753132625738e-13 6.6613381477509392e-16 ;
 	setAttr -k on ".w0";
 createNode transform -n "R_Upper_Leg_Twist_Up_Loc" -p "R_Upper_Leg_Twist_Aim_Loc_Grp";
 	rename -uid "DEED1ED9-4B87-E5BE-78F9-30B26C590429";
-	setAttr ".t" -type "double3" 1.9120340003513898 0.99999930152007344 1.8035997482179766e-06 ;
-	setAttr -av ".tx";
-	setAttr -av ".ty";
-	setAttr -av ".tz";
 createNode locator -n "R_Upper_Leg_Twist_Up_LocShape" -p "R_Upper_Leg_Twist_Up_Loc";
 	rename -uid "7CBADB49-4B2D-751B-9EDA-E0BFCAAC8782";
 	setAttr -k off ".v";
 	setAttr ".los" -type "double3" 0.5 0.5 0.5 ;
 createNode parentConstraint -n "R_Upper_Leg_Twist_Up_Loc_parentConstraint1" -p "R_Upper_Leg_Twist_Up_Loc";
-	rename -uid "2FA6D762-49A4-E5F6-BF71-D080F694B4E6";
+	rename -uid "D393336F-4A31-BD05-8FDC-DE8A12A364CF";
 	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Upper_Leg_Twist_IK_01_JntW0" -dv 
 		1 -min 0 -at "double";
 	setAttr -k on ".nds";
@@ -15010,51 +15013,11 @@ createNode parentConstraint -n "R_Upper_Leg_Twist_Up_Loc_parentConstraint1" -p "
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".tg[0].tot" -type "double3" 1.9120336350450615 0.999999999999999 -9.9920072216264089e-16 ;
-	setAttr ".tg[0].tor" -type "double3" 0 180.00000000000006 0 ;
-	setAttr ".lr" -type "double3" 179.99989665755726 -3.7795533780443371e-11 179.99997906948181 ;
-	setAttr ".rst" -type "double3" -1.9120336350450535 1.0000000000000002 -5.5511151231257827e-16 ;
-	setAttr ".rsrr" -type "double3" 0 -2.6223979339225574e-15 0 ;
-	setAttr -k on ".w0";
-createNode parentConstraint -n "R_Upper_Leg_Twist_Aim_Loc_Grp_parentConstraint1" 
-		-p "R_Upper_Leg_Twist_Aim_Loc_Grp";
-	rename -uid "D4216B00-4F00-88A6-D62A-1C98D26968EC";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Leg_01_RK_JntW0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".tg[0].tot" -type "double3" 0 6.9388939039072284e-18 0 ;
-	setAttr ".tg[0].tor" -type "double3" 1.5129643732740948e-14 2.9420119330221605e-14 
-		8.181042327412512e-12 ;
-	setAttr ".lr" -type "double3" -90.000206684885569 -8.1772060860426994e-12 267.48374583595535 ;
-	setAttr ".rst" -type "double3" -0.7503278967272865 5.3146099954617014 -0.034571699999999983 ;
-	setAttr ".rsrr" -type "double3" -90.000206684885569 -8.1772060860426994e-12 267.48374583595535 ;
-	setAttr -k on ".w0";
-createNode scaleConstraint -n "R_Upper_Leg_Twist_Aim_Loc_Grp_scaleConstraint1" -p
-		 "R_Upper_Leg_Twist_Aim_Loc_Grp";
-	rename -uid "26373992-40A9-0ED5-D441-BD87ADE1230F";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Leg_01_RK_JntW0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" 1.9120366410145118 -1.0000029664881822 3.6074722152834582e-06 ;
+	setAttr ".tg[0].tor" -type "double3" -0.00020668488562920872 0 0 ;
+	setAttr ".lr" -type "double3" -2.4265706493099341e-20 0 0 ;
+	setAttr ".rst" -type "double3" 1.91203664101451 -1.000002966494689 2.2204460492503131e-16 ;
+	setAttr ".rsrr" -type "double3" -2.4265706493099341e-20 0 0 ;
 	setAttr -k on ".w0";
 createNode transform -n "R_Upper_Leg_Twist_Mid_Loc" -p "R_Upper_Leg_Twist_Aim_Loc_Grp";
 	rename -uid "CFB5B9F7-4119-1F53-8882-1582BBDC647E";
@@ -15063,7 +15026,7 @@ createNode locator -n "R_Upper_Leg_Twist_Mid_LocShape" -p "R_Upper_Leg_Twist_Mid
 	setAttr -k off ".v";
 	setAttr ".los" -type "double3" 0.5 0.5 0.5 ;
 createNode pointConstraint -n "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1" -p "R_Upper_Leg_Twist_Mid_Loc";
-	rename -uid "320B5F73-45F6-8403-A105-1C9E5DF2DE67";
+	rename -uid "DC6A1E23-405B-DC2F-57C2-F08C10D74321";
 	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Upper_Leg_Twist_Aim_LocW0" -dv 
 		1 -min 0 -at "double";
 	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "R_Upper_Leg_Twist_Target_LocW1" -dv 
@@ -15081,54 +15044,123 @@ createNode pointConstraint -n "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1" -p "R
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr -s 2 ".tg";
-	setAttr ".rst" -type "double3" 0.95601850748062045 -1.3697376566312869e-13 4.4408920985006262e-16 ;
+	setAttr ".rst" -type "double3" 0.95601850748061956 -1.3696682676922478e-13 3.3306690738754696e-16 ;
 	setAttr -k on ".w0";
 	setAttr -k on ".w1";
-createNode transform -n "R_Upper_Leg_Twist_Ik_Jnt_Grp" -p "R_Upper_Leg_Twist_Aim_Grp";
-	rename -uid "F68C5F57-4953-8271-AFE9-049CEC19210E";
-createNode joint -n "R_Upper_Leg_Twist_IK_01_Jnt" -p "R_Upper_Leg_Twist_Ik_Jnt_Grp";
-	rename -uid "726D15F8-4435-AE9B-DA00-638B0EBFB6D8";
+createNode parentConstraint -n "R_Upper_Leg_Twist_Aim_Loc_Grp_parentConstraint1" 
+		-p "R_Upper_Leg_Twist_Aim_Loc_Grp";
+	rename -uid "7D1A3006-468B-DE99-9F37-D8A9108C3268";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Leg_01_RK_JntW0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".lr" -type "double3" -90.000206684885569 -8.1772060860426994e-12 267.48374583595535 ;
+	setAttr ".rst" -type "double3" -0.7503278967272865 5.3146099954617014 -0.034571699999999976 ;
+	setAttr ".rsrr" -type "double3" -90.000206684885569 -8.1772060860426994e-12 267.48374583595535 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "R_Upper_Leg_Twist_Aim_Loc_Grp_scaleConstraint1" -p
+		 "R_Upper_Leg_Twist_Aim_Loc_Grp";
+	rename -uid "0F71B97B-4F2C-30E1-4999-7488EF6728D8";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Leg_01_RK_JntW0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -k on ".w0";
+createNode transform -n "R_Upper_Leg_Twist_IK_Jnt_Grp" -p "R_Upper_Leg_Twist_Aim_Grp";
+	rename -uid "CD9F4E33-403F-A089-FF0E-8FA5EE614046";
+	setAttr ".v" no;
+createNode joint -n "R_Upper_Leg_Twist_IK_01_Jnt" -p "R_Upper_Leg_Twist_IK_Jnt_Grp";
+	rename -uid "6381DAEE-4115-4FE9-C1C3-F4A0374C1DAC";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
 	setAttr ".ove" yes;
 	setAttr ".ovc" 14;
-	setAttr ".r" -type "double3" 89.999999999999957 2.0377113444251957e-14 -1.9545394528160055e-14 ;
+	setAttr ".t" -type "double3" 0 0 -2.2204460492503131e-16 ;
+	setAttr ".r" -type "double3" -8.5377366028501255e-07 -2.0759242640622556e-22 9.9148623466655757e-23 ;
 	setAttr ".s" -type "double3" 1.0000000000000004 0.99999999999999922 1 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr -k on ".dla";
 	setAttr ".jot" -type "string" "xzy";
-	setAttr ".jo" -type "double3" 0 2.0930518205762587e-05 0 ;
 	setAttr -k on ".jox";
 	setAttr -k on ".joy";
 	setAttr -k on ".joz";
 	setAttr ".is" -type "double3" 1.0000000000000004 1 1.0000000000000002 ;
+	setAttr ".bps" -type "matrix" -0.043902804277281778 -0.99903580705427808 1.4322327327496246e-13 0
+		 -3.6038536098254341e-06 1.5837183715876291e-07 -0.99999999999349254 0 0.99903580704777684 -0.043902804276996284 -3.6073317672667196e-06 0
+		 -0.7503278967272865 5.3146099954617014 -0.034571699999999976 1;
 	setAttr ".radi" 0.2;
 createNode joint -n "R_Upper_Leg_Twist_IK_02_Jnt" -p "R_Upper_Leg_Twist_IK_01_Jnt";
-	rename -uid "044B6581-4E87-274F-14E6-D785946DF828";
-	setAttr ".t" -type "double3" 0.95601849973796238 6.9388939039072284e-18 -3.3306690738754696e-16 ;
+	rename -uid "06199ABC-49FD-DBA7-6484-428F04AF91B7";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".t" -type "double3" 1.9120370149612431 4.649058915617843e-16 -2.2204460492503131e-16 ;
 	setAttr ".s" -type "double3" 1.0000000000000007 0.99999999999999878 1.0000000000000009 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr -k on ".dla";
 	setAttr ".jot" -type "string" "xzy";
-	setAttr ".jo" -type "double3" 0 0 2.5536844141628787e-05 ;
 	setAttr -k on ".jox";
 	setAttr -k on ".joy";
 	setAttr -k on ".joz";
 	setAttr -av ".is" -type "double3" 1.0000000000000004 0.99999999999999911 1 ;
 	setAttr -av ".is";
+	setAttr ".bps" -type "matrix" -0.043892659151327222 -0.99880317529578799 -0.021578959467038292 0
+		 0.00094377381955900906 0.02155831152178728 -0.99976714713742354 0 0.99903580704777772 -0.043902804276996325 -3.6073317672667229e-06 0
+		 -0.83427168356604819 3.4044165531022452 -0.034571699999726133 1;
 	setAttr ".radi" 0.2;
 createNode ikEffector -n "effector12" -p "R_Upper_Leg_Twist_IK_01_Jnt";
-	rename -uid "E9888376-4A91-E45B-9E82-B79004B5EEA7";
+	rename -uid "4E91D329-4131-E62B-C15D-CAB40CEDA955";
 	setAttr ".v" no;
 	setAttr ".hd" yes;
-createNode ikHandle -n "R_Upper_Leg_Twist_IK_Handle" -p "R_Upper_Leg_Twist_Ik_Jnt_Grp";
-	rename -uid "F91CD954-47EC-EEE8-8E31-20B77B251EC2";
-	setAttr ".r" -type "double3" 90.000000000001762 87.483745832067356 -179.99999999999855 ;
-	setAttr ".s" -type "double3" 1 0.99999999999999967 1.0000000000000002 ;
-	setAttr ".pv" -type "double3" 9.7483281215899327e-17 -2.0000000000000004 1.264873898472987e-15 ;
+createNode parentConstraint -n "R_Upper_Leg_Twist_IK_Jnt_Grp_parentConstraint1" -p
+		 "R_Upper_Leg_Twist_IK_Jnt_Grp";
+	rename -uid "47295939-49AB-2B10-9BEB-288D7C10E5E9";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Leg_Clav_JntW0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" -0.36170875576903772 7.7021722333370235e-16 
+		3.3306690738754696e-16 ;
+	setAttr ".tg[0].tor" -type "double3" -1.5092525902268753e-14 2.0930518195147173e-05 
+		-179.99999999999997 ;
+	setAttr ".lr" -type "double3" -89.999999999999929 -6.361109362927032e-15 -92.516254167932601 ;
+	setAttr ".rst" -type "double3" -0.75032789672728639 5.3146099954617014 -0.034571699999999969 ;
+	setAttr ".rsrr" -type "double3" -89.999999999999929 -6.361109362927032e-15 -92.516254167932601 ;
+	setAttr -k on ".w0";
+createNode ikHandle -n "R_Upper_Leg_Twist_IK_Handle" -p "R_Upper_Leg_Twist_IK_Jnt_Grp";
+	rename -uid "0BB3B4A2-41A6-F63E-4C72-7B9054A521B3";
+	setAttr ".r" -type "double3" -89.99999999999855 -87.483745832067399 179.99999999999855 ;
+	setAttr ".s" -type "double3" 1 0.99999999999999967 1.0000000000000007 ;
+	setAttr ".pv" -type "double3" 2.777877170053031e-16 -2.0000000000000013 2.9802323319502321e-08 ;
 	setAttr ".roc" yes;
 createNode pointConstraint -n "R_Upper_Leg_Twist_IK_Handle_pointConstraint1" -p "R_Upper_Leg_Twist_IK_Handle";
-	rename -uid "D26CF040-42E8-910D-D347-24B9C8B88F48";
+	rename -uid "C1DE1902-4C2D-01C5-15A6-41A98B5E9325";
 	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Leg_02_RK_JntW0" -dv 1 -min 0 -at "double";
 	setAttr -k on ".nds";
 	setAttr -k off ".v";
@@ -15142,37 +15174,10 @@ createNode pointConstraint -n "R_Upper_Leg_Twist_IK_Handle_pointConstraint1" -p 
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".rst" -type "double3" 1.9120370149612422 2.7383650902379486e-13 -1.2974787910735586e-10 ;
+	setAttr ".rst" -type "double3" -0.83427168356604819 3.4044165531022452 -0.034571699999726133 ;
 	setAttr -k on ".w0";
-createNode parentConstraint -n "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1" -p
-		 "R_Upper_Leg_Twist_Ik_Jnt_Grp";
-	rename -uid "5FB53AE1-48B3-0CA4-E849-B79683422433";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Leg_Clav_JntW0" -dv 1 -min 0 -at "double";
-	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "R_Upper_Leg_Twist_Aim_Loc_GrpW1" -dv 
-		1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -s 2 ".tg";
-	setAttr ".tg[0].tot" -type "double3" -0.36170875576903772 7.7021722333370235e-16 
-		3.3306690738754696e-16 ;
-	setAttr ".tg[0].tor" -type "double3" 0 179.99997906948178 2.5444437451708134e-14 ;
-	setAttr ".lr" -type "double3" 179.99989665755723 1.9439678965548395e-09 -92.51625416598867 ;
-	setAttr ".rst" -type "double3" -0.7503278967272865 5.3146099954616979 -0.034571700000000337 ;
-	setAttr ".rsrr" -type "double3" 90 -7.3152757673660895e-14 -2.5162437026735374 ;
-	setAttr -k on ".w0";
-	setAttr -k on ".w1";
-createNode scaleConstraint -n "R_Upper_Leg_Twist_Ik_Jnt_Grp_scaleConstraint1" -p "R_Upper_Leg_Twist_Ik_Jnt_Grp";
-	rename -uid "CB102E86-4755-3B55-4128-0ABD11BCED16";
+createNode scaleConstraint -n "R_Upper_Leg_Twist_IK_Jnt_Grp_scaleConstraint1" -p "R_Upper_Leg_Twist_IK_Jnt_Grp";
+	rename -uid "65A10441-4D92-FA35-213B-118F3780A364";
 	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Leg_Clav_JntW0" -dv 1 -min 0 -at "double";
 	setAttr -k on ".nds";
 	setAttr -k off ".v";
@@ -25553,7 +25558,7 @@ createNode script -n "uiConfigurationScriptNode";
 		+ "            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n"
 		+ "            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Persp View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Persp View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n"
 		+ "            -camera \"|persp\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 1\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 1\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n"
-		+ "            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 0\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n"
+		+ "            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n"
 		+ "            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1108\n            -height 1043\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n"
 		+ "\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"ToggledOutliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"ToggledOutliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n            -docTag \"isolOutln_fromSeln\" \n            -showShapes 0\n            -showAssignedMaterials 0\n            -showTimeEditor 1\n            -showReferenceNodes 1\n            -showReferenceMembers 1\n            -showAttributes 0\n            -showConnected 0\n            -showAnimCurvesOnly 0\n            -showMuteInfo 0\n            -organizeByLayer 1\n            -organizeByClip 1\n            -showAnimLayerWeight 1\n            -autoExpandLayers 1\n            -autoExpand 0\n            -showDagOnly 1\n            -showAssets 1\n            -showContainedOnly 1\n            -showPublishedAsConnected 0\n            -showParentContainers 0\n            -showContainerContents 1\n"
 		+ "            -ignoreDagHierarchy 0\n            -expandConnections 0\n            -showUpstreamCurves 1\n            -showUnitlessCurves 1\n            -showCompounds 1\n            -showLeafs 1\n            -showNumericAttrsOnly 0\n            -highlightActive 1\n            -autoSelectNewObjects 0\n            -doNotSelectNewObjects 0\n            -dropIsParent 1\n            -transmitFilters 0\n            -setFilter \"defaultSetFilter\" \n            -showSetMembers 1\n            -allowMultiSelection 1\n            -alwaysToggleSelect 0\n            -directSelect 0\n            -isSet 0\n            -isSetMember 0\n            -showUfeItems 1\n            -displayMode \"DAG\" \n            -expandObjects 0\n            -setsIgnoreFilters 1\n            -containersIgnoreFilters 0\n            -editAttrName 0\n            -showAttrValues 0\n            -highlightSecondary 0\n            -showUVAttrsOnly 0\n            -showTextureNodesOnly 0\n            -attrAlphaOrder \"default\" \n            -animLayerFilterOptions \"allAffecting\" \n            -sortOrder \"none\" \n"
@@ -25582,8 +25587,8 @@ createNode script -n "uiConfigurationScriptNode";
 		+ "                -lowQualityLighting 0\n                -maximumNumHardwareLights 0\n                -occlusionCulling 0\n                -shadingModel 0\n                -useBaseRenderer 0\n                -useReducedRenderer 0\n                -smallObjectCulling 0\n                -smallObjectThreshold -1 \n                -interactiveDisableShadows 0\n                -interactiveBackFaceCull 0\n                -sortTransparent 1\n                -controllers 1\n                -nurbsCurves 1\n                -nurbsSurfaces 1\n                -polymeshes 1\n                -subdivSurfaces 1\n                -planes 1\n                -lights 1\n                -cameras 1\n                -controlVertices 1\n                -hulls 1\n                -grid 1\n                -imagePlane 1\n                -joints 1\n                -ikHandles 1\n                -deformers 1\n                -dynamics 1\n                -particleInstancers 1\n                -fluids 1\n                -hairSystems 1\n                -follicles 1\n                -nCloths 1\n"
 		+ "                -nParticles 1\n                -nRigids 1\n                -dynamicConstraints 1\n                -locators 1\n                -manipulators 1\n                -pluginShapes 1\n                -dimensions 1\n                -handles 1\n                -pivots 1\n                -textures 1\n                -strokes 1\n                -motionTrails 1\n                -clipGhosts 1\n                -bluePencil 1\n                -greasePencils 0\n                -shadows 0\n                -captureSequenceNumber -1\n                -width 0\n                -height 0\n                -sceneRenderFilter 0\n                -displayMode \"centerEye\" \n                -viewColor 0 0 0 1 \n                -useCustomBackground 1\n                $editorName;\n            stereoCameraView -e -viewSelected 0 $editorName;\n            stereoCameraView -e \n                -pluginObjects \"gpuCacheDisplayFilter\" 1 \n                $editorName; };\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\tif ($useSceneConfig) {\n"
 		+ "        string $configName = `getPanel -cwl (localizedPanelLabel(\"Current Layout\"))`;\n        if (\"\" != $configName) {\n\t\t\tpanelConfiguration -edit -label (localizedPanelLabel(\"Current Layout\")) \n\t\t\t\t-userCreated false\n\t\t\t\t-defaultImage \"vacantCell.xP:/\"\n\t\t\t\t-image \"\"\n\t\t\t\t-sc false\n\t\t\t\t-configString \"global string $gMainPane; paneLayout -e -cn \\\"single\\\" -ps 1 100 100 $gMainPane;\"\n\t\t\t\t-removeAllPanels\n\t\t\t\t-ap false\n\t\t\t\t\t(localizedPanelLabel(\"Persp View\")) \n\t\t\t\t\t\"modelPanel\"\n"
-		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 1\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 1\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 0\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1108\\n    -height 1043\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
-		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 1\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 1\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 0\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1108\\n    -height 1043\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 1\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 1\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1108\\n    -height 1043\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 1\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 1\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1108\\n    -height 1043\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
 		+ "\t\t\t\t$configName;\n\n            setNamedPanelLayout (localizedPanelLabel(\"Current Layout\"));\n        }\n\n        panelHistory -e -clear mainPanelHistory;\n        sceneUIReplacement -clear;\n\t}\n\n\ngrid -spacing 5 -size 12 -divisions 5 -displayAxes yes -displayGridLines yes -displayDivisionLines yes -displayPerspectiveLabels no -displayOrthographicLabels no -displayAxesBold yes -perspectiveLabelPosition axis -orthographicLabelPosition edge;\nviewManip -drawCompass 0 -compassAngle 0 -frontParameters \"\" -homeParameters \"\" -selectionLockParameters \"\";\n}\n");
 	setAttr ".st" 3;
 createNode script -n "sceneConfigurationScriptNode";
@@ -26632,9 +26637,6 @@ createNode multiplyDivide -n "R_Upper_Leg_Twist_MD";
 createNode unitConversion -n "unitConversion22";
 	rename -uid "42F17B83-4115-8C41-468D-65AA77CAC29D";
 	setAttr ".cf" 57.295779513082323;
-createNode unitConversion -n "unitConversion23";
-	rename -uid "05C2F7DB-4F21-624A-76A4-78A641135569";
-	setAttr ".cf" 0.017453292519943295;
 createNode multiplyDivide -n "R_Upper_Leg_TwistCorrective_MD";
 	rename -uid "E3F1C30D-49E3-BD93-FDD8-E0AD55985FA6";
 	setAttr ".i2" -type "float3" -0.1 1 1 ;
@@ -28974,7 +28976,7 @@ createNode skinCluster -n "skinCluster1";
 		30 0.0013770340000000001
 		4 8 0.89447480499999998 26 0.097849499000000006 28 0.0032720929999999998 
 		30 0.0044036029999999999;
-	setAttr ".wl[1068:1188].w"
+	setAttr ".wl[1068:1186].w"
 		4 8 0.99152378299999999 26 0.0038855790000000001 28 0.0023740969999999999 
 		30 0.0022165409999999998
 		4 8 0.98240556499999998 26 0.014732633 28 0.0010718730000000001 
@@ -29116,8 +29118,9 @@ createNode skinCluster -n "skinCluster1";
 		66 0.32861278599999999 68 0.179438392
 		4 56 0.268502187 57 0.42458865100000009 66 0.24260378499999999 
 		68 0.064305376999999997
-		5 0 0.18864626700000001 1 0.012036058000000001 56 0.74890261100000011 
-		57 0.050124116000000003 66 0.00029094800000000002
+		7 0 0.18864626700000001 1 0.012036058000000001 56 0.748902611 
+		57 0.025062058000000002 66 0.00014547400000000001 69 0.025062058000000002 
+		70 0.00014547400000000001
 		6 0 0.17102505100000001 1 0.011318352 56 0.64195369899999999 
 		57 0.15507417300000001 66 0.020628418999999999 68 3.0600000000000001e-07
 		6 0 0.15447322699999999 1 0.010572732 56 0.59056520400000012 
@@ -29136,16 +29139,18 @@ createNode skinCluster -n "skinCluster1";
 		57 0.34652075799999998 66 0.034176878000000001
 		5 0 0.19548811499999999 1 0.011091228999999999 56 0.51864952199999992 
 		57 0.26226382799999998 66 0.012507305999999999
-		4 0 0.234586247 1 0.012545865 56 0.61992461300000001 57 
-		0.132943275
+		5 0 0.234586247 1 0.012545865 56 0.61992461399999998 57 
+		0.066471637 69 0.066471637
 		5 0 0.001106994 56 0.144872377 57 0.41431856699999997 66 
 		0.22548992400000001 68 0.214212138
 		4 56 0.28345586299999997 57 0.43006905899999992 66 0.15389174999999999 
 		68 0.132583328
-		5 0 0.00065653499999999997 56 0.7537143850000001 57 0.24512705200000001 
-		66 0.00043323199999999997 68 6.8795999999999997e-05
-		4 56 0.705339151 57 0.26637245500000001 66 0.028279024999999999 
-		68 9.3689999999999996e-06
+		8 0 0.00065653499999999997 56 0.75371438499999999 57 0.12256352600000001 
+		66 0.00021661599999999999 68 3.4397999999999998e-05 69 0.12256352600000001 
+		70 0.00021661599999999999 78 3.4397999999999998e-05
+		7 56 0.70533915400000025 57 0.13318622699999999 66 0.014139512 
+		68 4.6840000000000004e-06 69 0.13318622699999999 70 0.014139512 78 
+		4.6840000000000004e-06
 		4 56 0.44658396399999994 57 0.43651445700000002 66 0.115160211 
 		68 0.0017413680000000001
 		4 56 0.48720013600000006 57 0.41456671699999997 66 0.076362457999999994 
@@ -29172,22 +29177,23 @@ createNode skinCluster -n "skinCluster1";
 		3 2 0.99966657999999997 6 0.00016671000000000001 31 0.00016671000000000001
 		4 0 0.016283004 1 0.049942974000000001 2 0.93375873600000003 
 		56 1.5285999999999999e-05
-		4 56 0.71508556299999992 57 0.26489638999999998 66 0.019923329 
-		68 9.4717999999999997e-05
+		7 56 0.71508556400000012 57 0.13244819499999999 66 0.0099616640000000003 
+		68 4.7358999999999998e-05 69 0.13244819499999999 70 0.0099616640000000003 
+		78 4.7358999999999998e-05
 		5 0 0.026640285 1 0.073341730999999993 2 0.888008872 6 
 		2.8619999999999999e-06 56 0.01200625
 		5 0 0.039889834999999998 1 0.087538699999999997 2 0.86951627499999995 
 		6 0.0025795179999999998 56 0.00047567200000000001
 		4 0 0.122417356 1 0.20704879300000001 2 0.66910587700000002 
 		56 0.001427974
-		6 0 0.011004496000000001 1 0.022087648000000001 2 0.83179782000000002 
-		6 0.13113279999999999 28 0.0037729249999999999 56 0.00020431099999999999
+		4 0 0.011004496000000001 1 0.022087648000000001 2 0.83179782000000002 
+		6 0.13113279999999999;
+	setAttr ".wl[1186:1283].w"
+		2 28 0.0037729249999999999 56 0.00020431099999999999
 		6 0 0.011358976 1 0.021260610999999999 2 0.86803266300000004 
 		6 0.098888816000000004 28 3.2533000000000002e-05 56 0.00042640100000000003
-		4 0 0.041609726999999999 1 0.080337067999999998 2 0.87292055400000002 
-		6 0.0043293339999999998;
-	setAttr ".wl[1188:1284].w"
-		1 56 0.00080331700000000001
+		5 0 0.041609726999999999 1 0.080337067999999998 2 0.87292055400000002 
+		6 0.0043293339999999998 56 0.00080331700000000001
 		6 0 0.0095464699999999996 1 0.021933030999999999 2 0.85322410800000004 
 		6 0.115065609 28 0.000125845 56 0.000104937
 		4 0 0.102272681 1 0.16791690300000001 2 0.726117448 56 
@@ -29382,13 +29388,14 @@ createNode skinCluster -n "skinCluster1";
 		8 56 9.9590000000000007e-06 57 4.0000000000000001e-08 59 8.7282999999999998e-05 
 		61 0.000178617 62 5.9100000000000004e-07 64 0.99972205399999992 66 
 		3.4e-08 68 1.4219999999999999e-06
-		8 56 0.0012245940000000001 57 1.0645000000000001e-05 59 0.01541384 
-		61 0.029816069000000001 62 0.000117724 64 0.95306412000000007 66 
-		8.7159999999999992e-06 68 0.000344292
-		5 56 0.00083282500000000004 57 8.6999999999999997e-06 59 0.0096407929999999999 
-		61 0.017884375000000001 62 0.000137871;
-	setAttr ".wl[1284:1424].w"
-		3 64 0.97122350000000013 66 7.0550000000000002e-06 68 0.00026488100000000001
+		1 56 0.0012245940000000001;
+	setAttr ".wl[1283:1421].w"
+		7 57 1.0645000000000001e-05 59 0.01541384 61 0.029816069000000001 
+		62 0.000117724 64 0.95306412000000007 66 8.7159999999999992e-06 68 
+		0.000344292
+		8 56 0.00083282500000000004 57 8.6999999999999997e-06 59 0.0096407929999999999 
+		61 0.017884375000000001 62 0.000137871 64 0.97122350000000013 66 
+		7.0550000000000002e-06 68 0.00026488100000000001
 		8 56 5.8131000000000003e-05 57 3.4299999999999999e-07 59 0.00041969300000000001 
 		61 0.62254701999999995 62 0.00039408899999999997 64 0.37656983599999999 
 		66 2.8000000000000002e-07 68 1.0608000000000001e-05
@@ -29619,14 +29626,14 @@ createNode skinCluster -n "skinCluster1";
 		3 2 0.208655276 6 0.43641334000000004 28 0.35493138400000002
 		3 2 0.22222133699999999 6 0.42307635700000007 28 0.35470230600000002
 		3 6 0.036303614999999997 28 0.591479596 30 0.37221678899999999
-		4 2 0.0072894969999999998 6 0.209602013 28 0.75580271099999996 
-		30 0.027305778999999999
+		1 2 0.0072894969999999998;
+	setAttr ".wl[1421:1552].w"
+		3 6 0.209602013 28 0.75580271099999996 30 0.027305778999999999
 		4 2 0.0027146850000000001 6 0.19698987900000001 28 0.78983642399999998 
 		30 0.010459012
 		3 6 0.038066315000000003 28 0.63324125799999997 30 0.32869242700000001
-		2 2 0.0034418560000000001 6 0.194824038;
-	setAttr ".wl[1424:1558].w"
-		2 28 0.78763166399999995 30 0.014102442
+		4 2 0.0034418560000000001 6 0.194824038 28 0.78763166399999995 
+		30 0.014102442
 		4 2 0.0023715139999999999 6 0.19754703500000001 28 0.735744803 
 		30 0.064336647999999996
 		3 2 0.233644042 6 0.41243089599999988 28 0.35392506200000001
@@ -29794,8 +29801,9 @@ createNode skinCluster -n "skinCluster1";
 		68 0.13212107200000001
 		4 56 0.45901515700000001 57 0.42335240499999999 66 0.093007190000000003 
 		68 0.024625247999999999
-		4 56 0.71710251599999997 57 0.277061471 66 0.0054559359999999998 
-		68 0.00038007699999999999
+		7 56 0.71710251800000013 57 0.13853073499999999 66 0.0027279679999999999 
+		68 0.00019003800000000001 69 0.13853073499999999 70 0.0027279679999999999 
+		78 0.00019003800000000001
 		5 0 3.6839999999999998e-06 56 0.038295915 57 0.27072211400000001 
 		66 0.314975106 68 0.37600318100000002
 		5 0 0.0042040180000000003 56 0.114709409 57 0.39561226100000008 
@@ -29820,15 +29828,14 @@ createNode skinCluster -n "skinCluster1";
 		2 2 0.95320909300000001 6 0.046790907
 		3 2 0.99848181200000008 6 0.00075909399999999998 31 0.00075909399999999998
 		3 2 0.78604659600000004 6 0.182894268 28 0.031059136000000001
-		3 2 0.89224356900000001 6 0.10708532 28 0.00067111099999999995
+		3 2 0.89224356900000001 6 0.10708532 28 0.00067111099999999995;
+	setAttr ".wl[1553:1671].w"
 		2 2 0.95865775100000006 6 0.041342248999999998
 		3 2 0.99982904399999994 6 8.5477999999999997e-05 31 8.5477999999999997e-05
 		3 2 0.70625980799999999 6 0.25976658200000002 28 0.033973610000000001
 		3 2 0.9926700799999999 6 0.0036649600000000001 31 0.0036649600000000001
 		2 2 0.92334074899999996 6 0.076659250999999998
-		2 2 0.81316363899999999 6 0.18337704499999999;
-	setAttr ".wl[1558:1698].w"
-		1 28 0.003459316
+		3 2 0.81316363899999999 6 0.18337704499999999 28 0.003459316
 		3 2 0.56717102000000008 6 0.348207604 28 0.084621375999999998
 		3 2 0.29171139699999998 6 0.47257271100000003 28 0.23571589200000001
 		3 2 0.13929670599999999 6 0.45311115499999999 28 0.40759213900000002
@@ -29938,8 +29945,9 @@ createNode skinCluster -n "skinCluster1";
 		4 2 0.80134126899999991 3 0.054036555 6 0.14184881899999999 
 		28 0.0027733570000000002
 		3 2 0.90803165699999999 3 0.037309113999999997 6 0.054659228999999997
-		4 56 0.70847922899999993 57 0.25655718100000002 66 0.034946965000000003 
-		68 1.6625000000000001e-05
+		7 56 0.70847923200000018 57 0.12827859 66 0.017473481999999999 
+		68 8.3119999999999994e-06 69 0.12827859 70 0.017473481999999999 78 
+		8.3119999999999994e-06
 		4 56 0.49895944999999997 57 0.37979748400000002 66 0.119000125 
 		68 0.002242941
 		4 56 0.29081824299999998 57 0.42967746099999993 66 0.23750113 
@@ -29950,9 +29958,10 @@ createNode skinCluster -n "skinCluster1";
 		66 0.13501875599999999 68 0.00058432600000000003
 		5 0 0.050804593000000002 56 0.43859777300000002 57 0.44515742199999986 
 		66 0.065439654999999999 68 5.5700000000000002e-07
-		4 0 0.074424324 56 0.67676309700000004 57 0.24083211900000001 
-		66 0.00798046
-		3 0 0.051914832000000001 56 0.80439826299999995 57 0.143686905
+		6 0 0.074424324 56 0.67676309800000012 57 0.12041605900000001 
+		66 0.00399023 69 0.12041605900000001 70 0.00399023
+		4 0 0.051914832000000001 56 0.80439826400000003 57 0.071843452000000002 
+		69 0.071843452000000002
 		5 0 0.050759182999999999 56 0.68241178800000002 57 0.230506766 
 		66 0.036108787000000003 68 0.00021347599999999999
 		5 0 0.049541502000000001 56 0.53975586100000006 57 0.310636988 
@@ -29980,47 +29989,86 @@ createNode skinCluster -n "skinCluster1";
 		3 2 0.78797243800000005 3 0.15642687499999999 6 0.055600687000000003
 		2 2 0.88796208799999998 6 0.112037912
 		2 2 0.87007509599999999 6 0.12992490400000001
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		2 0 0.00020528000000000001 56 0.99979472000000003
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		2 0 0.018136731999999999 56 0.98186326800000001
-		2 0 0.027938102999999999 56 0.97206189700000001
-		2 0 0.0056902690000000004 56 0.99430973099999997
-		2 0 0.029388456 56 0.97061154400000005
-		3 56 0.99416734299999998 57 0.0058317120000000002 66 9.4499999999999995e-07
-		3 0 0.20747986500000001 1 0.013730913000000001 56 0.778789222
-		3 0 0.20443481399999999 1 0.013992292 56 0.78157289400000007
-		3 0 0.24051618599999999 1 0.017819340999999999 56 0.74166447299999994
-		3 0 0.28120599000000002 1 0.020968826999999999 56 0.69782518299999996
-		3 0 0.29199479 1 0.024939492000000001 56 0.68306571800000004
-		3 0 0.28725157299999998 1 0.022314156000000002 56 0.69043427099999999
-		3 0 0.29009964900000001 1 0.018456527 56 0.69144382400000004
-		3 0 0.27899788800000003 1 0.016293722 56 0.70470838999999996
-		3 0 0.26955368699999999 1 0.01529342 56 0.71515289300000007
-		2 0 0.0075832249999999999 56 0.99241677500000003
-		1 56 1
-		4 56 0.87039872100000004 57 0.12956426400000001 66 3.7014000000000002e-05 
-		68 1.0000000000000001e-09
-		2 56 0.92237057300000003 57 0.077629427000000001
-		4 0 0.206933014 1 0.012323987999999999 56 0.78039036400000006 
-		57 0.000352634
+		5 56 0.0020966719999999999 69 0.17025220599999999 70 0.170007728 
+		71 0.043764463000000003 78 0.61387893100000002
+		5 56 0.001302823 69 0.19852950699999999 70 0.17619059400000001 
+		71 0.016415513 78 0.60756156299999997
+		5 56 0.002831999 69 0.207186653 70 0.14328983000000001 71 
+		0.014904956 78 0.63178656199999994
+		5 56 0.0046588139999999998 69 0.182114521 70 0.148639513 71 
+		0.020228982 78 0.64435816999999995
+		5 56 0.005642958 69 0.12802223700000001 70 0.17046607 71 0.0063110420000000002 
+		78 0.68955769300000003
+		5 56 0.003526422 69 0.147549333 70 0.17252582699999999 71 
+		0.028382804000000001 78 0.64801561399999996
+		5 56 0.0064286969999999997 69 0.15384492399999999 70 0.14906064299999999 
+		71 0.0043237600000000003 78 0.68634197600000002
+		5 56 0.0015336670000000001 69 0.22882346000000001 70 0.14315218800000001 
+		71 0.0035731180000000001 78 0.62291756700000001
+		5 56 0.00057014499999999998 69 0.24603671299999999 70 0.18441322700000001 
+		71 0.0036523010000000002 78 0.56532761399999998
+		4 56 0.026747045000000001 69 0.322022855 70 0.29913522999999997 
+		78 0.35209487000000006
+		4 56 0.047423647999999999 69 0.35916597000000006 70 0.28126033 
+		78 0.31215005200000001
+		5 56 0.056325031999999997 69 0.30883286799999998 70 0.19535407799999999 
+		71 2.0035999999999999e-05 78 0.43946798599999992
+		5 56 0.035297056 69 0.27904913399999998 70 0.221893758 71 
+		1.08e-07 78 0.46375994400000004
+		5 0 5.1490000000000002e-06 56 0.025079687999999999 69 0.27399168200000001 
+		70 0.32904085199999999 78 0.37188262900000002
+		4 56 0.016697930999999999 69 0.29334459299999999 70 0.31329182900000002 
+		78 0.3766656470000001
+		4 56 0.030500016000000001 69 0.25995842499999999 70 0.251005547 
+		78 0.45853601200000005
+		4 56 0.077650072000000001 69 0.34961160000000002 70 0.18050370700000001 
+		78 0.39223462099999995
+		4 56 0.121988871 69 0.35654192999999995 70 0.24929954100000001 
+		78 0.27216965799999998
+		4 56 0.11776639899999999 69 0.47462751199999992 70 0.300408921 
+		78 0.107197168
+		4 56 0.260590023 69 0.46707423000000003 70 0.23310940099999999 
+		78 0.039226346000000002
+		5 0 0.0015344029999999999 56 0.083067603000000004 69 0.40851816899999999 
+		70 0.29238030599999998 78 0.214499519
+		5 0 0.0028989049999999998 56 0.10086279500000001 69 0.41825463400000007 
+		70 0.35604999500000001 78 0.12193367099999999
+		5 0 0.00053799100000000003 56 0.094007927000000005 69 0.44753566 
+		70 0.33186509400000003 78 0.12605332799999999
+		5 0 0.0030571090000000001 56 0.100967048 69 0.38792466500000006 
+		70 0.32861278599999999 78 0.179438392
+		4 56 0.268502187 69 0.42458865100000009 70 0.24260378499999999 
+		78 0.064305376999999997
+		6 0 0.17102505100000001 1 0.011318352 56 0.64195369899999999 
+		69 0.15507417300000001 70 0.020628418999999999 78 3.0600000000000001e-07
+		1 0 0.15447322699999999;
+	setAttr ".wl[1671:1768].w"
+		5 1 0.010572732 56 0.59056520400000012 69 0.20699999599999999 
+		70 0.037388725999999997 78 1.15e-07
+		5 0 0.17062551500000001 1 0.012641286999999999 56 0.526147056 
+		69 0.24584430700000001 70 0.044741835000000001
+		5 0 0.19898577000000001 1 0.014837871000000001 56 0.49379204499999996 
+		69 0.24603659 70 0.046347724
+		6 0 0.18444458 1 0.015753547999999999 56 0.43147266400000001 
+		69 0.32072420099999999 70 0.047604893000000002 78 1.14e-07
+		6 0 0.17540461199999999 1 0.013625707000000001 56 0.421600325 
+		69 0.33908733699999999 70 0.050261961000000001 78 2.0058e-05
+		6 0 0.17811633599999999 1 0.011331999000000001 56 0.42453495300000005 
+		69 0.33903308799999998 70 0.046978159999999998 78 5.4639999999999997e-06
+		5 0 0.17278405099999999 1 0.010090740000000001 56 0.43642757300000001 
+		69 0.34652075799999998 70 0.034176878000000001
+		5 0 0.19548811499999999 1 0.011091228999999999 56 0.51864952199999992 
+		69 0.26226382799999998 70 0.012507305999999999
+		5 0 0.001106994 56 0.144872377 69 0.41431856700000008 70 
+		0.22548992400000001 78 0.214212138
+		4 56 0.28345586299999997 69 0.43006905900000003 70 0.15389174999999999 
+		78 0.132583328
+		4 56 0.44658396399999994 69 0.43651445700000002 70 0.115160211 
+		78 0.0017413680000000001
+		4 56 0.48720013600000006 69 0.41456671699999997 70 0.076362457999999994 
+		78 0.021870688999999999
+		5 0 0.182844646 1 0.010889394 56 0.68954777700000003 69 
+		0.10963047300000001 70 0.0070877099999999997
 		5 0 0.013880791 1 0.039351311999999999 2 0.92840060099999999 
 		31 0.018339564999999999 56 2.7730999999999999e-05
 		4 0 0.052100502999999999 1 0.13334816299999999 2 0.80811958399999995 
@@ -30049,8 +30097,7 @@ createNode skinCluster -n "skinCluster1";
 		5 0 0.041609726999999999 1 0.080337067999999998 2 0.87292055400000002 
 		31 0.0043293339999999998 56 0.00080331700000000001
 		6 0 0.0095464699999999996 1 0.021933030999999999 2 0.85322410800000004 
-		31 0.115065609 53 0.000125845 56 0.000104937;
-	setAttr ".wl[1699:1962].w"
+		31 0.115065609 53 0.000125845 56 0.000104937
 		4 0 0.102272681 1 0.16791690300000001 2 0.726117448 56 
 		0.003692968
 		4 0 0.11680336199999999 1 0.18841765799999999 2 0.69262162300000008 
@@ -30061,8 +30108,8 @@ createNode skinCluster -n "skinCluster1";
 		31 0.078161510000000003 53 0.002207615 56 0.00034251000000000003
 		5 0 0.0066034839999999997 1 0.016929907000000001 2 0.94051365100000006 
 		31 0.03558327 56 0.00036968800000000002
-		4 56 0.86046127000000006 57 0.13891831599999999 66 0.000619518 
-		68 8.9599999999999998e-07
+		4 56 0.4827285939999999 69 0.38945850799999998 70 0.122936617 
+		78 0.0048762809999999997
 		2 2 0.97027219899999995 31 0.029727801000000002
 		4 0 0.124252486 1 0.22833863500000001 2 0.61172844199999998 
 		56 0.035680437000000002
@@ -30127,182 +30174,346 @@ createNode skinCluster -n "skinCluster1";
 		3 2 0.71681675199999995 3 0.26404017800000001 31 0.019143070000000002
 		3 2 0.83955360499999998 3 0.159917858 31 0.00052853700000000004
 		2 2 0.97803451299999999 31 0.021965486999999999
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
+		7 56 7.8000000000000005e-07 69 5.5436999999999998e-05 70 5.8529000000000002e-05 
+		71 0.109033343 73 0.001296543 76 0.88702113299999996 78 0.0025342350000000001
+		7 56 2.0046000000000001e-05 69 4.0207000000000003e-05 70 4.2948000000000003e-05 
+		71 0.073788046999999996 73 0.00036925599999999999 76 0.92381181999999995 
+		78 0.0019276759999999999
+		7 56 0.00014575699999999999 69 2.1696e-05 70 2.3632e-05 71 
+		0.051583299999999999 73 0.001345511 76 0.94577372800000004 78 0.0011063760000000001
+		7 56 5.0100000000000005e-07 69 3.8763999999999997e-05 70 4.0627000000000003e-05 
+		71 0.107014993 73 0.00062326799999999996 76 0.89054846100000007 78 
+		0.001733386
+		7 56 0.001098201 69 0.000115993 70 9.5233000000000001e-05 71 
+		0.17128588 73 0.0065907910000000004 76 0.81697034299999993 78 0.0038435589999999999
+		8 56 8.0524000000000004e-05 69 0.00015340500000000001 70 0.00012374799999999999 
+		71 0.14463405800000001 73 0.001365324 74 1.5300000000000001e-07 76 
+		0.84903362999999998 78 0.0046091580000000004
+		8 56 0.00019386199999999999 69 0.000141829 70 0.000113319 71 
+		0.11230991 73 0.00094401900000000004 74 2e-08 76 0.88230999099999996 
+		78 0.0039870499999999998
+		7 56 7.5499999999999997e-07 69 3.8379e-05 70 3.3241999999999998e-05 
+		71 0.16157181000000001 73 0.011553166 76 0.82526646800000003 78 0.0015361800000000001
+		8 56 0.0042993789999999999 69 1.1347e-05 70 1.1992e-05 71 
+		0.030924422 73 0.010982959 74 4.6513e-05 76 0.95317484699999999 78 
+		0.00054854100000000005
+		8 56 0.0093547920000000007 69 3.4078000000000001e-05 70 2.8513e-05 
+		71 0.078863324999999998 73 0.017931203 74 1.6000000000000001e-08 76 
+		0.89257737800000003 78 0.0012106949999999999
+		8 56 0.0086809639999999993 69 2.0288e-05 70 1.7425e-05 71 
+		0.069612349000000004 73 0.016711931999999999 74 1.2599999999999999e-07 76 
+		0.90418170599999992 78 0.00077521000000000003
+		8 56 0.0051143559999999996 69 5.2741000000000002e-05 70 4.3263000000000002e-05 
+		71 0.079614791000000004 73 0.016512494999999999 74 2.0965999999999999e-05 
+		76 0.89691732699999993 78 0.001724061
+		8 56 0.0045230660000000001 69 6.1847000000000006e-05 70 5.0089000000000001e-05 
+		71 0.067367360000000001 73 0.015969276000000001 74 1.4844999999999999e-05 
+		76 0.910129729 78 0.001883788
+		8 56 0.0057138329999999998 69 5.3560999999999998e-05 70 4.3210000000000001e-05 
+		71 0.052540518000000001 73 0.026019483999999999 74 1.2437e-05 76 
+		0.91405413599999996 78 0.001562821
+		8 56 0.0018945800000000001 69 2.0502000000000001e-05 70 2.1359e-05 
+		71 0.043286277999999997 73 0.015916044000000001 74 0.00013036600000000001 
+		76 0.93780752099999998 78 0.00092334999999999997
+		8 56 0.0025386419999999998 69 1.6864e-05 70 1.7802e-05 71 
+		0.036231257000000003 73 0.013126179 74 0.00059331200000000003 76 0.94668462200000003 
+		78 0.00079132200000000001
+		7 56 0.000161466 69 1.1439e-05 70 1.2458e-05 71 0.057632109000000001 
+		73 0.00096912400000000003 76 0.94060557999999994 78 0.00060782399999999997
+		7 56 0.001357149 69 7.2218000000000005e-05 70 6.0801999999999998e-05 
+		71 0.18194485499999999 73 0.012550298999999999 76 0.80134730199999993 
+		78 0.002667375
+		8 56 0.0050190720000000003 69 8.4849999999999992e-06 70 8.6920000000000008e-06 
+		71 0.034285696999999997 73 0.010857263000000001 74 0.000130075 76 
+		0.94928432600000001 78 0.00040639000000000002
+		8 56 0.0026011900000000002 69 1.8729999999999999e-05 70 1.8698e-05 
+		71 0.043583418999999998 73 0.022465467999999999 74 1.8851999999999998e-05 
+		76 0.93051412100000008 78 0.00077952200000000005
+		5 56 0.0080687390000000001 69 0.126793454 70 0.166601898 71 
+		0.0025696289999999999 78 0.69596627999999994
+		5 56 0.00087146000000000001 69 0.25288525099999998 70 0.156271093 
+		71 0.0071315270000000004 78 0.58284066899999998
+		8 56 0.001024304 69 2.0770000000000002e-06 70 2.1430000000000001e-06 
+		71 0.0071339330000000003 73 0.036700814999999998 74 0.0051986970000000004 
+		76 0.94983949999999995 78 9.8530999999999996e-05
+		8 56 0.000482781 69 1.0410000000000001e-06 70 9.02e-07 71 
+		0.0037305099999999998 73 0.0095941580000000002 74 9.1253000000000002e-05 
+		76 0.98605899200000002 78 4.0363e-05
+		4 56 0.001375397 69 1.0969e-05 70 8.9290000000000004e-06 71 
+		0.011861948000000001;
+	setAttr ".wl[1768:1887].w"
+		4 73 0.020982542999999999 74 0.00028374699999999999 76 0.96515038100000006 
+		78 0.00032608600000000001
+		8 56 0.00099506000000000009 69 6.5610000000000004e-06 70 6.4829999999999996e-06 
+		71 0.014430155 73 0.015001436999999999 74 0.0016160599999999999 76 
+		0.96767466499999999 78 0.00026957899999999999
+		8 56 0.00026391700000000001 69 4.1800000000000001e-07 70 4.1800000000000001e-07 
+		71 0.00089199600000000004 73 0.60578703300000014 74 0.033058315999999997 
+		76 0.35998021699999999 78 1.7685000000000001e-05
+		8 56 5.6314000000000003e-05 69 2.9700000000000003e-07 70 2.4299999999999999e-07 
+		71 0.00035062599999999999 73 0.61413347500000004 74 0.00043985500000000001 
+		76 0.385010132 78 9.0580000000000004e-06
+		8 56 0.000201683 69 1.2499999999999999e-07 70 1.2800000000000001e-07 
+		71 0.000369649 73 0.73096655199999983 74 0.013517628 76 0.254938414 
+		78 5.8209999999999998e-06
+		8 56 8.3786e-05 69 8.6000000000000002e-08 70 7.9000000000000006e-08 
+		71 0.000317664 73 0.66502307699999996 74 0.0013286389999999999 76 
+		0.33324309200000002 78 3.5769999999999998e-06
+		1 73 1
+		6 56 5.305e-06 71 1.5300000000000001e-07 73 0.99840784999999999 
+		74 0.001537007 76 4.9682999999999998e-05 78 2.0000000000000001e-09
+		4 56 1.672e-06 73 0.99972451900000003 74 0.000273632 76 1.7700000000000001e-07
+		1 73 1
+		1 73 1
+		1 73 1
+		3 56 4.6000000000000002e-08 73 0.98217185899999992 74 0.017828094999999999
+		8 56 0.0010653380000000001 69 7.9109999999999993e-06 70 8.1370000000000002e-06 
+		71 0.017119203999999999 73 0.069547417 74 0.010388377000000001 76 
+		0.90151347900000001 78 0.00035013699999999999
+		8 56 0.0011397860000000001 69 6.4150000000000004e-06 70 6.708e-06 
+		71 0.014265883 73 0.072031113999999993 74 0.013973117 76 0.8982814429999999 
+		78 0.00029553400000000002
+		8 56 0.0011451230000000001 69 3.698e-06 70 3.8829999999999999e-06 
+		71 0.009534509 73 0.054037346 74 0.012403704 76 0.92269681700000006 
+		78 0.00017492000000000001
+		8 56 9.9590000000000007e-06 69 4.0000000000000001e-08 70 3.4e-08 
+		71 8.7282999999999998e-05 73 0.000178617 74 5.9100000000000004e-07 76 
+		0.99972205400000003 78 1.4219999999999999e-06
+		8 56 0.0012245940000000001 69 1.0645000000000001e-05 70 8.7159999999999992e-06 
+		71 0.01541384 73 0.029816069000000001 74 0.000117724 76 0.95306412000000007 
+		78 0.000344292
+		8 56 0.00083282500000000004 69 8.6999999999999997e-06 70 7.0550000000000002e-06 
+		71 0.0096407929999999999 73 0.017884375000000001 74 0.000137871 76 
+		0.97122350000000002 78 0.00026488100000000001
+		8 56 5.8131000000000003e-05 69 3.4299999999999999e-07 70 2.8000000000000002e-07 
+		71 0.00041969300000000001 73 0.62254702000000006 74 0.00039408899999999997 
+		76 0.37656983599999999 78 1.0608000000000001e-05
+		8 56 4.9953000000000001e-05 69 2.35e-07 70 1.9299999999999999e-07 
+		71 0.00034790400000000001 73 0.63577913200000002 74 0.00040072399999999998 
+		76 0.36341427700000001 78 7.5820000000000004e-06
+		8 56 4.8389e-05 69 7.9000000000000006e-08 70 6.8e-08 71 0.00020445000000000001 
+		73 0.67955820600000005 74 0.00063588700000000002 76 0.319550008 78 
+		2.9129999999999999e-06
+		8 56 0.00019012099999999999 69 3.7899999999999999e-07 70 3.9400000000000001e-07 
+		71 0.00091076600000000003 73 0.29782518499999999 74 0.48939058800000007 
+		76 0.211665086 78 1.7481000000000001e-05
+		8 56 0.00030876900000000002 69 5.5499999999999998e-07 70 5.7599999999999997e-07 
+		71 0.0012509629999999999 73 0.227960673 74 0.57219673500000001 76 
+		0.19825652299999999 78 2.5205999999999999e-05
+		8 56 0.00076018899999999998 69 7.1399999999999996e-07 70 7.3399999999999998e-07 
+		71 0.0015661749999999999 73 0.58069903300000003 74 0.10239857199999999 
+		76 0.31454288699999999 78 3.1696000000000003e-05
+		1 73 1
+		3 56 2.8299999999999998e-07 73 0.99166445999999997 74 0.0083352570000000004
+		1 73 1
+		1 73 1
+		1 73 1
+		1 73 1
+		1 73 1
+		1 73 1
+		8 56 0.0002097 69 1.0000000000000001e-09 70 1.0000000000000001e-09 
+		71 4.0029999999999996e-06 73 0.36822054100000001 74 0.63079189400000013 
+		76 0.00077377999999999995 78 8.0000000000000002e-08
+		6 56 0.00013760500000000001 71 1.05e-07 73 0.39910484200000002 
+		74 0.60073168099999996 76 2.5765000000000001e-05 78 2.0000000000000001e-09
+		6 56 1.1680000000000001e-06 71 3.7800000000000002e-07 73 0.36176017100000002 
+		74 0.6381457949999999 76 9.2480999999999998e-05 78 6.9999999999999998e-09
+		6 56 4.3769999999999998e-06 71 1.454e-06 73 0.36168372199999999 
+		74 0.63795524499999989 76 0.000355175 78 2.7e-08
+		8 56 3.9310999999999997e-05 69 5.0000000000000001e-09 70 5.0000000000000001e-09 
+		71 1.3091000000000001e-05 73 0.26426782500000001 74 0.73248354999999998 
+		76 0.003195963 78 2.4999999999999999e-07
+		8 56 0.00016257000000000001 69 1.5800000000000001e-07 70 1.6299999999999999e-07 
+		71 0.00034963300000000002 73 0.36460174200000001 74 0.5692077069999999 
+		76 0.065670959000000001 78 7.0679999999999999e-06
+		1 73 1
+		8 56 1.1491000000000001e-05 69 5.9999999999999995e-08 70 4.9000000000000002e-08 
+		71 7.1769999999999999e-05 73 0.91828068100000015 74 9.2423999999999995e-05 
+		76 0.08154169 78 1.835e-06
+		8 56 9.842e-06 69 5.5000000000000003e-08 70 4.4999999999999999e-08 
+		71 6.7859000000000002e-05 73 0.93268933200000004 74 7.1889000000000002e-05 
+		76 0.067159273000000005 78 1.705e-06
+		8 56 1.373e-06 69 5.0000000000000001e-09 70 4.0000000000000002e-09 
+		71 8.8149999999999995e-06 73 0.98906566000000007 74 1.2587e-05 76 
+		0.010911374999999999 78 1.8099999999999999e-07
+		8 56 1.5579999999999999e-06 69 1.0000000000000001e-09 70 1.0000000000000001e-09 
+		71 5.8719999999999999e-06 73 0.98954783600000007 74 2.2082999999999998e-05 
+		76 0.010422572999999999 78 7.6000000000000006e-08
+		8 56 2.159e-06 69 1.0000000000000001e-09 70 1.0000000000000001e-09 
+		71 7.2830000000000004e-06 73 0.991109299 74 3.6869999999999998e-05 76 
+		0.0088443069999999992 78 8.0000000000000002e-08
+		8 56 6.7130000000000003e-05 69 8.0000000000000005e-09 70 8.0000000000000005e-09 
+		71 2.2914000000000001e-05 73 0.978515103 74 0.0071370340000000004 76 
+		0.014257430999999999 78 3.72e-07
+		8 56 9.9407000000000006e-05 69 9.2999999999999999e-08 70 9.5999999999999999e-08 
+		71 0.000224424 73 0.38183262299999998 74 0.56330730700000009 76 0.054531760999999998 
+		78 4.2889999999999999e-06
+		8 56 0.000348282 69 1.722e-06 70 1.7230000000000001e-06 71 
+		0.0037647650000000002 73 0.184653705 74 0.013755751 76 0.79740148700000002 
+		78 7.2564999999999994e-05
+		8 56 0.000157949 69 8.6199999999999996e-07 70 7.0200000000000001e-07 
+		71 0.00094724700000000002 73 0.106770848 74 0.001067424 76 0.89102922499999992 
+		78 2.5743000000000001e-05
+		8 56 0.00014964899999999999 69 1.099e-06 70 8.9199999999999999e-07 
+		71 0.0012489000000000001 73 0.15671887400000001 74 0.00074684700000000003 
+		76 0.84110017100000001 78 3.3568000000000001e-05
+		8 56 0.000102308 69 6.4499999999999997e-07 70 5.2900000000000004e-07 
+		71 0.000935505 73 0.175385874 74 0.00047029500000000002 76 0.82308397599999994 
+		78 2.0868000000000001e-05
+		8 56 6.6072e-05 69 1.18e-07 70 9.9999999999999995e-08 71 0.00027699199999999999 
+		73 0.21906492999999999 74 0.00052176399999999997 76 0.78006583400000007 
+		78 4.1899999999999997e-06
+		8 56 0.000168214 69 1.8699999999999999e-07 70 1.67e-07 71 
+		0.00071183100000000001 73 0.204191611 74 0.001087614 76 0.79383284399999987 
+		78 7.5320000000000001e-06
+		8 56 0.00030220799999999999 69 4.7199999999999999e-07 70 4.8999999999999997e-07 
+		71 0.0013973830000000001 73 0.23201680099999999 74 0.0098794880000000005 
+		76 0.75638098100000006 78 2.2177000000000001e-05
+		8 56 0.00039940499999999997 69 1.325e-06 70 1.3859999999999999e-06 
+		71 0.0032281810000000001 73 0.32277476199999999 74 0.013069872999999999 
+		76 0.66046330099999995 78 6.1766999999999993e-05
+		8 56 0.00073337100000000002 69 2.3700000000000002e-06 70 2.4669999999999998e-06 
+		71 0.0053270729999999999 73 0.30024046700000001 74 0.047159643000000001 
+		76 0.64642634500000007 78 0.00010826400000000001
+		8 56 0.00065905100000000002 69 2.7930000000000002e-06 70 2.869e-06 
+		71 0.0061177209999999996 73 0.27517741499999998 74 0.039534798000000003 
+		76 0.67838165100000003 78 0.000123702
+		1 74 1
+		1 74 1
+		1 74 1
+		6 56 4.7670000000000003e-06 71 8.9999999999999999e-08 73 0.00014153500000000001 
+		74 0.99983939900000007 76 1.4208e-05 78 1.0000000000000001e-09
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		8 56 7.3566999999999995e-05 69 4.0000000000000002e-09 70 4.0000000000000002e-09 
+		71 1.0563e-05 73 0.011994757999999999 74 0.9854772730000001 76 0.0024436290000000001 
+		78 2.0200000000000001e-07
+		6 56 5.7599999999999997e-07 71 7.6000000000000006e-08 73 7.8411000000000005e-05 
+		74 0.99990686799999995 76 1.4068e-05 78 1.0000000000000001e-09
+		8 56 0.0023511230000000001 69 2.0999999999999999e-08 70 2.0999999999999999e-08 
+		71 4.3248000000000003e-05 73 0.037840350000000002 74 0.95308593800000008 
+		76 0.0066784219999999998 78 8.7700000000000003e-07
+		1 74 1
+		1 74 1
+		1 74 1
+		8 56 0.001908374 69 8.9999999999999995e-09 70 8.9999999999999995e-09 
+		71 2.1710000000000001e-05 73 0.028833748999999999 74 0.96478651400000004 
+		76 0.0044492220000000001 78 4.1300000000000001e-07
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		8 56 0.00071183599999999998 69 4.9999999999999998e-08 70 5.2000000000000002e-08 
+		71 0.000119286 73 0.040260460999999997 74 0.93290059100000011 76 
+		0.026005416 78 2.3080000000000002e-06
+		8 56 0.00040995499999999999 69 4.0000000000000001e-08 70 4.1999999999999999e-08 
+		71 9.1438000000000001e-05 73 0.019520286000000001 74 0.96538640099999984 
+		76 0.014589998 78 1.84e-06
+		8 56 0.000156506 69 2.2000000000000001e-07 70 2.28e-07 71 
+		0.00049390700000000003 73 0.192441483 74 0.72529756499999998 76 0.081600127999999994 
+		78 9.9629999999999993e-06
+		8 56 8.3503000000000003e-05 69 5.0000000000000001e-09 70 6e-09 
+		71 1.2995e-05 73 0.0050690500000000003 74 0.99271883999999988 76 
+		0.0021153389999999999 78 2.6199999999999999e-07
+		8 56 0.00507845 69 2.7999999999999999e-08 70 2.9000000000000002e-08 
+		71 6.3707000000000005e-05 73 0.044520380999999998 74 0.93873531300000013 
+		76 0.011600854000000001 78 1.238e-06
+		1 74 1
+		1 74 1
+		1 74 1
+		8 56 0.0039647179999999999 69 3.2999999999999998e-08 70 3.2999999999999998e-08 
+		71 6.9023000000000006e-05 73 0.047403694000000003 74 0.93793942399999997 
+		76 0.010621680999999999 78 1.3939999999999999e-06
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		8 56 0.0047987739999999996 69 3.5999999999999998e-08 70 3.5999999999999998e-08 
+		71 7.6169999999999997e-05 73 0.043344438999999998 74 0.939794464 76 
+		0.011984554999999999 78 1.5260000000000001e-06
+		1 74 1
+		1 74 1
+		1 74 1
+		5 56 3.2099999999999998e-07 71 4.8e-08 73 0.98968973900000001 
+		74 0.010297528 76 1.2364000000000001e-05
+		1 73 1
+		1 73 1
+		1 73 1
+		1 73 1
+		1 73 1
+		4 56 1.3659999999999999e-06 73 0.99854023300000005 74 0.0014583930000000001 
+		76 8.0000000000000005e-09
+		5 56 0.00058719100000000004 71 4.3999999999999997e-08 73 0.35842326000000002 
+		74 0.64097937099999991 76 1.0134e-05
+		1 56 0.0033681829999999999;
+	setAttr ".wl[1887:2030].w"
+		4 71 2.3000000000000001e-08 73 0.0087180609999999992 74 0.98790820999999995 
+		76 5.5230000000000003e-06
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		5 56 6.5999999999999995e-08 71 8.0000000000000005e-09 73 0.0039290150000000001 
+		74 0.99606878899999995 76 2.1220000000000002e-06
+		8 56 1.3012e-05 69 1.0000000000000001e-09 70 1.0000000000000001e-09 
+		71 4.3270000000000002e-06 73 0.33476692499999999 74 0.664159159 76 
+		0.0010564929999999999 78 8.2000000000000006e-08
+		1 73 1
+		1 73 1
+		1 73 1
+		1 73 1
+		1 73 1
+		6 56 5.5899999999999997e-05 71 1.55e-07 73 0.99899381199999993 
+		74 0.00091922399999999995 76 3.0905999999999999e-05 78 3e-09
+		8 56 9.8923000000000001e-05 69 2.7e-08 70 2.7999999999999999e-08 
+		71 6.1132999999999999e-05 73 0.37744649400000002 74 0.61080126400000001 
+		76 0.011590895 78 1.2359999999999999e-06
+		1 74 1
+		8 56 0.00046088699999999999 69 4.0000000000000002e-09 70 4.0000000000000002e-09 
+		71 8.7360000000000007e-06 73 0.012812054 74 0.98535450499999999 76 
+		0.0013636329999999999 78 1.7700000000000001e-07
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		1 74 1
+		8 56 0.000185639 69 2.6000000000000001e-08 70 2.7e-08 71 6.3350999999999997e-05 
+		73 0.35778654300000001 74 0.62650796900000005 76 0.015455234999999999 
+		78 1.2100000000000001e-06
+		8 56 0.00066978199999999995 69 1.0000000000000001e-09 70 1.0000000000000001e-09 
+		71 2.6429999999999999e-06 73 0.98459085200000018 74 0.013840890999999999 
+		76 0.00089578200000000002 78 4.8e-08
+		5 56 8.9999999999999995e-09 71 1.0000000000000001e-09 73 0.98140931699999989 
+		74 0.018590249999999999 76 4.2300000000000002e-07
 		3 2 0.208655276 31 0.43641333999999993 53 0.35493138400000002
 		3 2 0.22222133699999999 31 0.42307635700000007 53 0.35470230600000002
 		3 31 0.036303614999999997 53 0.591479596 55 0.37221678899999999
@@ -30361,9 +30572,8 @@ createNode skinCluster -n "skinCluster1";
 		55 0.043988437999999998
 		4 2 0.018484978999999999 31 0.30163025599999999 53 0.64404949900000008 
 		55 0.035835265999999998
-		1 2 0.022514060999999998;
-	setAttr ".wl[1962:2177].w"
-		3 31 0.29348160600000001 53 0.65621378300000011 55 0.027790550000000001
+		4 2 0.022514060999999998 31 0.29348160600000001 53 0.65621378300000011 
+		55 0.027790550000000001
 		4 2 0.029324948 31 0.28642150799999999 53 0.66963687100000002 
 		55 0.014616673
 		3 2 0.035304693999999998 31 0.27819485900000002 53 0.6865004469999999
@@ -30417,45 +30627,78 @@ createNode skinCluster -n "skinCluster1";
 		3 2 0.41091547899999997 31 0.39876695600000001 53 0.19031756499999999
 		3 2 0.51637138399999993 31 0.34559190099999998 53 0.138036715
 		3 2 0.65719205999999997 31 0.26325678299999999 53 0.079551156999999997
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		2 0 0.026789917 56 0.973210083
-		3 0 0.284804591 1 0.021746542000000001 56 0.69344886699999997
+		5 56 0.0080484430000000006 69 0.135699343 70 0.150070803 71 
+		5.9064999999999998e-05 78 0.70612234600000001
+		7 56 0.000152764 69 1.6082e-05 70 1.4771e-05 71 0.115167008 
+		73 0.0028957990000000001 76 0.88103624299999994 78 0.00071733300000000001
+		8 56 0.0070903490000000001 69 1.1609e-05 70 1.0438999999999999e-05 
+		71 0.053863842000000002 73 0.013532719 74 6.4540000000000004e-06 76 
+		0.92500373300000005 78 0.00048085499999999998
+		8 56 0.0011811250000000001 69 1.897e-06 70 1.739e-06 71 0.0084924270000000003 
+		73 0.027377946 74 0.00081545200000000004 76 0.962049284 78 8.0129999999999993e-05
+		8 56 0.000318246 69 3.3500000000000002e-07 70 3.1199999999999999e-07 
+		71 0.001423737 73 0.217707233 74 0.0024622699999999999 76 0.77807351100000011 
+		78 1.4355999999999999e-05
+		8 56 0.000125215 69 1.14e-07 70 1.09e-07 71 0.00044956299999999999 
+		73 0.66889039899999991 74 0.0027098550000000002 76 0.32781976400000001 
+		78 4.9810000000000003e-06
+		8 56 3.5279999999999999e-06 69 2.0000000000000001e-09 70 2.0000000000000001e-09 
+		71 9.6439999999999995e-06 73 0.98977343600000001 74 8.1267000000000006e-05 
+		76 0.010132014 78 1.0700000000000001e-07
+		1 73 1
+		1 73 1
+		1 73 1
+		1 73 1
+		1 73 1
+		1 73 1
+		1 73 1
+		1 73 1
+		4 71 1.0000000000000001e-09 73 0.99999736699999997 74 3e-09 76 
+		2.6290000000000002e-06
+		8 56 9.1509999999999993e-06 69 4.1000000000000003e-08 70 3.4e-08 
+		71 5.1084000000000001e-05 73 0.92114041399999991 74 9.1077999999999998e-05 
+		76 0.078706926999999996 78 1.271e-06
+		8 56 4.1165000000000003e-05 69 1.74e-07 70 1.4399999999999999e-07 
+		71 0.00022132400000000001 73 0.61874984600000005 74 0.00045024699999999997 
+		76 0.380531709 78 5.3909999999999997e-06
+		8 56 8.7911000000000006e-05 69 2.3200000000000001e-07 70 1.9500000000000001e-07 
+		71 0.00033054299999999998 73 0.036337594000000001 74 0.0012560970000000001 
+		76 0.96198018799999996 78 7.2400000000000001e-06
+		8 56 0.0014043320000000001 69 8.4509999999999992e-06 70 7.1010000000000003e-06 
+		71 0.011819291000000001 73 0.016943702000000001 74 0.000378811 76 
+		0.969175758 78 0.00026255400000000002
+		8 56 0.0052235889999999998 69 3.1705000000000002e-05 70 2.6166999999999999e-05 
+		71 0.042478153999999997 73 0.030332527000000001 74 1.3008e-05 76 
+		0.92094710000000002 78 0.00094775000000000002
+		6 56 6.1699999999999998e-07 69 5.9107999999999997e-05 70 4.7675e-05 
+		71 0.086532629 76 0.91172146300000001 78 0.0016385079999999999
+		4 56 0.032610347999999997 69 0.25151686000000001 70 0.273099596 
+		78 0.44277319599999992
+		5 0 0.0023818340000000002 56 0.086526029000000004 69 0.39981134200000001 
+		70 0.33558577499999998 78 0.17569502000000001
+		5 0 0.19771663 1 0.015096851999999999 56 0.48140506900000013 
+		69 0.26146035899999998 70 0.04432109
 		4 0 0.100170513 1 0.16515285399999999 2 0.73113418299999999 
 		56 0.0035424499999999999
 		6 0 0.036786077 1 0.068148502 2 0.89047923399999995 31 
 		0.0029659420000000001 53 0.000252482 56 0.0013677629999999999
-		6 0 0.011558607 1 0.021519201000000002 2 0.8422688559999999 
-		31 0.12076524600000001 53 0.0034742409999999999 56 0.00041384899999999999
+		1 0 0.011558607;
+	setAttr ".wl[2030:2203].w"
+		5 1 0.021519201000000002 2 0.8422688559999999 31 0.12076524600000001 
+		53 0.0034742409999999999 56 0.00041384899999999999
 		3 2 0.69542469800000006 31 0.23728869799999999 53 0.067286604
-		1 56 1
-		1 56 1
-		4 56 0.88690804200000006 57 0.113087811 66 4.0749999999999999e-06 
-		68 7.1999999999999996e-08
-		2 0 9.6204000000000003e-05 56 0.99990379600000001
-		2 0 0.035353603999999997 56 0.96464639600000002
-		3 0 0.29588547900000001 1 0.024165600999999998 56 0.67994891999999996
+		4 56 0.089293000999999997 69 0.36875801199999997 70 0.193288761 
+		78 0.34866022600000002
+		4 56 0.25499110800000002 69 0.44613506599999997 70 0.166752754 
+		78 0.13212107200000001
+		4 56 0.45901515700000001 69 0.42335240499999999 70 0.093007190000000003 
+		78 0.024625247999999999
+		5 0 3.6839999999999998e-06 56 0.038295915 69 0.27072211400000001 
+		70 0.314975106 78 0.37600318099999991
+		5 0 0.0042040180000000003 56 0.114709409 69 0.39561226099999997 
+		70 0.371422588 78 0.11405172399999999
+		5 0 0.190804799 1 0.015583437 56 0.43847206600000005 69 
+		0.31021121000000001 70 0.044928488000000003
 		4 0 0.11170493200000001 1 0.17741425799999999 2 0.70805196800000003 
 		56 0.0028288419999999998
 		6 0 0.040406303999999997 1 0.074811349999999999 2 0.87573038900000011 
@@ -30496,33 +30739,61 @@ createNode skinCluster -n "skinCluster1";
 		3 2 0.14957653100000001 31 0.42310692500000002 53 0.42731654399999996
 		3 2 0.25678032200000001 31 0.43197780299999999 53 0.311241875
 		3 2 0.45191105299999995 31 0.35579637200000003 53 0.19229257499999999
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		2 0 0.045066769999999999 56 0.95493322999999997
-		3 0 0.29981033499999998 1 0.022297701999999999 56 0.67789196299999999
+		4 56 0.114773878 69 0.35320350400000006 70 0.27931273099999998 
+		78 0.25270988700000002
+		5 56 0.00083176400000000003 69 0.23380574400000001 70 0.19143128300000001 
+		71 0.022719881000000001 78 0.55121132799999994
+		7 56 2.6600000000000003e-07 69 2.2231000000000001e-05 70 2.1290000000000001e-05 
+		71 0.082962499999999995 73 2.7257e-05 76 0.91611552400000007 78 0.00085093199999999999
+		8 56 0.0042978729999999998 69 1.9802000000000001e-05 70 1.7827999999999999e-05 
+		71 0.040857636000000003 73 0.027520428999999999 74 2.0880999999999999e-05 
+		76 0.926575131 78 0.00069041999999999997
+		8 56 0.0011681560000000001 69 5.9379999999999997e-06 70 5.4210000000000003e-06 
+		71 0.011675948 73 0.011601346 74 0.00052143299999999997 76 0.97480892699999999 
+		78 0.000212831
+		8 56 6.0578999999999997e-05 69 1.8300000000000001e-07 70 1.68e-07 
+		71 0.00035756299999999998 73 0.027869694 74 0.00093758100000000005 76 
+		0.97076760000000006 78 6.6320000000000002e-06
+		8 56 2.7501e-05 69 1.02e-07 70 8.9000000000000003e-08 71 0.000156219 
+		73 0.65718797399999984 74 0.00052650199999999998 76 0.342098179 78 
+		3.4340000000000001e-06
+		8 56 4.9810000000000003e-06 69 1.7999999999999999e-08 70 1.4999999999999999e-08 
+		71 2.5508e-05 73 0.94456948000000007 74 0.000106327 76 0.055293073999999998 
+		78 5.9699999999999996e-07
+		1 73 1
+		1 73 1
+		1 73 1
+		1 73 1
+		1 73 1
+		1 73 1
+		1 73 1
+		1 73 1
+		1 73 1
+		6 56 1.4999999999999999e-07 71 2.6899999999999999e-07 73 0.99967197199999991 
+		74 5.7139999999999998e-06 76 0.000321892 78 3e-09
+		8 56 0.000156322 69 1.2599999999999999e-07 70 1.2499999999999999e-07 
+		71 0.00046473599999999999 73 0.68093760399999992 74 0.0055133960000000003 
+		76 0.31292196300000003 78 5.728e-06
+		8 56 0.00036310599999999998 69 3.72e-07 70 3.6699999999999999e-07 
+		71 0.001461593 73 0.22287938199999999 74 0.004987404 76 0.77029089100000014 
+		78 1.6884999999999998e-05
+		8 56 0.001128418 69 1.778e-06 70 1.7370000000000001e-06 71 
+		0.0077757989999999999 73 0.030044569 74 0.0021174969999999999 76 0.95884951600000001 
+		78 8.0686000000000006e-05
+		8 56 0.0056894249999999997 69 8.5180000000000004e-06 70 8.1859999999999992e-06 
+		71 0.042319880999999997 73 0.011339019000000001 74 4.9029000000000001e-05 
+		76 0.94020194000000001 78 0.00038400199999999999
+		7 56 0.00024999700000000001 69 9.7839999999999998e-06 70 9.9250000000000007e-06 
+		71 0.080977193000000003 73 0.0015014519999999999 76 0.91675777400000003 
+		78 0.00049387499999999996
+		5 56 0.0094885920000000006 69 0.13423749600000001 70 0.164849299 
+		71 0.0085388949999999995 78 0.68288571799999997
+		4 56 0.041651593000000001 69 0.26597736900000002 70 0.30003787300000001 
+		78 0.39233316499999993
+		5 0 0.0062321499999999997 56 0.1320549 69 0.38312449400000004 
+		70 0.35169064 78 0.126897816
+		5 0 0.198514827 1 0.014764082 56 0.44885579400000003 69 
+		0.29980822000000001 70 0.038057077000000002
 		4 0 0.106894909 1 0.171006189 2 0.71880486300000002 56 
 		0.0032940389999999999
 		6 0 0.036680191000000001 1 0.068546347999999993 2 0.88217620199999991 
@@ -30556,22 +30827,36 @@ createNode skinCluster -n "skinCluster1";
 		4 2 0.80134126899999991 3 0.054036555 31 0.14184881899999999 
 		53 0.0027733570000000002
 		3 2 0.90803165699999999 3 0.037309113999999997 31 0.054659228999999997
-		4 56 0.841375227 57 0.15346224999999999 66 0.0051624410000000003 
-		68 8.2000000000000006e-08
-		3 56 0.99995261899999999 57 4.7314999999999997e-05 66 6.5999999999999995e-08
-		2 0 0.12355400800000001 56 0.87644599199999995
-		2 0 0.10448974799999999 56 0.89551025200000001
-		3 0 0.101352055 56 0.87497573100000003 57 0.023672214
-		3 0 0.066439930999999994 56 0.89322541199999994 57 0.040334657000000003
-		2 0 0.084068766000000003 56 0.91593123399999998
-		2 0 0.078167616999999995 56 0.92183238300000003
-		2 0 0.105569935 56 0.894430065
-		2 0 0.133978928 56 0.866021072
-		2 0 0.14144177899999999 56 0.85855822100000001
-		2 0 0.163968799 56 0.83603120100000006
-		2 0 0.16388466199999999 56 0.83611533800000004
-		2 0 0.15936251500000001 56 0.84063748500000002
-		2 0 0.14116042400000001 56 0.85883957600000005
+		4 56 0.49895944999999997 69 0.37979748400000002 70 0.119000125 
+		78 0.002242941
+		4 56 0.29081824299999998 69 0.42967746099999993 70 0.23750113 
+		78 0.042003166000000002
+		5 0 0.023004073 56 0.163182302 69 0.58419183800000007 70 
+		0.219793866 78 0.0098279209999999999
+		5 0 0.036805989999999997 56 0.315439003 69 0.51215192499999995 
+		70 0.13501875599999999 78 0.00058432600000000003
+		5 0 0.050804593000000002 56 0.43859777300000002 69 0.44515742199999986 
+		70 0.065439654999999999 78 5.5700000000000002e-07
+		5 0 0.050759182999999999 56 0.68241178800000002 69 0.230506766 
+		70 0.036108787000000003 78 0.00021347599999999999
+		5 0 0.049541502000000001 56 0.53975586100000006 69 0.310636988 
+		70 0.089956165000000005 78 0.010109484
+		5 0 0.034737009999999999 56 0.40965431199999991 69 0.37672783399999998 
+		70 0.15485190400000001 78 0.024028939999999999
+		5 0 0.032170599000000001 56 0.27256198599999998 69 0.44362739499999992 
+		70 0.23438810600000001 78 0.017251914
+		5 0 0.041660796 56 0.26928956599999998 69 0.43170177899999995 
+		70 0.24248169899999999 78 0.01486616
+		5 0 0.046329596000000001 56 0.28122281799999999 69 0.42224298099999996 
+		70 0.24057034199999999 78 0.0096342630000000005
+		5 0 0.053359657999999997 56 0.27206602299999999 69 0.43455027900000004 
+		70 0.23825634700000001 78 0.0017676930000000001
+		5 0 0.051262969999999998 56 0.26153609999999999 69 0.44569572799999996 
+		70 0.24033922699999999 78 0.0011659750000000001
+		5 0 0.041990880000000001 56 0.221501951 69 0.47573378600000005 
+		70 0.25329805900000002 78 0.0074753240000000002
+		5 0 0.024735588999999999 56 0.15049475400000001 69 0.55716561200000003 
+		70 0.25461698399999999 78 0.012987060999999999
 		3 2 0.77536443099999997 31 0.223865752 53 0.00076981700000000001
 		2 2 0.88999740999999999 31 0.11000259
 		2 2 0.96115569499999998 31 0.038844305000000003
@@ -30618,34 +30903,34 @@ createNode skinCluster -n "skinCluster1";
 		1 5 1
 		1 5 1
 		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
 		1 5 1;
-	setAttr ".wl[2178:2484].w"
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
+	setAttr ".wl[2204:2485].w"
 		1 5 1
 		1 5 1
 		1 5 1
@@ -30938,15 +31223,21 @@ createNode skinCluster -n "skinCluster1";
 		56 0.22858751799999999
 		4 0 0.37778393000000005 1 0.35731199299999999 2 0.14909610500000001 
 		56 0.115807972
-		3 0 0.44714019100000008 1 0.119464193 56 0.43339561599999998
-		3 0 0.45897054900000006 1 0.11941188899999999 56 0.421617562
-		3 0 0.29376031000000002 1 0.021579981000000002 56 0.68465970899999995
-		4 0 0.43156271600000001 1 0.132929304 2 4.2400000000000001e-06 
-		56 0.43550374000000003
-		3 0 0.44551565700000006 1 0.12887501400000001 56 0.42560932899999998
-		3 0 0.36470819700000001 1 0.10657733599999999 56 0.52871446700000002
-		3 0 0.34741043700000002 1 0.11454613700000001 56 0.53804342599999999
-		3 0 0.33561438399999999 1 0.111712361 56 0.55267325499999997
+		5 0 0.40986306000000006 1 0.109504716 56 0.39726433999999999 
+		69 0.083295253 70 7.2631000000000003e-05
+		5 0 0.40545612499999989 1 0.105488863 56 0.37245836900000001 
+		69 0.116548023 70 4.8619999999999999e-05
+		5 0 0.19690633299999999 1 0.014464973000000001 56 0.4589246019999999 
+		69 0.29495317900000001 70 0.034750913000000001
+		5 0 0.39809013900000001 1 0.12261913100000001 2 3.9110000000000003e-06 
+		56 0.40172549300000004 69 0.077561326
+		4 0 0.39234848 1 0.113495262 56 0.37481774499999998 69 0.11933851299999999
+		5 0 0.33733214099999997 1 0.098577332000000004 56 0.48902762400000005 
+		69 0.073042310999999999 70 0.0020205919999999999
+		5 0 0.32840390800000002 1 0.108279416 56 0.50860752900000006 
+		69 0.054047264999999997 70 0.00066188200000000003
+		5 0 0.33168057000000001 1 0.110402954 56 0.54619524500000005 
+		69 0.011648524 70 7.2706999999999994e-05
 		4 0 0.257318294 1 0.36560636900000004 2 0.31266095900000002 
 		56 0.064414377999999994
 		4 0 0.25938511600000003 1 0.38205022899999996 2 0.27785817099999999 
@@ -30963,11 +31254,12 @@ createNode skinCluster -n "skinCluster1";
 		56 0.061736270000000003
 		4 0 0.25005929399999999 1 0.31897757199999999 2 0.35447218700000005 
 		56 0.076490947000000004
-		3 0 0.43816675100000002 1 0.110650282 56 0.45118296699999993
-		4 0 0.41314350700000002 1 0.13215337499999999 2 0.00013950900000000001 
-		56 0.45456360899999992
-		4 0 0.38924050900000001 1 0.122396238 2 1.3969999999999999e-06 
-		56 0.48836185599999993
+		4 0 0.37915957 1 0.095749193999999996 56 0.39042291299999998 
+		69 0.13466832300000001
+		6 0 0.38350819400000002 1 0.122673844 2 0.00012950200000000001 
+		56 0.4219571789999999 69 0.071622865999999993 70 0.000108415
+		6 0 0.36033748799999998 1 0.113307716 2 1.2929999999999999e-06 
+		56 0.45209858900000005 69 0.073267682000000001 70 0.000987232
 		4 0 0.13045311900000001 1 0.24513183799999999 2 0.58262634499999999 
 		56 0.041788697999999999
 		4 0 0.20086077399999999 1 0.28383495399999997 2 0.48986560899999998 
@@ -30978,11 +31270,11 @@ createNode skinCluster -n "skinCluster1";
 		56 0.084997976000000003
 		4 0 0.33845091900000002 1 0.34936337499999992 2 0.24053918299999999 
 		56 0.071646523000000004
-		1 0 0.45603646300000006;
-	setAttr ".wl[2484:2843].w"
-		3 1 0.26746141899999998 2 0.081982115999999994 56 0.194520002
+		4 0 0.45603646300000006 1 0.26746141899999998 2 0.081982115999999994 
+		56 0.194520002
 		4 0 0.43526193399999996 1 0.27516654899999998 2 0.090257219999999999 
-		56 0.199314297
+		56 0.199314297;
+	setAttr ".wl[2486:2818].w"
 		4 0 0.186356198 1 0.32120980399999999 2 0.47186740900000002 
 		56 0.020566589
 		4 0 0.30392375300000002 1 0.35601584199999986 2 0.22777330900000001 
@@ -31279,14 +31571,22 @@ createNode skinCluster -n "skinCluster1";
 		1 5 1
 		1 5 1
 		1 5 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
+		5 56 0.0031371530000000002 69 0.076350527000000001 70 0.095545801 
+		71 0.15901662699999999 78 0.66594989199999999
+		5 56 0.0021555839999999999 69 0.086538507000000001 70 0.099104478999999995 
+		71 0.16699166800000001 78 0.64520976200000002
+		5 56 0.004100121 69 0.073939552000000006 70 0.093352499000000005 
+		71 0.146641456 78 0.68196637199999999
+		5 56 0.004256882 69 0.069014233999999994 70 0.080867321000000006 
+		71 0.079157146999999997 78 0.76670441599999994
+		5 56 0.003424346 69 0.087257285000000004 70 0.083468317 71 
+		0.092679972999999999 78 0.73317007899999997
+		5 56 0.0027002010000000002 69 0.105377744 70 0.087583655999999996 
+		71 0.108582492 78 0.69575590700000001
+		5 56 0.0018106330000000001 69 0.123797806 70 0.090160300999999998 
+		71 0.104456324 78 0.67977493599999994
+		5 56 0.0011284159999999999 69 0.13999715300000001 70 0.094753325999999999 
+		71 0.099401220999999998 78 0.66471988400000004
 		4 2 0.39308653599999993 3 0.18580824800000001 4 0.077033521999999993 
 		5 0.34407169399999998
 		4 2 0.42241052700000004 3 0.27382547600000001 4 0.101277354 
@@ -31358,33 +31658,33 @@ createNode skinCluster -n "skinCluster1";
 		1 5 1
 		1 5 1
 		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
 		1 5 1;
-	setAttr ".wl[2844:3129].w"
+	setAttr ".wl[2819:2996].w"
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
 		1 5 1
 		1 5 1
 		1 5 1
@@ -31547,102 +31847,200 @@ createNode skinCluster -n "skinCluster1";
 		1 5 1
 		1 5 1
 		1 5 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
+		5 56 0.000101235 69 0.0051522979999999996 70 0.0057506399999999996 
+		71 0.76567142700000002 78 0.22332440000000001
+		5 56 0.00019817200000000001 69 0.0092364700000000001 70 0.010430231999999999 
+		71 0.64907792099999995 78 0.33105720500000002
+		5 56 0.00016230699999999999 69 0.010523906 70 0.011257573999999999 
+		71 0.63967906099999983 78 0.33837715200000001
+		5 56 8.1970000000000003e-05 69 0.0056582849999999999 70 0.006016492 
+		71 0.76741629400000011 78 0.22082695899999999
+		5 56 0.00011157 69 0.004280402 70 0.0049961750000000003 71 
+		0.784865225 78 0.20574662799999999
+		5 56 0.00022837899999999999 69 0.0078537109999999993 70 0.0093242480000000003 
+		71 0.6601197299999999 78 0.32247393200000002
+		5 56 0.00035800900000000001 69 0.015610328999999999 70 0.017811508 
+		71 0.51759470800000007 78 0.44862544599999998
+		5 56 0.00061188699999999998 69 0.025571435 70 0.029238086 71 
+		0.41422685399999998 78 0.53035173800000002
+		5 56 0.00047693699999999998 69 0.027095807 70 0.029245733999999999 
+		71 0.42894922800000002 78 0.51423229400000003
+		5 56 0.00030615200000000002 69 0.018370949000000001 70 0.019796351 
+		71 0.50860212100000002 78 0.45292442700000002
+		5 56 0.000439045 69 0.0141391 70 0.016953747000000002 71 0.51389030300000005 
+		78 0.454577805
+		5 56 0.00071020800000000004 69 0.022469718999999999 70 0.026906881000000001 
+		71 0.42010424699999999 78 0.52980894499999998
+		5 56 0.0010121590000000001 69 0.041559527999999998 70 0.047262810000000002 
+		71 0.33084756799999998 78 0.57931793500000006
+		5 56 0.00067867399999999999 69 0.048237029000000001 70 0.049484232000000003 
+		71 0.346484709 78 0.55511535600000006
+		5 56 0.0012473390000000001 69 0.033365799000000002 70 0.040608828999999999 
+		71 0.35526770000000002 78 0.56951033299999998
+		5 56 0.000586975 69 0.015397615 70 0.018874272000000001 71 
+		0.50516647400000003 78 0.45997466399999998
+		5 56 0.000113669 69 0.0034918670000000001 70 0.0041997379999999997 
+		71 0.81866642300000003 78 0.17352830299999999
+		5 56 0.00027671800000000002 69 0.007590154 70 0.0092597419999999996 
+		71 0.67058787799999997 78 0.31228550799999999
+		6 56 4.596e-05 69 0.0026150779999999998 70 0.00287579 71 0.863318845 
+		76 6.2699999999999999e-07 78 0.1311437
+		6 56 2.4596e-05 69 0.001487775 70 0.0016096560000000001 71 
+		0.88210524199999996 76 0.042416273999999997 78 0.072356456999999999
+		6 56 3.4116999999999999e-05 69 0.0013295430000000001 70 0.0015384489999999999 
+		71 0.90112105500000006 76 0.023421346999999999 78 0.072555489000000001
+		6 56 5.6162000000000002e-05 69 0.002487235 70 0.002842537 71 
+		0.86168603300000002 76 5.5890000000000002e-06 78 0.132922444
+		5 56 4.3998000000000001e-05 69 0.0030974140000000002 70 0.0032947240000000002 
+		71 0.85461807900000009 78 0.13894578499999999
+		6 56 2.6448000000000002e-05 69 0.0022269680000000002 70 0.0022906979999999999 
+		71 0.86981657300000004 76 0.039000133999999999 78 0.086639178999999997
+		5 56 0.00015535599999999999 69 0.013886107 70 0.013993224 71 
+		0.63876415899999994 78 0.333201154
+		5 56 5.7834999999999998e-05 69 0.0056535819999999999 70 0.005685491 
+		71 0.80463747899999993 78 0.183965613
+		5 56 0.00031732899999999998 69 0.025847097999999999 70 0.026212837999999999 
+		71 0.49313816600000004 78 0.454484569
+		5 56 0.00026858999999999997 69 0.034459297999999999 70 0.032040453000000003 
+		71 0.47432149699999993 78 0.45891016200000001
+		5 56 0.00052415700000000003 69 0.066767270000000004 70 0.061028378000000001 
+		71 0.32237945800000001 78 0.54930073699999993
+		6 56 8.6349999999999995e-06 69 0.00054048799999999999 70 0.00058033 
+		71 0.65135798699999992 76 0.32097331400000001 78 0.026539245999999999
+		6 56 8.9230000000000008e-06 69 0.00041564500000000002 70 0.00046572200000000001 
+		71 0.64172799199999997 76 0.33493077500000001 78 0.022450943000000001
+		6 56 8.0229999999999992e-06 69 0.00061762999999999998 70 0.00064314799999999996 
+		71 0.66653219400000008 76 0.305788638 78 0.026410367000000001
+		6 56 2.7520000000000001e-06 69 0.000194985 70 0.00020542100000000001 
+		71 0.34510235700000003 76 0.64566753700000001 78 0.0088269479999999994
+		6 56 3.039e-06 69 0.000187784 70 0.000201602 71 0.32404451000000001 
+		76 0.66637006100000007 78 0.0091930039999999994
+		6 56 2.6259999999999999e-06 69 0.00013269599999999999 70 0.000146272 
+		71 0.30710572600000002 76 0.68563353599999999 78 0.0069791439999999996
+		5 56 2.1336999999999999e-05 69 0.003457987 70 0.0032229049999999999 
+		71 0.905408616 78 0.087889154999999997
+		5 56 0.0001186 69 0.016165697999999999 70 0.015152795 71 0.65253201100000002 
+		78 0.31603089600000001
+		6 56 3.055e-06 69 0.00025102000000000002 70 0.00025715299999999998 
+		71 0.69622126500000014 76 0.29292370600000001 78 0.010343801
+		1 56 1.0180000000000001e-05;
+	setAttr ".wl[2996:3147].w"
+		5 69 0.001236453 70 0.0011942109999999999 71 0.89206715400000003 
+		76 0.067161540000000006 78 0.038330462000000003
+		6 56 1.513e-06 69 0.000111531 70 0.000116915 71 0.36595497300000002 
+		76 0.62886670499999997 78 0.0049483629999999999
+		6 56 3.0318999999999999e-05 69 0.00084064700000000003 70 0.00099522299999999994 
+		71 0.86642450400000004 76 0.084187636999999996 78 0.047521670000000002
+		6 56 4.7879999999999997e-06 69 0.00017478400000000001 70 0.00019976299999999999 
+		71 0.65904368000000002 76 0.330685267 78 0.0098917180000000007
+		5 56 0.0018844059999999999 69 0.036952141000000001 70 0.045680835000000003 
+		71 0.320591 78 0.59489161800000001
+		5 56 0.00080053000000000003 69 0.016602282999999999 70 0.020469073000000001 
+		71 0.49045774600000003 78 0.47167036800000001
+		5 56 8.0584e-05 69 0.0019335260000000001 70 0.0023730750000000001 
+		71 0.8881356210000001 78 0.107477194
+		5 56 0.00032088599999999999 69 0.0070349549999999999 70 0.0086658369999999992 
+		71 0.68452423799999995 78 0.29945408400000001
+		6 56 1.4670000000000001e-06 69 6.3408e-05 70 7.0217999999999998e-05 
+		71 0.31285612000000002 76 0.683548724 78 0.0034600630000000002
+		5 56 0.001674341 69 0.044875461999999998 70 0.043014024999999997 
+		71 0.24802411699999999 78 0.66241205500000011
+		5 56 0.0019399930000000001 69 0.034708461000000003 70 0.040263839000000003 
+		71 0.248591165 78 0.67449654200000009
+		5 56 0.00076469099999999996 69 0.021257906999999999 70 0.020562653 
+		71 0.43556510100000001 78 0.52184964799999989
+		5 56 0.00082765200000000001 69 0.015839674000000002 70 0.018313349 
+		71 0.44515114099999997 78 0.51986818400000001
+		6 56 7.9800000000000002e-05 69 0.0023001990000000002 70 0.0022434769999999998 
+		71 0.866008942 76 1.4822e-05 78 0.12935276000000001
+		5 56 0.000351901 69 0.010077411 70 0.0097775459999999998 71 
+		0.64828672500000006 78 0.331506417
+		5 56 0.00034455299999999999 69 0.0069742160000000001 70 0.0080140160000000005 
+		71 0.67844268400000007 78 0.30622453100000002
+		6 56 7.2269999999999998e-05 69 0.001511121 70 0.0017177329999999999 
+		71 0.90998084800000001 76 1.0465999999999999e-05 78 0.086707562000000002
+		6 56 2.4739999999999999e-06 69 7.8356999999999995e-05 70 7.9272999999999998e-05 
+		71 0.66179501100000004 76 0.33393996199999998 78 0.0041049229999999999
+		6 56 6.1850000000000001e-06 69 0.00026744300000000002 70 0.00023451200000000001 
+		71 0.66930118800000005 76 0.318408894 78 0.011781778
+		6 56 4.3112999999999999e-05 69 0.0014893899999999999 70 0.001385484 
+		71 0.80335127600000011 76 0.12593937999999999 78 0.067791356999999997
+		6 56 3.4894999999999997e-05 69 0.00084755699999999998 70 0.00091955800000000001 
+		71 0.82473739699999993 76 0.12702261500000001 78 0.046437977999999998
+		6 56 4.8155999999999998e-05 69 0.0023612799999999999 70 0.002011021 
+		71 0.80997560700000004 76 0.105333942 78 0.080269993999999997
+		6 56 1.1579e-05 69 0.00064813000000000002 70 0.00054029900000000005 
+		71 0.67757978900000004 76 0.298064037 78 0.023156165999999999
+		6 56 1.5319e-05 69 0.001097778 70 0.00088562500000000002 71 
+		0.64695909200000001 76 0.31832211799999999 78 0.032720067999999998
+		6 56 4.7914999999999998e-05 69 0.0032715159999999999 70 0.0026473209999999998 
+		71 0.78824227100000011 76 0.11494919200000001 78 0.090841784999999994
+		6 56 0.000108799 69 0.004709225 70 0.004092203 71 0.82574449699999997 
+		76 5.9759000000000002e-05 78 0.16528551699999999
+		5 56 9.7967000000000006e-05 69 0.0064600259999999998 70 0.0052226590000000002 
+		71 0.81169616099999997 78 0.176523187
+		5 56 0.00021433499999999999 69 0.014509672 70 0.011593467999999999 
+		71 0.63742726199999999 78 0.33625526300000003
+		5 56 0.00028839399999999998 69 0.012146353 70 0.010544856 71 
+		0.64010370499999991 78 0.33691669200000002
+		5 56 0.00067131799999999996 69 0.027758178000000001 70 0.023789675999999999 
+		71 0.43784701599999998 78 0.50993381199999999
+		5 56 0.00050572900000000001 69 0.034254129000000001 70 0.026748093000000001 
+		71 0.426376755 78 0.512115294
+		5 56 0.0010181809999999999 69 0.068449698000000003 70 0.051787764999999999 
+		71 0.249860421 78 0.62888393499999995
+		5 56 0.0014210589999999999 69 0.056650549000000001 70 0.047846525000000001 
+		71 0.25753297000000003 78 0.63654889699999995
+		5 56 0.00071995299999999996 69 0.081741466999999998 70 0.058321302999999998 
+		71 0.25462838199999999 78 0.60458889500000002
+		6 56 5.8050000000000003e-06 69 0.00042901400000000002 70 0.00034556399999999997 
+		71 0.353392284 76 0.63304181500000001 78 0.012785517999999999
+		6 56 5.1569999999999999e-06 69 0.00044921700000000002 70 0.00035747099999999999 
+		71 0.31895931100000002 76 0.66794713399999994 78 0.01228171
+		6 56 1.3985000000000001e-05 69 0.001246715 70 0.00098857299999999997 
+		71 0.61174990299999998 76 0.35337498899999997 78 0.032625834999999999
+		6 56 3.9363999999999998e-05 69 0.003592016 70 0.0028358770000000001 
+		71 0.78032673000000008 76 0.127326359 78 0.085879654
+		5 56 7.7746999999999999e-05 69 0.007574473 70 0.0059212520000000001 
+		71 0.8182223489999999 78 0.16820417900000001
+		5 56 0.00019023400000000001 69 0.020156843000000001 70 0.015445876000000001 
+		71 0.62363312299999996 78 0.34057392399999997
+		5 56 0.00040924000000000001 69 0.044571132999999999 70 0.033039351000000002 
+		71 0.43309173200000001 78 0.48888854399999992
+		5 56 0.00030067199999999998 69 0.048862303000000003 70 0.036263305000000003 
+		71 0.43453393099999998 78 0.48003978899999999
+		5 56 0.00049558200000000005 69 0.090063839000000007 70 0.064286820999999994 
+		71 0.26026418800000001 78 0.58488956999999997
+		5 56 4.7976000000000003e-05 69 0.006491129 70 0.0050768130000000003 
+		71 0.85418561400000004 78 0.13419846799999999
+		5 56 0.000142674 69 0.021540810000000001 70 0.016545764000000001 
+		71 0.63119518800000007 78 0.33057556399999999
+		6 56 7.6129999999999998e-06 69 0.00081534399999999996 70 0.00064475700000000003 
+		71 0.60436957200000008 76 0.37354320000000002 78 0.020619513999999999
+		6 56 2.2198e-05 69 0.0026029550000000001 70 0.0020468019999999999 
+		71 0.82922500600000004 76 0.107384859 78 0.058718180000000002
+		5 56 0.00021782600000000001 69 0.040311140000000002 70 0.034508719 
+		71 0.46301926900000001 78 0.46194304600000002
+		5 56 0.00040750699999999999 69 0.079025262999999998 70 0.066193254000000007 
+		71 0.30201535499999999 78 0.55235862100000011
+		5 56 1.164e-06 69 0.000248006 70 0.000226818 71 0.98961543499999993 
+		78 0.009908577
+		5 56 7.9198999999999998e-05 69 0.01546749 70 0.013687918 71 
+		0.65662071799999999 78 0.31414467499999998
+		6 56 2.2129999999999998e-06 69 0.00031227199999999999 70 0.00028369700000000002 
+		71 0.91272642999999998 76 0.076857884000000001 78 0.0098175039999999995
+		6 56 1.4130000000000001e-06 69 0.00013553799999999999 70 0.00012818700000000001 
+		71 0.67811213300000006 76 0.31669224899999998 78 0.0049304800000000001
+		6 56 2.728e-06 69 0.00027639100000000002 70 0.00021941899999999999 
+		71 0.28054859700000001 76 0.71165414900000001 78 0.0072987160000000002
+		6 56 5.1500000000000005e-07 69 3.9499999999999998e-05 70 4.0540000000000001e-05 
+		71 0.34030844999999998 76 0.65792108299999996 78 0.001689912
+		6 56 4.318e-06 69 0.00026436299999999999 70 0.00021786099999999999 
+		71 0.37265484300000001 76 0.61787945500000008 78 0.0089791599999999999
+		6 56 2.7049999999999999e-06 69 0.000137687 70 0.000117286 71 
+		0.37067034199999999 76 0.62365493900000002 78 0.005417041
+		6 56 9.9699999999999994e-07 69 4.1442000000000001e-05 70 3.9186000000000001e-05 
+		71 0.34528742699999998 76 0.65266431199999997 78 0.0019666359999999999
 		1 5 1
 		1 5 1
 		1 5 1
@@ -31679,10 +32077,14 @@ createNode skinCluster -n "skinCluster1";
 		0.82687180999999998
 		4 2 0.120512024 3 0.16950198499999999 4 0.12889719699999999 
 		5 0.58108879400000002
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
+		5 56 0.0013990420000000001 69 0.10346143100000001 70 0.104604506 
+		71 0.17116004500000001 78 0.61937497599999991
+		5 56 0.00092114599999999997 69 0.122786566 70 0.110770058 71 
+		0.16361515300000001 78 0.60190707700000001
+		5 56 0.00065310300000000004 69 0.14298097700000001 70 0.118455636 
+		71 0.14206006400000001 78 0.59585021999999999
+		5 56 0.00068881699999999999 69 0.15114475599999999 70 0.102414089 
+		71 0.098705945000000003 78 0.647046393
 		1 5 1
 		1 5 1
 		1 5 1
@@ -31735,13 +32137,14 @@ createNode skinCluster -n "skinCluster1";
 		1 5 1
 		4 2 0.31310443900000001 3 0.030637368000000002 4 0.011222085999999999 
 		5 0.64503610699999991
-		3 2 0.29600832599999999 3 0.035702797000000001 4 0.018132674000000001;
-	setAttr ".wl[3129:3561].w"
-		1 5 0.65015620299999999
+		4 2 0.29600832599999999 3 0.035702797000000001 4 0.018132674000000001 
+		5 0.65015620299999999
 		4 2 0.26313384699999998 3 0.04126958 4 0.024771736999999999 
 		5 0.67082483599999998
-		3 0 0.42307070099999999 1 0.110065521 56 0.46686377800000006
-		3 0 0.412064653 1 0.110768731 56 0.47716661599999999
+		4 0 0.36797148899999998 1 0.095730982000000006 56 0.40606111300000003 
+		69 0.13023641599999999
+		4 0 0.379284391 1 0.101956939 56 0.43920741200000007 69 
+		0.079551258
 		1 5 1
 		1 5 1
 		4 2 0.0037211129999999999 3 0.000173924 4 0.000111877 5 
@@ -31758,7 +32161,8 @@ createNode skinCluster -n "skinCluster1";
 		1 5 1
 		1 5 1
 		1 5 1
-		1 5 1
+		1 5 1;
+	setAttr ".wl[3148:3593].w"
 		1 5 1
 		1 5 1
 		1 5 1
@@ -32186,40 +32590,40 @@ createNode skinCluster -n "skinCluster1";
 		1 5 1
 		1 5 1
 		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
 		1 5 1;
-	setAttr ".wl[3562:3822].w"
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
+	setAttr ".wl[3594:3838].w"
 		1 5 1
 		1 5 1
 		1 5 1
@@ -32518,9 +32922,8 @@ createNode skinCluster -n "skinCluster1";
 		5 0.94875785599999996
 		4 2 0.0050925750000000002 3 0.082371145000000007 4 0.070532517000000003 
 		5 0.84200376300000002
-		3 2 0.0023626300000000001 3 0.036215711999999997 4 0.032034537000000002;
-	setAttr ".wl[3822:4092].w"
-		1 5 0.92938712099999998
+		4 2 0.0023626300000000001 3 0.036215711999999997 4 0.032034537000000002 
+		5 0.92938712099999998
 		4 2 0.0028432599999999998 3 0.031708294999999997 4 0.029000537999999999 
 		5 0.93644790700000002
 		4 2 0.006862178 3 0.078668330999999994 4 0.069480376999999996 
@@ -32540,7 +32943,8 @@ createNode skinCluster -n "skinCluster1";
 		1 5 1
 		1 5 1
 		1 5 1
-		1 5 1
+		1 5 1;
+	setAttr ".wl[3839:4116].w"
 		1 5 1
 		1 5 1
 		4 2 4.6999999999999997e-08 3 8.78e-07 4 1.689e-06 5 0.99999738599999999
@@ -32857,8 +33261,7 @@ createNode skinCluster -n "skinCluster1";
 		1 5 1
 		1 5 1
 		1 5 1
-		1 5 1;
-	setAttr ".wl[4093:4203].w"
+		1 5 1
 		1 5 1
 		1 5 1
 		1 5 1
@@ -32884,7 +33287,8 @@ createNode skinCluster -n "skinCluster1";
 		5 56 0.000101235 57 0.0051522979999999996 59 0.76567142700000002 
 		66 0.0057506399999999996 68 0.22332440000000001
 		5 56 0.00019817200000000001 57 0.0092364700000000001 59 0.64907792100000006 
-		66 0.010430231999999999 68 0.33105720500000002
+		66 0.010430231999999999 68 0.33105720500000002;
+	setAttr ".wl[4117:4209].w"
 		5 56 0.00016230699999999999 57 0.010523906 59 0.63967906100000005 
 		66 0.011257573999999999 68 0.33837715200000001
 		5 56 8.1970000000000003e-05 57 0.0056582849999999999 59 0.767416294 
@@ -33057,10 +33461,8 @@ createNode skinCluster -n "skinCluster1";
 		66 0.066193254000000007 68 0.55235862099999999
 		5 56 1.164e-06 57 0.000248006 59 0.98961543500000004 66 0.000226818 
 		68 0.009908577
-		4 56 7.9198999999999998e-05 57 0.01546749 59 0.65662071799999999 
-		66 0.013687918;
-	setAttr ".wl[4203:4535].w"
-		1 68 0.31414467499999998
+		5 56 7.9198999999999998e-05 57 0.01546749 59 0.65662071799999999 
+		66 0.013687918 68 0.31414467499999998
 		6 56 2.2129999999999998e-06 57 0.00031227199999999999 59 0.91272642999999998 
 		64 0.076857884000000001 66 0.00028369700000000002 68 0.0098175039999999995
 		6 56 1.4130000000000001e-06 57 0.00013553799999999999 59 0.67811213300000006 
@@ -33071,8 +33473,10 @@ createNode skinCluster -n "skinCluster1";
 		64 0.65792108300000007 66 4.0540000000000001e-05 68 0.001689912
 		6 56 4.318e-06 57 0.00026436299999999999 59 0.37265484300000001 
 		64 0.61787945499999997 66 0.00021786099999999999 68 0.0089791599999999999
-		6 56 2.7049999999999999e-06 57 0.000137687 59 0.37067034199999999 
-		64 0.62365493900000002 66 0.000117286 68 0.005417041
+		1 56 2.7049999999999999e-06;
+	setAttr ".wl[4209:4567].w"
+		5 57 0.000137687 59 0.37067034199999999 64 0.62365493900000002 
+		66 0.000117286 68 0.005417041
 		6 56 9.9699999999999994e-07 57 4.1442000000000001e-05 59 0.34528742699999998 
 		64 0.65266431200000008 66 3.9186000000000001e-05 68 0.0019666359999999999
 		1 5 1
@@ -33438,40 +33842,40 @@ createNode skinCluster -n "skinCluster1";
 		1 5 1
 		1 5 1
 		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
+		1 5 1
 		1 5 1;
-	setAttr ".wl[4536:4742].w"
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
-		1 5 1
+	setAttr ".wl[4568:4710].w"
 		1 5 1
 		1 5 1
 		1 5 1
@@ -33545,8 +33949,8 @@ createNode skinCluster -n "skinCluster1";
 		4 2 0.0035377960000000002 6 0.19516039399999999 28 0.78075375899999999 
 		30 0.020548051000000001
 		3 6 0.122661571 28 0.73435105900000008 30 0.14298737
-		4 0 0.42666767100000003 1 0.129473845 2 1.8204999999999999e-05 
-		56 0.44384027899999995
+		5 0 0.39956814899999998 1 0.121250397 2 1.7048999999999999e-05 
+		56 0.41565005000000005 69 0.063514354999999995
 		4 0 0.42973067600000003 1 0.27160035199999999 2 0.093947644999999996 
 		56 0.20472132700000001
 		4 0 0.33804377600000002 1 0.34655674600000003 2 0.25380384299999997 
@@ -33561,7 +33965,8 @@ createNode skinCluster -n "skinCluster1";
 		56 0.061595635000000003
 		4 0 0.19902251400000001 1 0.27939261900000001 2 0.49758330599999995 
 		56 0.024001561000000001
-		3 0 0.43409823799999997 1 0.13553252299999999 56 0.43036923900000001
+		4 0 0.39253943400000008 1 0.122557189 56 0.38916743399999998 
+		69 0.095735943000000004
 		4 0 0.44228587000000008 1 0.270454739 2 0.092235650000000002 
 		56 0.195023741
 		4 0 0.33989794999999995 1 0.33602754499999998 2 0.24052875600000001 
@@ -33576,10 +33981,14 @@ createNode skinCluster -n "skinCluster1";
 		56 0.083545749000000002
 		4 0 0.205787998 1 0.28805158199999997 2 0.48378338500000007 
 		56 0.022377035
-		1 56 1
-		1 56 1
-		2 0 0.037581578999999997 56 0.96241842099999997
-		2 0 0.15537115800000001 56 0.84462884199999999
+		5 56 0.0093105670000000005 69 0.135296683 70 0.15861397899999999 
+		71 0.0038811829999999999 78 0.69289758800000001
+		4 56 0.038330059999999999 69 0.25806333199999998 70 0.28638117600000002 
+		78 0.41722543200000006
+		5 0 0.0047363659999999997 56 0.121292575 69 0.38828359900000003 
+		70 0.33485201999999997 78 0.15083543999999999
+		5 0 0.052156165999999997 56 0.28353140300000002 69 0.424592468 
+		70 0.234190489 78 0.0055294740000000004
 		5 56 0.0093105670000000005 57 0.135296683 59 0.0038811829999999999 
 		66 0.15861397899999999 68 0.69289758800000001
 		4 56 0.038330059999999999 57 0.25806333199999998 66 0.28638117600000002 
@@ -33588,14 +33997,22 @@ createNode skinCluster -n "skinCluster1";
 		66 0.33485201999999997 68 0.15083543999999999
 		5 0 0.052156165999999997 56 0.28353140300000002 57 0.424592468 
 		66 0.234190489 68 0.0055294740000000004
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
+		6 56 4.6699999999999999e-07 69 4.901e-05 70 4.1656000000000002e-05 
+		71 0.27105709 76 0.72737151200000005 78 0.0014802649999999999
+		6 56 1.716e-06 69 0.000205887 70 0.000171311 71 0.64253961900000001 
+		76 0.35119776899999999 78 0.0058836979999999997
+		6 56 2.6570000000000001e-06 69 0.00042840499999999998 70 0.00035258899999999999 
+		71 0.91064811499999998 76 0.076836767 78 0.011731467000000001
+		5 56 3.5140000000000002e-06 69 0.00076304200000000002 70 0.00064598499999999996 
+		71 0.97569935500000005 78 0.022888103999999999
+		5 56 6.6963000000000002e-05 69 0.014564524000000001 70 0.012220831 
+		71 0.66166540799999995 78 0.311482274
+		5 56 0.000199295 69 0.043461328 70 0.034899935999999999 71 
+		0.43663101100000001 78 0.48480843000000007
+		5 56 0.00035267399999999998 69 0.085281748000000004 70 0.066479667000000006 
+		71 0.26366949499999998 78 0.58421641600000007
+		5 56 0.00049292300000000004 69 0.14768720299999999 70 0.11253927599999999 
+		71 0.102294935 78 0.63698566300000004
 		6 56 4.6699999999999999e-07 57 4.901e-05 59 0.27105709 64 
 		0.72737151200000005 66 4.1656000000000002e-05 68 0.0014802649999999999
 		6 56 1.716e-06 57 0.000205887 59 0.64253961900000001 64 0.35119776899999999 
@@ -33612,14 +34029,22 @@ createNode skinCluster -n "skinCluster1";
 		66 0.066479667000000006 68 0.58421641600000007
 		5 56 0.00049292300000000004 57 0.14768720299999999 59 0.102294935 
 		66 0.11253927599999999 68 0.63698566300000004
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
+		5 56 0.0037402999999999998 69 0.069616120000000004 70 0.075751312000000001 
+		71 0.053837245999999998 78 0.797055022
+		5 56 0.0017887269999999999 69 0.036441451999999999 70 0.039187808999999997 
+		71 0.23395326499999999 78 0.68862874699999999
+		5 56 0.00078607799999999995 69 0.01687168 70 0.018177841 71 
+		0.43315099600000001 78 0.53101340499999994
+		5 56 0.000340167 69 0.0075532680000000001 70 0.0081553679999999996 
+		71 0.66531506299999998 78 0.31863613400000002
+		5 56 9.1267000000000006e-05 69 0.00210597 70 0.0022524659999999998 
+		71 0.88038329900000012 78 0.11516699800000001
+		6 56 4.1051999999999999e-05 69 0.001101816 70 0.0011244600000000001 
+		71 0.80896457500000007 76 0.13226590499999999 78 0.056502192
+		6 56 3.084e-06 69 0.000114189 70 0.000105426 71 0.66048634699999997 
+		76 0.33381037600000002 78 0.0054805779999999998
+		6 56 1.4929999999999999e-06 69 6.9585000000000005e-05 70 6.1296000000000004e-05 
+		71 0.362453358 76 0.6344341389999999 78 0.0029801290000000002
 		5 56 0.0037402999999999998 57 0.069616120000000004 59 0.053837245999999998 
 		66 0.075751312000000001 68 0.797055022
 		5 56 0.0017887269999999999 57 0.036441451999999999 59 0.23395326499999999 
@@ -33636,14 +34061,22 @@ createNode skinCluster -n "skinCluster1";
 		66 0.000105426 68 0.0054805779999999998
 		6 56 1.4929999999999999e-06 57 6.9585000000000005e-05 59 0.362453358 
 		64 0.63443413900000001 66 6.1296000000000004e-05 68 0.0029801290000000002
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
+		5 56 0.004498597 69 0.072532129000000001 70 0.088657238999999999 
+		71 0.120788912 78 0.71352312299999998
+		5 56 0.0020590980000000001 69 0.036531547999999997 70 0.044178347 
+		71 0.28691979400000001 78 0.63031121300000004
+		5 56 0.00085175699999999997 69 0.016128402 70 0.019493605000000001 
+		71 0.46866039500000001 78 0.49486584100000003
+		5 56 0.00032725199999999999 69 0.0065466300000000003 70 0.0079101910000000004 
+		71 0.68755388499999992 78 0.29766204200000002
+		5 56 4.9495e-05 69 0.001033934 70 0.0012507740000000001 71 
+		0.93048825000000002 78 0.067177547000000004
+		6 56 2.8660999999999999e-05 69 0.00069935400000000001 70 0.00080329399999999997 
+		71 0.84609597000000003 76 0.111783733 78 0.040588987999999999
+		6 56 2.8119999999999999e-06 69 8.9414999999999997e-05 70 9.9166999999999994e-05 
+		71 0.66447942199999999 76 0.33025343099999999 78 0.0050757529999999997
+		6 56 9.2299999999999999e-07 69 3.6510000000000001e-05 70 3.8321999999999997e-05 
+		71 0.32630364499999998 76 0.67168267500000012 78 0.0019379250000000001
 		5 56 0.004498597 57 0.072532129000000001 59 0.120788912 66 
 		0.088657238999999999 68 0.71352312300000009
 		5 56 0.0020590980000000001 57 0.036531547999999997 59 0.28691979400000001 
@@ -33660,21 +34093,34 @@ createNode skinCluster -n "skinCluster1";
 		64 0.33025343099999999 66 9.9166999999999994e-05 68 0.0050757529999999997
 		6 56 9.2299999999999999e-07 57 3.6510000000000001e-05 59 0.32630364499999998 
 		64 0.67168267500000001 66 3.8321999999999997e-05 68 0.0019379250000000001
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		1 56 1
-		4 56 0.86569411200000002 57 0.134086596 66 0.00021727000000000001 
-		68 2.0219999999999999e-06
-		4 56 0.71681591999999994 57 0.27039769899999999 66 0.012522388000000001 
-		68 0.00026399300000000002
+		6 56 1.567e-06 69 0.000172261 70 0.00013812500000000001 71 
+		0.33632368800000001 76 0.65874822700000002 78 0.0046161320000000002
+		6 56 3.6030000000000001e-06 69 0.00042974000000000002 70 0.00034377799999999999 
+		71 0.61790084500000009 76 0.37013163599999999 78 0.011190398000000001
+		6 56 6.9369999999999998e-06 69 0.00098983800000000005 70 0.00079038100000000005 
+		71 0.9038366470000001 76 0.069822542000000001 78 0.024553655000000001
+		5 56 1.2328e-05 69 0.0022824 70 0.001846767 71 0.93710661100000003 
+		78 0.058751893999999999
+		5 56 9.1329999999999995e-05 69 0.017785990000000002 70 0.014195058 
+		71 0.64851198600000004 78 0.319415636
+		3 56 0.00022816500000000001 69 0.046675659000000001 70 0.035816026000000001;
+	setAttr ".wl[4710:4841].w"
+		2 71 0.43269961299999998 78 0.48458053700000003
+		5 56 0.000383624 69 0.088710308000000002 70 0.065859566999999994 
+		71 0.25496926800000003 78 0.59007723300000003
+		5 56 0.00051407299999999998 69 0.14960575300000001 70 0.107308818 
+		71 0.085791066999999999 78 0.65678028899999996
+		5 56 0.00058991600000000001 69 0.25166075599999999 70 0.17117555400000001 
+		71 0.00020087100000000001 78 0.57637290299999999
+		4 56 0.101871953 69 0.36588524799999994 70 0.22174454900000001 
+		78 0.31049824999999998
+		4 56 0.25415607099999998 69 0.43999703499999987 70 0.19967738300000001 
+		78 0.10616951099999999
+		4 56 0.46692481499999994 69 0.40762014099999999 70 0.110359191 
+		78 0.015095852999999999
+		7 56 0.71681592199999988 57 0.13519884900000001 66 0.0062611940000000003 
+		68 0.000131996 69 0.13519884900000001 70 0.0062611940000000003 78 
+		0.000131996
 		4 56 0.46692481499999994 57 0.40762014099999999 66 0.110359191 
 		68 0.015095852999999999
 		4 56 0.25415607099999998 57 0.43999703499999987 66 0.19967738300000001 
@@ -33714,9 +34160,7 @@ createNode skinCluster -n "skinCluster1";
 		3 33 0.97122634699999999 53 0.020118042999999999 55 0.0086556099999999993
 		3 33 0.82145903999999992 53 0.080820355999999996 55 0.097720604000000003
 		3 33 0.63361762100000008 53 0.104001515 55 0.26238086399999999
-		1 33 0.42411628899999998;
-	setAttr ".wl[4742:4866].w"
-		2 53 0.144050603 55 0.43183310799999997
+		3 33 0.42411628899999998 53 0.144050603 55 0.43183310799999997
 		3 33 0.28669475999999999 53 0.18787900900000001 55 0.52542623099999997
 		3 33 0.15149759099999999 53 0.27799870900000001 55 0.57050370000000006
 		3 33 0.031823851 53 0.410604839 55 0.55757130999999993
@@ -33856,7 +34300,8 @@ createNode skinCluster -n "skinCluster1";
 		11 35 0.0080876779999999992 36 3.8530000000000002e-06 37 1.11e-07 
 		39 3.2839000000000002e-05 42 0.00097192700000000003 43 4.1800000000000001e-07 
 		45 0.073710706000000001 46 0.22454278999999999 47 0.69238874699999997 
-		48 1.03e-07 51 0.000260828
+		48 1.03e-07 51 0.000260828;
+	setAttr ".wl[4842:4943].w"
 		12 35 0.031609150000000003 36 1.4863e-05 37 4.3000000000000001e-07 
 		39 0.00012459 42 0.0034699829999999998 43 1.3599999999999999e-06 45 
 		0.25109667099999999 46 0.46433022299999993 47 0.24877876099999999 48 
@@ -33906,10 +34351,8 @@ createNode skinCluster -n "skinCluster1";
 		49 0.56040976900000006 50 0.11892978899999999 51 0.017183869000000001
 		6 35 0.094918459999999996 36 0.00029355400000000002 48 0.67573513299999999 
 		49 0.161396601 50 0.036980253999999997 51 0.030675997999999999
-		4 35 0.299681688 36 0.00027478499999999999 48 0.64467374100000008 
-		49 0.036727106000000002;
-	setAttr ".wl[4866:4993].w"
-		2 50 0.0097043919999999992 51 0.0089382880000000008
+		6 35 0.299681688 36 0.00027478499999999999 48 0.64467374100000008 
+		49 0.036727106000000002 50 0.0097043919999999992 51 0.0089382880000000008
 		2 35 0.929633563 51 0.070366437000000004
 		2 35 0.47628003800000002 51 0.52371996200000004
 		5 33 0.0011697470000000001 35 0.28790022300000001 51 0.71091501500000009 
@@ -34054,8 +34497,9 @@ createNode skinCluster -n "skinCluster1";
 		30 0.01234465
 		4 8 0.95071651299999993 26 0.0066531480000000002 28 0.019657343000000001 
 		30 0.022972995999999999
-		4 8 0.79727512199999995 26 4.5499999999999998e-07 28 0.079161154999999997 
-		30 0.123563268
+		2 8 0.79727512199999995 26 4.5499999999999998e-07;
+	setAttr ".wl[4943:4994].w"
+		2 28 0.079161154999999997 30 0.123563268
 		3 8 0.59023872700000002 28 0.15532423300000001 30 0.25443704
 		3 8 0.42370258000000005 28 0.20220152199999999 30 0.37409589799999998
 		3 8 0.28670347299999999 28 0.26987772700000001 30 0.44341880000000006
@@ -34123,10 +34567,9 @@ createNode skinCluster -n "skinCluster1";
 		7 10 0.52565045300000013 11 0.10522730199999999 14 1.0000000000000001e-09 
 		23 0.33209621099999997 24 0.028555888000000001 25 0.0053564119999999996 
 		26 0.003113733
-		6 10 0.37670964899999998 11 0.11066912600000001 14 8.0000000000000005e-09 
-		23 0.47602685800000005 24 0.027693334 25 0.0066671580000000003;
-	setAttr ".wl[4993:4994].w"
-		1 26 0.0022338670000000001
+		7 10 0.37670964899999998 11 0.11066912600000001 14 8.0000000000000005e-09 
+		23 0.47602685800000005 24 0.027693334 25 0.0066671580000000003 26 
+		0.0022338670000000001
 		8 10 0.39114257400000002 11 0.11223996899999999 12 3e-09 14 
 		3.7e-08 23 0.46101217500000002 24 0.027637153000000001 25 0.0065119720000000004 
 		26 0.001456117;
@@ -34735,8 +35178,8 @@ createNode dagPose -n "bindPose1";
 	setAttr ".bp" yes;
 createNode ngst2SkinLayerData -n "ngSkinToolsData_skinCluster1";
 	rename -uid "B59A815E-47E6-05FA-8B6B-42A12F11EB6A";
-	setAttr ".ld" -type "ngst2SkinLayerDataStorage" 16 211559 {
-"jaaXAWSDEwAABwAAAAwAAABCYXNlIHdlaWdodHMBABEBBPA/EQoBLAEYADgRERUcEST+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAAZCAD/BQEA7xp8S/5YS/5YS6ZYSwW3/rgA/rgAyrgAFtNM/mgB/mgBpmgB/rAA/rAA/rAAPrAA/jgC/jgC/jgC/jgC/jgC/g==",
+	setAttr ".ld" -type "ngst2SkinLayerDataStorage" 16 238800 {
+"0a+oAWSDEwAABwAAAAwAAABCYXNlIHdlaWdodHMBABEBBPA/EQoBLAEYADgRERUcEST+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAAZCAD/BQEA7xp8S/5YS/5YS6ZYSwW3/rgA/rgAyrgAFtNM/mgB/mgBpmgB/rAA/rAA/rAAPrAA/jgC/jgC/jgC/jgC/jgC/g==",
 "OAL+OAL+OALeOAL+CAP+CAP+CAM+CAP+0AD+0AD+0AD+0AD+0AD+0AD+0AD+0AD+0AD+0AD+0AD+0AD+0AD+0AD+0AD+0AD+0AD+0AD+0AD+0AD+0AD+0AD+0AD+0AD+0AD+0AD+0AD+0AD+0AD+0AD+0AD+0AD+0AAA/hJJC/44Dv44DsY4Dv74CP74CP74CP74CP74CP74CP74CP74CP74CP74CP74CP74CP74CP74CP74CP74CP74CP74CP74CP74CP74CP74CP74CP74CP74CD74COUH/ggH/ggH/ggH/ggH/ggH/ggH/ggH/ggH/ggH/ggH/ggH/ggH/ggH/ggH/ggH/ggH/ggH/ggH/ggH/ggH/ggH/ggH/ggH/ggH/ggH/ggH/ggH7ggH7Qj+WA3+WA3+WA3+WA3+WA3+WA3+WA3+WA3+WA3+WA3+WA3+WA3+WA3+WA3+WA3+WA3+WA3+WA3+WA3+WA3+WA3+WA3+WA3+WA3+WA0+WA3+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAb+UAZ+UAb+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+eC3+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",
@@ -34913,36 +35356,63 @@ createNode ngst2SkinLayerData -n "ngSkinToolsData_skinCluster1";
 "OGf9Www+/6zMPS8X7T1TaWN8KKXVPUboY9ZXprRCQACYcTWkFSwBEz7K3sCqtxAaPrFlFF9L6PQ9nJ7XJdO10T3Jj/HeAKWJQjgAmEoU63yJ/SI+IQ0UAYgWMz4gHSZ5rGwGPpPABa2XD9A9X1m94fkGs0I4ANgVKAybS9A5PrhzcENwt1U+3aLJMGKUKj64UvpxGr9APkuvP9TS2Qg+FKY71HqA4T32VAoQRye7QkgAEQF4zrMjRmP2Jj69TI7r8cQBPjvbtfu28s49opyYaA7Tn0I4ALhjvybc2lNqPSnDmeqznfU8X1JSr8KaXT0oJkw4CxocPaVz5pIMMEM9YX/qGuyWDkJAAD4BAHi/04uyFDjEPYvrpoe2L+g9GJrTAPcuBj5le1ZMQi/iFUCYJx35iWumsDxCXDtqfirEPLEA9WHQry49eQn8g32mDT2b21ZI2lgyFTBeAQDYTrQZ4glZLD5LmLvldKlIPocvbm6/Les9YvNtt9iMCT5EeeRzsVOePR6jwoiKxXM9AmAIkd5PUkJYADhSBVxMTi/dPYBxNySW5FdCIAA45I01BPDs3Dz1i6tQpPjpQoADONSlbNfZk8o9v696qnonaEJAADjBcLJphi2RPKc367OO3M1CQABYbI7p6InW7D217BSgf46UPQtQVSvDf5YVSDh1er1TjqgjPMPpGZ3KS9NCQAARAVgUTvbU0YINPirC/L048fE91NGHloFlBiJgCf4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAF4BABSP/rEi/3hGcA/+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQ==",
 "AP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4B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",
-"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/gEA/gEA/gEA/gEA/gEA/gEAhgEAON767T6Wq8A/C2R9o3hdtP5wFP5wFP5wFP5wFP5wFP5wFP5wFP5wFP5wFP5wFP5wFP5wFP5wFP5wFP5wFP5wFP5wFP5wFP5wFP5wFP5wFP5wFP5wFP5wFP5wFP5wFP5wFP5wFP5wFA==",
-"/nAU/nAU/nAU/nAUOnAU/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEAGQEYGPTkDXpCsOLgChjYfAybJoK44kAACQFg8D+CmGCCDmHvP5dPmIsg2Ow/QNeLQh8O5vpYABEBfpANfiAA/gEAfmAAfiAA/gEAfmAAfiAA/gEARgEAmASzgYHvMME/jDm/dLMf0j98ZuJ7TQ/hPzrC79kE4Oc//dRLgJDB7E0AfqAAniAA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEACQEggxMAAAcAAAA5Ik8InoAI/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igA/igARigA9BcB0ut2BtPKxT8N7wU4amnJPzrvZ54Xhco/bd5NVIdPxz/ITGBeCGPAPwxIQoXl4sI/hN3xwjCxwz+5PMVPFkrNP/MVtYshfs8/t5fexA8b1T8WRNbP3xTYP2XP4Xkd3dQ/JCZBcg1i0j8zeDjcGsnRP12CGSUn/NI/biZsPJz30D/2//f4ZDbYP/kg7e1b+dk/xe70z/wn4T/EqeRskCrkP8zxNwuAStw/w/jYiuF43T/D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",
-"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/tABNdC4gVpmz3QYNT9/YavX6QbUP84K3RI5pug/Fd+tK+Wu7j8NCddfIhbuP/9n2WQUVu3+eAAVeP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAA==",
-"/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEAdFRt2LEjEKU+8U+c/JW3pT8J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",
-"GLI8VJGh3+WCKAAYreICyIAV70LoVfBPCjOFfivz5T65vh24RV/VP8X2HbPPYNQ/KcgdGcgewD9aUbDsRkLAP0YWM0wq97o/Je98L3sT0z9jXQG8Y1/UPzlNZnBPbb0/4iFIEM1UDz8+oAC+AQB42nc25+BB5D9W/BOq0l/lP1on8yGyndY/FZ326zpMwILoAF4BADi4FMi9IejXPzbt7fySfbuCSADYRmNkVPWssz+LlwCSr0TUP0E0aOrexeY/UQaEgrAN5T8Cd3Qhq8XjPzd+zjL79OM/l6BNQ6Di5IJYAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAD4BAFjPO4ydoEbnP8ao1TUGetY/OiTgCZOrs/5IDv5IDkJIDljYtyjWFu7APyaIgTImXdU/MYVD0UhN5P6oAKKoAFTDyLzW2528P7D0dEnfItU/vlRMqWx+hvgQ/gEA/gEAPgEAVMzot9/j37E//4bmmjyw1z9+aO4ndxT+yAD+yADGyAD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQBeAQDCsXP+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQ==",
-"AP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAIoBAPCftgdnCxk+VT82WwwGGjM4P6w+xNJ7C1Y/4d9qEFpsRD+m0Rwk8v56P7dd836WXlY/NiTmKgLvTj9EJtnLL6mHPwQK+ek7foY/q+ezrI5ckj8AnnXW7hyRP3BuV9Cm6JA/P5At/z9akD+czXkK2qSaP0/uu6JLTJA/J2FDDebhij9zcu+Sm8FPPzXFRbj4s4k/TC/AN1U8hj/rwN8UMAGXPz5DJ/A+9C3iCHPKoj/vxVc1GqaDPy5AI6VyfJU/yBmM3BK5jj968ud6m2LjP19+nzz7puM/2kCq9RNk5z97hM933kflGlQxQPA/ACC3A/Xy7z8vkBpFvv3vGRgFAQDwFRDwaaBkJq3zbe8/Ad6KDNzNsT8GYG+SoXCyP9JD5nTIqqs/pBHV/mlpJz8F/M2JGoiePwcMSSNIUJI/S7Lyt+fr4z92Sl94TVjkP/5wiNfwvuU/bqIhXpEP0z/6Oie70C3NP04v4iEWleI/AAABeRzwPzh8RRq3u2aQAAEmAAAdoBEQuG+yaePskNc/cdu4Ce+K2T8ggTEiFCfXP6/m23vTJdc/Hp5umcPp0D8UZsCLolXXFTjwhlNe5ymOYu0/t4RuSpfY7T8n5SEFbabvP2PhxzZgqu8/sPPb1yq37z8YAXPl/k/vP668vBnyb9g/EngCjruixz96EMKXVVW7P/rK9zNdD8Q/Q74GWQtzxj+/q+3TUQrMP0JMNWLzIso/++B3/7myzT+8Jlx6V6jUP5q3fcsjN9M/MMTru4Gc0Q2QRgEAGHdhDbogjSJiIAD+AQD+AQBeAQBUfmj6MLWQiD9YynxBFY4UPyAWjHfPX2YERRi2xCsxmIadgugAmPMUPuwEnaQ/gJN+QCD9kz/+qhQq7KHIP6XE+MtIw3Q/MJB8GmDLpmJIABi+iDILTEWoYiAAEQEYuG/7DT4xpmIoABTURS3PiaumqAJYE3napAr07z/YqnsdaPDWP8tdnWvG2oFiYAC+AQA4NPYdMN8XcD9zLapA0mzVDVh5yAlQRhAAOFafV93B9+8/vIN/VxUo2A0oIAAAQlIn4DQ9ihUQ/gEAVEzFrYf55dY//GxOq8SB7z8SonSBtGcxQP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAGYBALjzM7On7rhnPwbuZ80Kt4s/5S/J6vYInD/KCGmk1N3LP9Hv6tSMZ+U/C7OVVTms720wRmgDSeKGGAC4vcyBefr/7z8AOfB0+3ntPxni43jMzOM/Ciw/V9eaoj8f77egsFmRPw==",
-"X4OIfX0Pnw1Y/gEA/gEA/gEA/gEA/gEA/gEAhgEAuGKTybYClfw+BXc3wFAunD9YmztecsKHP2xRPJHfiZw/R17JEK8H5T/e8hPE6TnuLdiGMAIp+mYoALgLw6oRUP3vP7Bea6Y9yuU/2N4Lxk+HzD8LYkH0AMSeP+XKUl7pOIc/4SOJ/IuZWA1Q/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEAFQEAAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAA==",
-"/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEAngEAAD7+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTT+KTTqKTQ4rhtww2+ShD73nq3BGjVWIgsn8EA7ltVt/mIIP5yxTC4XVFE+PSvnZl7xgD4MWYnVPfz1PvhvZmA6Iu8+aJDYPDkV6j5WbEetXRYhPxtewK4QcUM/ADpUJzi8pRwKmAwhP7vryfzIxPMVaBEB8D5oQhfDOkt1P0BTFkju6xc/js3ujn+YMj9l8WSwP3paPy5oTAwF7aA/CFzeuY7TPD/5OQ==",
-"ZlUhr4s/bRJigbfEVRVwOEw5zw+tLlk/XFszLsnuMRUYPgEA8GmAAp46h0GSPwx50HmARoU/6WFoD/CdjD9MMIMPHWeJP6Itea4i2qM+ASv+FF/cHj+Azlp4MhIiP67dY9K50zk/dT4z/wpDOj/VnELqNtZEP+TUxOEsUt8/uAhehG9P4j+YaKX4yja6PwAACXoY/oOZVxMSgWKQAF4BALjI/FR5ci/kP8YN96MxOeM/XeNzubBr5D8f70EcIWrkP/EIplWBcOc/U0bJEvM24hVg8IZAMXGFeDoYP7C8cQRr2BI/huqCpARm6j6bSGEx8Cf3PsRhsnyfVAM/hurgLbk7fT+DG9sJnQbiP1vLhMH5K4w/tal6dxp9UT+0Up7yAnlIP/zDuZtB0j4/KjHECeEYQT9Ya8SqydFRP36+eZCyO4Q/+A71vGDEij/XEEkPTyWoP15ti7fnPaQNkADwQggAGEzrKTCv/u9CGAApCEYwAP4YAP4YABEYWN2qd6AHie8/E3v0rjz/7z8h4CwTrn/uYqAAFJWme/WH32YgABHYmHbXOlVS2u0/oCJ3A3Lk7j+l/2c7ozXnP9XQN0taxO8/pSjWoR4K7hUwETgRCBRETSSImQOGaAAUVzEU1csSZigAGA7kle7eFoUNWIYBAFRwQiJx8uRXP6NuxCnnguQ/78eLrPGc/tgBOdg4xz0Apsvf7z/ylLGzykDlopgAOEnsgVUEH04/l0i7Fa+L4w04HPA/omLBKQaI/qAAGaBYQS/+bloM5D9oWTUFnViMP2GagJ1SCZMNcP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAIYBAJhFio0iCRLbPt9b9qmDuEo/cpoBUcErZD/D4G2B+jJmPzJGI1LATRXu0AJF0LiNSfySgS4qPhYHoWwn4Bc/CMviueSBPT9/vqU3dJRUP0uBA+po0zg/nxEFoqxH60IgCP4BAP4BAP4BAP4BAP4BAP4BAH4BAJjVEBZkR+X1PuuvwCcZFkE/xy4h6AC5Tj+uv5CBoEBBP9u/Y9F83xvuSAJFSBEBmLhSZ54q+Nc+PViZGjeVdj9lwTEtrG10P9yOwPa2WGE/fihsmZK0Cf5wABVw/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/g==",
-"AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQ==",
-"AP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAOoBAAABavxpBJqZAQEEuT8BJER4DAAAAGNsb3Nlc3RQb2ludFEdOQEhAQQIAgAABQQIAwAABQQIBAAABQQIBQAABQTw0AYAAAAfAAAABwAAACAAAAAIAAAAIQAAAAkAAAAiAAAACgAAACMAAAALAAAAJAAAAAwAAAAlAAAADQAAACYAAAAOAAAAJwAAAA8AAAAoAAAAEAAAACkAAAARAAAAKgAAABIAAAAsAAAAEwAAACsAAAAUAAAALQAAABUAAAAuAAAAFgAAAC8AAAAXAAAAMAAAABgAAAAxAAAAGQAAADIAAAAaAAAAMwAAABsAAAA0AAAAHAAAADUAAAAdAAAANgAAAB4AAAA3AAAAHwAAAAYAAAAgDcwBxAHMAcQBzAAjDcwAJA3MACUNzAAmDcwBxAQOAAnECA8AAAXEAcwBxAQRAAm8BBMACcwEEgAJxAQUAAnEBBUACcQMFgAAAAHEABcNxAgYAAAFxBwZAAAAMwAAAAHMADQNzCg1AAAAHAAAADYAAAXMADcNzAg4AAAFBJg5AAAARQAAADoAAABGAAAAOwAAAEcAAAA8AAAASAAAAD0AAABJAAASTJ4MSgAAAA55bKBLAAAAQAAAAEwAAABBAAAATQAAAEIAAABPAAAAQwAAAFAAAABEAAAATg1cAWQBXAFkAVwBZAFcAWQASQ1kAVwOHW8BXAFkAVwBZAFcAWQATg1UAWQsQgAAAFAAAABDAAAA"};
+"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kL2uZD9WP5457dBaP7/6cWBopoQ/LJSzf/wWkD8xiP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAA==",
+"/gEA/gEA/gEA/gEA/gEAHQEAAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAI4BAPBAD0ywJHZP5T/Ad4XwjqXkPyls9iKr0uU/Bv4JsteI6D8/jtcXIXbnP1eaZOOhQ+Y/wWfkXLfA5T+4t5KhYkXlPwD+5T3+5T3+5T3+5T3+5T3+5T3+5T3+5T3+5T3+5T3+5T3+5T3+5T3+5T3+5T3+5T3+5T3+5T3+5T3+5T3+5T3+5T3+5T3+5T3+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AP4BAP4BAP4BAP4BAP4BAIYBALhik8m2ApX8PgV3N8BQLpw/WJs7XnLChz9sUTyR34mcP0deyRCvB+U/3vITxOk57i3YhjACKfpmKAC4C8OqEVD97z+wXmumPcrlP9jeC8ZPh8w/C2JB9ADEnj/lylJe6TiHP+EjifyLmQ==",
+"WA1Q/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEAFQEAAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4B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/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/g==",
+"AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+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AP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAA==",
+"/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEAxgEAAEr+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+s1r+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AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQ==",
+"AP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAM4BAABM/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA/rVA7g==",
+"tUAatUDwn1wzciJ6Yuw/eMVDzN2P7T9YzN9Cx0PuPxb9K3tff+w/sWD9+54k6j9YVAKRSCvrPwyheyfiO+w/ZeBcN5Vo6j+8Mg2HaIDuP0Wtx23+j+w/hHtBdw7v7D9wi9r0i7PsPyNhqV/IH+0/YUjfc+4/7T9BRnzphALuP5iIV4o9S+4/j7Yc3XAZ7j8GSgEXo6TpP9V87oSJYO4/lNmqicXG7T8+IzfwQMfdCs0VZe4/64dllMuN7z8DzBcLg+LuPxZ6+Now9+4/KhGDd+oJ1z9+9HKJAaTYP4YiYjbpUNA/zvAd1tpT1T8ADVE8gmYtoF8MCj9hujbc6M2HPg0XQgEA8GltZA32VqgCPuPIvMky2ew/vTTXt7i+7D8j6oh3u4btPwX5uRi5/e8/oJ7uUIB/7j9Tk09MQxTvP52DkF+4Gdg/yaDV9C1C1z+P+trggXPUP/+kbnDXF8s/DZ5OQ3hgyT+HHlx9eCHUPwAACXscKpJXOU+yvD0JDqYBALiKmEdT8VpJP7c6iA91BPs+62ukoVQ+GD8m9j1u2UY3PxS+K+VrLmo/hihv4M/PsDUI8IblB3aP6t+0PwwzwaRZMbE/BuIb/7NYhj/iAbwdbliFP5LojtD2HII/FagiIQAzjT8OUEtLluurPwmfyh1QhOk/AhTFtk+D7D8ei7/lSurqP8evsTK0Vuo/r8SFnUz26D8Wav4hFGfpP7B5MOFFNOg/Ovl87IMi5T+NiKFLhq/kP29ykW1NteUVkD4BABhAKZuFP8ztYqAB/gEA/gEAXgEAWNlQfnapBGQ/e2xgAL2A7T4a4/5e1Vp7YugAGGT6NwhZOXJiIAARAZiYGy/vKaGaP3o9UmRc4Y0/nxJm+r7jtD/DCvVTMFRhP7xYl2MwwodiSAAYyUooAtLAhWIgABEBGC8Glthbi4hiKAAYXLjUi+3t6aKYAVi/VRme7zpBPqTqDYIYQeU+4g3i0RYr16JAAH4BADjJEPFyS83BPlB+lBBBT1FiuAA+AQA4y8nqOkE0AD9JSGGm97yHFTgYZ7HE+31XVhUQ/gEAWH125of+po8/1kKxaF5aTT94fHoT+Wuc/gABNQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQBeAQC47hcq6XIx7D/hG2psoZntPymdPpIbye4/EA8oafrl6D8u1P6///rUP+Jzz/YXwITuMANlMNi4ueZ5AQ/GPrN+qiAjJrQ/FExlq6Fa2D/YNxKrisjuP1XHlN58A+8/4RrxC2Z47T9f5k580izt7ngABXj+AQD+AQD+AQD+AQC+AQC48SbkftFQ7T/RNzrigKbtP5mqgHyiMe8/yP3nNIcQ7z8wLcTD7w==",
+"5NU/ptCKtV9PrP6gATWguIFaZs90GDU/f2Gr1+kG1D/OCt0SOaboPxXfrSvlru4/DQnXXyIW7j//Z9lkFFbt/ngAFXj+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQBeAQB0VG3YsSMQpT7xT5z8lbelPwnRCA7E+5c/vJu1ULtxJiAiGJ20bl/T96Oi0Bu4pt1AqNOK1D/13eZ9gW/VP5TPyIIKktM/3FRo9k6p5D+hxlJN51LlP08T+7u18OVCWACYReC7EkO/0j9g7uSsfzGxP2ETGhCtH+Q/7dtrL1KNtT/HLiOK8inVQjgAPgEAGLI8VJGh3+WCKAAYreICyIAV70IQIvBPCjOFfivz5T65vh24RV/VP8X2HbPPYNQ/KcgdGcgewD9aUbDsRkLAP0YWM0wq97o/Je98L3sT0z9jXQG8Y1/UPzlNZnBPbb0/4iFIEM1UDz8+oAC+AQB42nc25+BB5D9W/BOq0l/lP1on8yGyndY/FZ326zpMwILoAF4BADi4FMi9IejXPzbt7fySfbuCSADYRmNkVPWssz+LlwCSr0TUP0E0aOrexeY/UQaEgrAN5T8Cd3Qhq8XjPzd+zjL79OM/l6BNQ6Di5IJYAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAA==",
+"/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA3gEAWM87jJ2gRuc/xqjVNQZ61j86JOAJk6uz/jAy/jAyQjAyWNi3KNYW7sA/JoiBMiZd1T8xhUPRSE3k/qgAoqgAVMPIvNbbnbw/sPR0Sd8i1T++VEypbH6G4DR+AQBYfmjuJ3cU5T//huaaPLDXP8zot9/j37H+2ACi2AD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQA+AQAATv6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCP6RCD6RCP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAHYBAAAA/gEA/gEA/gEA/gEA/gEAAQE89sX4XAFbIg==",
+"P09Sh9d5q/A+/lQBvlQBHEJ3IC+AySU//ngAvngA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEAGGpOC60WA0b++Ar++Ar++Ar++Ar++Ar++Ar++Ar++Ar++Ar++ArC+AoYuaYECojm/f4oDsIoDv4BAD4BAPDXaZ5BbOWk4z/1vcPwJHHjP4t4rHKYN+Q/ALMCBZWe5D9+X29K2xDmP8hMPTyLvOQ/pddFcYP25T+iJxLR8O7jP8C9R+4pF+I/fkyS/Z8T1z+uOHGd3+3UP7t3MeVisN0/+LvuciCN3j+ZscEs0yPYP5bzJiifYNg/7AvBy53t3T/Dkr/kEirbP0LqUezZ09M/smdYqqH/vj+k7x5WFxmrPzrV2oGZtc0/g8wRWh0vwT8p4KDaY7bBPyc3YYGQLsk/Jpt5ajd/tj/sN7Cli0S9PlRJPojw1J8+PigBWH5DF53gqZQ+3Fvxv2sACz9IAazRIbDtQsABeFGrPRZY988/4kFpPi6mxz8xTTo9hr9pP/+IN8Bl1KX+qAT+qASiqAQYs5LTBh1Og/6wAP6wAKKwAP4BAP4BAD4BAPQOAbiebomtwmQ/rTCuFkOVXz/NLp+peiBSPzfEx1RZZlw/qNRYTYd8bz/LL+WhDeFyP3EpGsi5VHA/AiHZyzQrWT/gGxDsgPlBP44agREG1lM/6MAPTPBmST8H5b83PT9cP8zxfo8u3V4//CdqLfOaWT+ra58boEFOP01yYwYY7kk/z7UYK87qQz9C5idE5NllP2KQu/YYojo/tA7smxyLST+m2BoTW0XmPwUcI3ihpuI/SpS5P1PUGT/9CQTCeSkFP/2EtMPTXjU/PU7GMMmqMT/cgcH0fovyPrwz/dFk/+I+oSARzI9q2D5HmhQt8QLOPgAAAAAAAAAAimXdykE4KD7j+RORw1SzPQAAAAAAAABGnwHwZTYmaJxbIT0jwgoNVPI2PxdIOv88XjM//WhZ7F/tJj8LBBgQDd+3PtmKkWVGkDY/Uszh1/dbMT9tjdNUkj/mPqd8FA/Pzd8+gfNI2s9vyD5XPYwBxFTyPufQluxubvo+MVuA8SyeAFXAHErceknkmNw8RokAdgEAuOiks0C1vXU+dI4GlU5VIT4Aev2DRBU/Pi39EK33110+N34sEvXIkD64v2bXJabdlRDwhtHY0GpEyb4+41oPpjWevD7MwEzuuWCIPtfw754HhHQ+RoyePaWAdT5HTA==",
+"F/lm/5g+TEkoXyf+0T6C+rjOxwUTP8meDlpp/vo+3LoM0IOZAT/M8hPP3OH1PpvzmTl3k9E+70Ny2W2X3z79C+2fL0H3PsEum3skMRA/Y0uWaHthHD/hFw48xjYgNQA+AQAYL1qvC6jFHxWw/gEA/gEAngEAWFXFx0BIOos+cBCu4FuSGj42zuAlG3WtYsgAGHr3CSygvZtiIAARAZgXZVd1yV3DPhpIe25d4b4+/QLre0Ll5D7W4E+xA5mRPpfvuhEOx7RiSAAYqjEUgKVmt2IgABEBGMRHHqmBnbliKAAYS45HqVjsD2IgAD4BAFgG6ob5HJBmPWEmUbmC0g0+XKJ7DvcnAKJAAH4BADh4HFgy9oDmPet1tcFoMXaiWAA4qXf1z7oSKz64Oilu1r60FTgYHi3I/ljahxUQ/gEAXFylWLbdTrQ+X2Jypm8Faj6ThRSL2PvBPf5YAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAF4BANh44NbijZjmP2ldd6ZtgUc/Tr/UA2yDPz/uYe9RfAEVP+UhborMG+4+mJoGfqbk1D42JLRGT+p87jADZTDwRsYE0X4+acc91Zw8J2VUtT430wNZIJ3WPqfX2ElrXt4+FmUw6vA0MT+PqkgQTg5PP22yFtlm2Fo/rHPt9FHT3D/Hua9eBg7IYlAGPgEAmOka5kvgetg/+CNxpaevxj+qXQUVTU2nP3+drA8qktg/NKZEA4gYwKJQAP4BAP4BAP4BAF4BAPA+5V5hd2pA0j+vRmnvhaPhP8fZLaAk4ks/KAxI16qfRj8zNiJ3b+UrP9Bm33mV0ds+yPQAzu3OzD6ObXFErg+k7hgCRRgRAfBGpkV/ClxnLj70iIYk3wbYPlKjeFextPE+jMoy9c4mFT/+qB2gfio5PwSnKE/uLkA/tNUfJTPa5T/TIegRQqjZP1p7VmykOcL+0AH+0AGi0AHwecxujP8hVXI/ocPGZMhMrj/gJ+Jm7K+IP7eZQCTkdU0/0qX4itY7sj4Q2NLzHDdKP2XZEFLgL5k/O4+j6REUpj8JhLDsRTCZP9mUEDfsfJU/1X/OaatLjD90vtiQva5kP1Y/njnt0Fo/v/pxYGimhD8slLN//BaQPwAAMXL+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQ==",
+"AP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAHYBAPA+D0ywJHZP5T/Ad4XwjqXkPyls9iKr0uU/Bv4JsteI6D8/jtcXIXbnP1eaZOOhQ+Y/wWfkXLfA5T+4t5KhYkXl/ogU/ogUoogU/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEAEQH0CANUoSXa5JXMPytCGJAKMNU/sLHWpPin1T/qvSbNDkTMPwDC1tDnVco/FLGDtGmj1D+72myBR7bcP++49jOk+OA/SxexR5d04D9TZq+8tvzcPwSobILNF90/MPmo4jH04D8Wk6HCxYniP203JEaBw+E/9GXium054j/ob+aSOXDdPzwrEussNsY/YWleW3z80z8ZE+oYUcnAPxrI5+vzhbI/fESQH/+Ssj9kA91HmgPBP848Z7r5yME/vXStOPwttj/Z0fvuKlPVPwPdZWovjMc/XfIOc0YW3T9Pk1C7yF7dP9iY0iLfk+E/ho4qqBotmz+NtVJLYf2WP2AfN71RC5s/fu5f7dwTgj9icL4wyNOCP4a7ae4plnw/nF3SVud/tj/4evCm2TnUP7TGgIIhL4U/JuPG4wygoz8BNk8evER0P1RMgqXCVKg/7f3/ChxChD9lGcMkWgnjPwcRXenYL94/U1zaGqCDuz/F8lN3QSrTPwPaazFHWGw/fPwqw3oy5T+CmufEeZXlP9trcQf+suA/wKL/mMKi4D9qeDSaoY7AP/netrFmN9U/TkbBxi6Z0z8FxIJ/dzK2P0kEou9S0HA/Af/XfgshiD9IG7FAxlqxPzzh3v23xqc/xdtFCpOMtD8/yvD+P7aXP7j0ulOvwKA/lI5TQmhBtz+BSJppEyjFPyJQCtNPmMY/JV7ayzSF1T+nH4wHC5DVP8BXx7VgUeA/hBBXnD9j4D/yytYy0R/kP/bpGsqbXuQ/L+swzspY4z/AkeM8Sy+KP0i6TEcnJ4k/vsNXYVW0oD8C6XyBNfy1P8q98Ou2h8U/grYdk/bL1T+XmScr80nfP1k6rcr4uN4/SIHqU2q34j9uMZZYai3BPw08bWkmKNU/t1SGMUgdlT8b+QczTxCuP8Y60pF5kN0/9F1M++us4T+UKKCz8kqEP9VtOUXyGtQ/9FvqMjMbhD87Q/DE+zF0P0a2ckJC5X0/yNVOvAGwWz9V3kZ1qmOCP1UmCwUuMHY/Twnq/lUcYD8AAAAAAAAAAAD+0Qj+0Qha0Qh4XAO0duvR4z+mDjmg0kLjP8Xa9nk0EeM/4dKboZq05A==",
+"/jAK/jAK/jAK/jAK/jAK/jAK/jAK/jAK/jAK/jAK/jAK/jAK/jAK/jAK/jAK/jAK/jAK/jAK/jAK/jAK/jAK/jAK/jAK/jAK/jAKwjAK/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEAngEAeMZa9443LOY/CNg0exM72z/RdKCYU2vFP10DBfs7boCCODHwPpit6QWvQFg/f9JJTIEZeD+vpt3lqgaIP0Hlw6j6b5c/CoEUWVPv0z/o+u/uGQffP3gt4Z7mseI/Ips0wC9i5IJgAH4BAPA+D0Gfh3mB6T+D4A0mPwnmPy9A99EP/uA/Qjo00Ihk1D/ak0CelXu9PwFKoP3a7aw/nKDJj81ydj9DJQX9yGlo7oAABYDwPmKQqHAu1eY/FDQAa4Ir5D/WZ8zE4avfP4DuuRjlDNM/qHnVN4wysT8vOBd1FMikP6jvr0hQynQ/koYt9z/AX+6AAAWA8GkNmsWsXehyP+5CNuX96oY/MhZI7ZckmT+iPiB3uhSuPykLVkhOcdQ/6DvRE14D3z/H1Cal6eHiP1L7YBdYBOU/0m7dlKVx4j9ykJs9Ex3WPyNkL2LjNsI//BHgMen+nD+Kh2o6HYw+PwAAfooB/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/g==",
+"AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQAJAQBG/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocI/ocIFocI/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEABQEYXue7U2SjZ+5kLRJkLX4BADhtH4PVw+VMP0pbAydpkaj+cACCcAA+AQAYE3IQ3r/mof54AMJ4AP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BABTEdTl7qb/+xJb+xJb+xJb+xJbmxJb+AQD+AQD+AQD+AQD+AQDeAQAYe6ncM0qwrqKwDRQbI2z+Bmz+XIz+XIxGXIz0PgHkIEAx0MLFPyAoeNRpjcY/7vutN1JXwj+93amdngbDPw1yWwrV0cU/D04WilMVxj/LCztPaxTDPwGuxpjPUsI/3CclRtqaxz+JbG6fCpvTP4L7DWCr29I/BnT/0Btlyj9UsVS8TDzNP3GdhunkW9U/jiVL2qNG1D+5YS6SBGLQP9WmUV9vAMk/OTy2QlUp0j/MHoITsrfVP15movIbIdQ/K5eXlYY/1D8a5fkQxhbZPwzAAdrsUNc/t3kTWu0O1z/mIgSQ7DfVP83ttstCDr4/QqWvghqVwz9G3guVw4zDP0PwuQ7Q8sM/16E36tFQwD9NngWrr4TAP8FX8iF3J78/Oh/iOGn7tj9Y7V0NRE6nP2m0Vd8W09A/gQENDjFzyz+1jN15G5vKP7jS6mQIDsM/sA==",
+"8MBtWBevPwAAAAAAAAD+fwP+fwNifwMY6Tt440RrzqKgAv4BAP4BAP4BAP4BAD4BAPQOAUb1wUWmrw4/Q7oQf2+EBj/APqsEzMf4Pt5QnFPtTAU/IYbMiAf3GD+wTqLqUjggP8A/ieO9tB0/eqilL8RtAT9T/D0hcSbpPig3FtEm5v0+a3jNHK5F8j4Ph/BcuK4GP/bfLuXpQgo/67EEhpCnBj/Vn60WwGX2PisYUcjWqvI+jlCMXsQg6j7Ebme3yeAPP3w3DJanOuI+2Ue85nSb8z4ZstYDNlPFP+DWpPKwAMQ/Z8FmmeH6wT6MInZe5kiuPv3W/tTdueI+lq6WfTAx2z7Ge4mj2BKcPmPbHTYLVZA+ywL6ri9PgT7dRe04TFl1PgAAAAAAAAAAXh91aifv0T3H1K0+V6hcPQAAAAAAAABCHwLwaean5Z7+tMk8ubzJ5dYQ4T4AjLl5BCPcPqoDvywNStA+u8phMzNIYj6gYsxO5EfiPrYPim3ul90+9xcT0sPUkj6V5+u0Wf+JPrcqrW61dXI+km/MvgKBmj6aI5I/FFijPhxAZTiToag+AAAJexjOBdUTQ0CFwhycwNMvzCHPFCA+wg3Se+wQyT3K1BEjjnfmPaDBLXw1kgU+kjq4iLNDOD427EBdyOSFPgAJb/CLAOIe5/tlXmo+qJSNlKU6aD7860rGfK0zPrpSTKwnWR4+5/4D0thVHj5A9N9Y/8hBPmRpwtdrAXo+I8CgM2XpvD5nhZ6StZKnPgqP1YS79q0+UFWIhqTAoT4N6AENW/l6PoQfUsxba4Y+7strWKxzoD4LUzZei0S3Psps6fressQ+7+B2o6kRyD4AAAANkjYBABg6A5GpXXbI/kSZ/kSZwkSZWGA+GrmFvzM+KU5uH1u6wz09V4MZ8JpWNXg+AQAYMhK9nJKzRGIgABEBmAEo1lCSImw+k/giSsSmZj5K4RfB66eOPtArZvwc7Dk+Vqmnkm4vX2JIABh8/XmZZdthYiAAEQEYFA9t+whrY2IoABgi5nXmyiK3opgBWA+tWnUVahA9EvdVkTjLtT29IDytvDyookAAfgEAOHuv72VJRJA9y/Dgco0KIGK4AD4BADj6vFmKnwfUPfKta2uhqF4VOBhkelzuElsyFRD+AQBY0buEiiNbXT7Tm6C9sxcTPjrHgtgCBWr+AAE1AP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAD4BANiCNa0khTXDP+G0aM2g+u4+FhXihXTk5T7DN08KfzC9PtFxcLhr/JQ+0+fdjY1FfT5Bku34EUMk7jADZTDwT+6pv7SzFXQ9g+Wf7MNKYj63urdbs16DPuLpm1OARIo+4ij8/w==",
+"iMndPtOh3n8ycPs+ffYwntj+CD/aGbsjhMfRP7cXBxoP+dY/YvHqN0pEwj9+GAO4khs1a2gkyz8l4M5G9qHMP/ZyMIOXAMY/YjsjezmV1D9noSQbfjXaP9kUvs4g87/+aAr+aAr+aAriaArwPjbr31BILNQ/Q29g/9GAyD/EMSFLKlP2PkOWc0rBsfI+erHNxkW91j47HeP+GJKGPon4z/qL7nc+vdJRgKYDUe4YAkUYEQHwT13qxU5HY9U9SsT3ZwzYgD6W2eSIiKqYPqPCaHmhJr0+9M4PIkUr4T7AeYPofNDkPgrghyfIGcU/Fnk58xef0z/mS22XSkHZP+IjFyI2fbw/EVj+AQD+AQBeAQDwedKSUPofZc4/IQv4L3Vq1T9EaA2S4UDRP9/RjF1cl8o/Zzx6MKVRwD9wDIINOVLBP9OSwq/OA8w/b2vd3gTJ0T/AC3BKeWPVP55J9mTX59U/rfGJLmQU1j+uNxKxWcfVPxBLrkiIl9U/+zCpp7zd1T++5mpJKLfTPwAA/hIB/hIBXhIB/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA1gEAGH0IlM7x9Dv+yAkiyAn+AQD+AQD+AQD+AQD+AQD+AQD+AQCeAQBYoBH66EaMTD/+HSPZElQ7P1AU5Qi/rbpCSA1Y3cw/lZCQmz8sxOXt8caIP6x0thVkaHlCKADeAQA4Wg+EbVnDWD9Vr5CPgDqL/lgAFVj+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQDwPiLvOIuwdbg/ayGbQuleuT/5JMEM8+W3P7Irv4a4s7Q/+ScJ/S1etT/INXLr4Wu2Pzg1Mdu+FLc/KYZ0BMFBuP6ICP6ICP6ICP6ICP6ICP6ICP6ICP6ICP6ICP6ICP6ICP6ICP6ICP6ICP6ICP6ICP6ICP6ICP6ICP6ICP6ICP6ICP6ICP6ICP6ICMKICPQIAxedUej7jXc/g1NZJXJchT/bjJkONg6HPwCAp++/pHg/lidQrd52dD8jDZBslxiDPwsDEh8uPZI/aG5LypbwnT99Ybz+l/KdP/8gv61+RZQ/xv8MuFJckT99aedAeo2bP+olNcTUMqg/6XcEU/9VqT97BYoxrsqkP022IffGU5M/lVtB2L4zcT8ZPGuSxfaCP2F9vTX4jmc/LCtQIWNfWj+SQc+euTRZP2sscg==",
+"zztJZz/jFnikif1qP5yXezzxw2I/ioZZvnqojD8TY0l1q0l3P9l04MuJ15o/1bCjN5tnoD+NUmmXHD+vP381ENApBEM/nRnfsYWFPj8JLwfMHxNFP6k4VaTO7Co/143yIaZsKj9mzZzaGCwjPwZqzmfsZmo/DhVQ0G0Ijz+cWn39U9owP77HQnbikFM/KVrrDQqmHj+IRjIHRU5QP3p9dgf1Lio/iBHgfnpjpz8IfydJ2PWUP2dYy0mzcGM/PsgQCmW/gT8HPTqGTGgSP5fJ3zDvBaY/g2uEQHadpD/o9PNUYA6VPy+GTxO8wJI/r9NPl+lgYj8aIu8cQAaEP0qFxBinaYA/emmod7IkXD+yK4aV7ccUP06eBKjxvC4/4d3r4ySzVj+8yJYv0SFOP1AMzvZqeWA/e8Y0/lu0QT/0swE9KQVNP/0wAhfWr2U/NrNcnPzCcD/YvrPqWmR1PzSPWfxQvoc/axdgu4qYhT/hvKMsUlyYP4BeWyTaY5s/idY8D+2Dqj/TNRL8Vn+oPxh5pzpK3K0/QVXX35ulNj/5kHhiX203P0dhMV1gMlA/5fHsOkQ7Zz/Hsn4u4kB4P3iuYGYWoo8/JZ9hrYjqoD/1zP6hGpGiPyx5L+IZdbA/sxM9q2zLdD+1PnxxX/GQP+Y8xVaeIEU/erOsx3TEYD8ttqF6IKuhP4pruYcK8rA/TDqV28S6LT+a2X1FaQiMP9LVgTuolzI/KQUltkXNID/M6g+sgsIsP6RMsD42QQU/uuv/2zmOLD+/IvwB9r4eP/Hnj6iAiwQ/AAAAAAAAAAAA/rkR/rkRWrkRdHcSjGhcx7o/SVmMMW1bvD/Cn6rOG1O+P8oyhk7PN0Y4E/4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAA==",
+"/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEAOgEAAAD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQDeAQB8KmXKf3ZNxD89kwc/6LDSPwesZrRxxtc/XN4PGhm/1T9+WArwPs2PnEz71gU/VKeDYUF0Jj/L1DINdxs3P1guNVfsKkU/C+aXPTwHiT8SOy6KZ96hP/bat73PBLE/SqT9wV/PvIJgAH4BAPA+o+EyI3Bksz8TrOexbBCkP60t0k02nZI/hCzw/8KzgD+GdJKww3NiPzlIHr9UbFI/tkX8+BOjGz+X8M5yhBEQ7oAABYDwPtAG4KY9srY/ZQdDWouepj+yLRG9IfaTP60l9ew3M4A/m83L9CB+VD9LNwQQhlJKP2+fBJH8/hk/OW8efoYXBO6AAAWA8GngwRJxuBoiP8TKwb6lhzY/aQTgrzLmST/vJjiK50FeP0QmUX5MEo0/jY0qa3pWoj/gaqUuLNywPwSp1zqXeLs/D5rloBTpxT/tpOh1y5XPP+rVjNvXINE/WwHMGDV/yj8kCBN7+6OWPwAAfooB/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEAFQEAAWqKCASamQEBBLk/ASREeAwAAABjbG9zZXN0UG9pbnRRHTkBIQEECAIAAAUECAMAAAUECAQAAAUECAUAAAUE8NAGAAAAHwAAAAcAAAAgAAAACAAAACEAAAAJAAAAIgAAAAoAAAAjAAAACwAAACQAAAAMAAAAJQAAAA0AAAAmAAAADgAAACcAAAAPAAAAKAAAABAAAAApAAAAEQAAACoAAAASAAAALAAAABMAAAArAAAAFAAAAC0AAAAVAAAALgAAABYAAAAvAAAAFwAAADAAAAAYAAAAMQAAABkAAAAyAAAAGgAAADMAAAAbAAAANAAAABwAAAA1AAAAHQAAADYAAAAeAAAANwAAAB8AAAAGAAAAIA3MAcQBzAHEAcwAIw3MACQNzAAlDcwAJg3MAcQEDgAJxAgPAAAFxAHMAcQEEQAJvAQTAAnMBBIACcQEFAAJxAQVAAnEDA==",
+"FgAAAAHEABcNxAgYAAAFxBwZAAAAMwAAAAHMADQNzCg1AAAAHAAAADYAAAXMADcNzAg4AAAFBPBeOQAAAEUAAAA6AAAARgAAADsAAABHAAAAPAAAAEgAAAA9AAAASQAAAD4AAABKAAAAPwAAAEsAAABAAAAATAAAAEEAAABNAAAAQgAAAE8AAABDAAAAUAAAAEQAAABOAAAFXAFkAVwBZAFcAWQBXAFkAEkNZABKDWQASw1kAEwNZAFcAEENTAREAAlkLEIAAABQAAAAQwAAAA=="};
 	setAttr ".imo" -type "string" "{}";
 createNode polyMergeVert -n "polyMergeVert1";
 	rename -uid "7DAA63C8-4DC6-A28D-D6D5-46B01B4FCB7B";
@@ -34950,41 +35420,36 @@ createNode polyMergeVert -n "polyMergeVert1";
 	setAttr ".ix" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1;
 	setAttr ".d" 0.001;
 	setAttr ".am" yes;
+createNode multiplyDivide -n "R_Upper_Leg_Twist_MD1";
+	rename -uid "A160AC41-4EDC-DA1D-B1E5-D880F7029CCE";
+	setAttr ".i2" -type "float3" -0.5 1 1 ;
+createNode unitConversion -n "unitConversion28";
+	rename -uid "F02A0EF9-40AC-A1A8-49EC-FCA7A5E5890B";
+	setAttr ".cf" 57.295779513082323;
+createNode unitConversion -n "unitConversion29";
+	rename -uid "0FC65C1C-447C-374C-4E73-AB82E7A14C0E";
+	setAttr ".cf" 0.017453292519943295;
 createNode nodeGraphEditorInfo -n "MayaNodeEditorSavedTabsInfo";
-	rename -uid "DE92940A-4961-E373-7172-C9ADC278A365";
-	setAttr -s 2 ".tgi";
+	rename -uid "25CDE0DF-4ACA-E739-C5F3-588A36C1EC97";
 	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
-	setAttr ".tgi[0].vl" -type "double2" -358.91834411765848 -1154.4362207618622 ;
-	setAttr ".tgi[0].vh" -type "double2" 821.48308132802811 -362.21230647618427 ;
-	setAttr -s 4 ".tgi[0].ni";
-	setAttr ".tgi[0].ni[0].x" -280;
-	setAttr ".tgi[0].ni[0].y" 7.1428570747375488;
+	setAttr ".tgi[0].vl" -type "double2" -120.95563987191385 -379.71247191811807 ;
+	setAttr ".tgi[0].vh" -type "double2" 964.39710653558484 348.71972293034804 ;
+	setAttr -s 5 ".tgi[0].ni";
+	setAttr ".tgi[0].ni[0].x" 425.71429443359375;
+	setAttr ".tgi[0].ni[0].y" 581.4285888671875;
 	setAttr ".tgi[0].ni[0].nvs" 18306;
-	setAttr ".tgi[0].ni[1].x" 291.57977294921875;
-	setAttr ".tgi[0].ni[1].y" -330.22073364257812;
+	setAttr ".tgi[0].ni[1].x" 118.57142639160156;
+	setAttr ".tgi[0].ni[1].y" 550;
 	setAttr ".tgi[0].ni[1].nvs" 18306;
-	setAttr ".tgi[0].ni[2].x" -587.14288330078125;
-	setAttr ".tgi[0].ni[2].y" -20;
-	setAttr ".tgi[0].ni[2].nvs" 18306;
-	setAttr ".tgi[0].ni[3].x" 320.927001953125;
-	setAttr ".tgi[0].ni[3].y" 378.86822509765625;
-	setAttr ".tgi[0].ni[3].nvs" 18306;
-	setAttr ".tgi[1].tn" -type "string" "Untitled_2";
-	setAttr ".tgi[1].vl" -type "double2" -654.4569611254575 -793.26681816593828 ;
-	setAttr ".tgi[1].vh" -type "double2" 1237.895397140356 476.78145537544043 ;
-	setAttr -s 4 ".tgi[1].ni";
-	setAttr ".tgi[1].ni[0].x" 315.31390380859375;
-	setAttr ".tgi[1].ni[0].y" 490.75930786132812;
-	setAttr ".tgi[1].ni[0].nvs" 18306;
-	setAttr ".tgi[1].ni[1].x" -587.14288330078125;
-	setAttr ".tgi[1].ni[1].y" 245.71427917480469;
-	setAttr ".tgi[1].ni[1].nvs" 18306;
-	setAttr ".tgi[1].ni[2].x" -280;
-	setAttr ".tgi[1].ni[2].y" 294.28570556640625;
-	setAttr ".tgi[1].ni[2].nvs" 18306;
-	setAttr ".tgi[1].ni[3].x" 312.53802490234375;
-	setAttr ".tgi[1].ni[3].y" -200.374755859375;
-	setAttr ".tgi[1].ni[3].nvs" 18306;
+	setAttr ".tgi[0].ni[2].x" 735.71429443359375;
+	setAttr ".tgi[0].ni[2].y" -548.5714111328125;
+	setAttr ".tgi[0].ni[2].nvs" 18304;
+	setAttr ".tgi[0].ni[3].x" 735.71429443359375;
+	setAttr ".tgi[0].ni[3].y" 297.14285278320312;
+	setAttr ".tgi[0].ni[3].nvs" 18304;
+	setAttr ".tgi[0].ni[4].x" -191.42857360839844;
+	setAttr ".tgi[0].ni[4].y" 322.85714721679688;
+	setAttr ".tgi[0].ni[4].nvs" 18306;
 select -ne :time1;
 	setAttr ".o" 0;
 select -ne :hardwareRenderingGlobals;
@@ -35002,7 +35467,7 @@ select -ne :defaultShaderList1;
 select -ne :postProcessList1;
 	setAttr -s 2 ".p";
 select -ne :defaultRenderUtilityList1;
-	setAttr -s 62 ".u";
+	setAttr -s 63 ".u";
 select -ne :defaultRenderingList1;
 	setAttr -s 2 ".r";
 select -ne :standardSurface1;
@@ -35037,7 +35502,7 @@ select -ne :hardwareRenderGlobals;
 	setAttr ".btrs" 512;
 select -ne :defaultHideFaceDataSet;
 select -ne :ikSystem;
-	setAttr -s 2 ".sol";
+	setAttr -s 4 ".sol";
 connectAttr "Geo_Layer.di" "Geo.do";
 connectAttr "Controls_Layer.di" "Controls.do";
 connectAttr "TRANSFORM_Ctrl.MasterScale" "TRANSFORM_Ctrl.sx" -l on;
@@ -45328,6 +45793,8 @@ connectAttr "R_Upper_Leg_Twist_01_Jnt_parentConstraint1.cry" "R_Upper_Leg_Twist_
 		;
 connectAttr "R_Upper_Leg_Twist_01_Jnt_parentConstraint1.crz" "R_Upper_Leg_Twist_01_Jnt.rz"
 		;
+connectAttr "R_Upper_Leg_Twist_01_Jnt.s" "R_Upper_Leg_Twist_Corrective_Jnt.is";
+connectAttr "unitConversion25.o" "R_Upper_Leg_Twist_Corrective_Jnt.rx";
 connectAttr "R_Upper_Leg_Twist_01_Jnt.ro" "R_Upper_Leg_Twist_01_Jnt_parentConstraint1.cro"
 		;
 connectAttr "R_Upper_Leg_Twist_01_Jnt.pim" "R_Upper_Leg_Twist_01_Jnt_parentConstraint1.cpim"
@@ -45354,8 +45821,6 @@ connectAttr "R_Upper_Leg_Twist_Aim_Loc.pm" "R_Upper_Leg_Twist_01_Jnt_parentConst
 		;
 connectAttr "R_Upper_Leg_Twist_01_Jnt_parentConstraint1.w0" "R_Upper_Leg_Twist_01_Jnt_parentConstraint1.tg[0].tw"
 		;
-connectAttr "R_Upper_Leg_Twist_01_Jnt.s" "R_Upper_Leg_Twist_Corrective_Jnt.is";
-connectAttr "unitConversion25.o" "R_Upper_Leg_Twist_Corrective_Jnt.rx";
 connectAttr "R_Leg_01_RK_Jnt.ro" "R_Leg_01_RK_Jnt_parentConstraint1.cro";
 connectAttr "R_Leg_01_RK_Jnt.pim" "R_Leg_01_RK_Jnt_parentConstraint1.cpim";
 connectAttr "R_Leg_01_RK_Jnt.rp" "R_Leg_01_RK_Jnt_parentConstraint1.crp";
@@ -47385,6 +47850,39 @@ connectAttr "R_Upper_Leg_Twist_IK_01_Jnt.is" "R_Upper_Leg_Twist_Up_Loc_parentCon
 		;
 connectAttr "R_Upper_Leg_Twist_Up_Loc_parentConstraint1.w0" "R_Upper_Leg_Twist_Up_Loc_parentConstraint1.tg[0].tw"
 		;
+connectAttr "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.ctx" "R_Upper_Leg_Twist_Mid_Loc.tx"
+		;
+connectAttr "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.cty" "R_Upper_Leg_Twist_Mid_Loc.ty"
+		;
+connectAttr "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.ctz" "R_Upper_Leg_Twist_Mid_Loc.tz"
+		;
+connectAttr "unitConversion29.o" "R_Upper_Leg_Twist_Mid_Loc.rx";
+connectAttr "R_Upper_Leg_Twist_Mid_Loc.pim" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.cpim"
+		;
+connectAttr "R_Upper_Leg_Twist_Mid_Loc.rp" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.crp"
+		;
+connectAttr "R_Upper_Leg_Twist_Mid_Loc.rpt" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.crt"
+		;
+connectAttr "R_Upper_Leg_Twist_Aim_Loc.t" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.tg[0].tt"
+		;
+connectAttr "R_Upper_Leg_Twist_Aim_Loc.rp" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.tg[0].trp"
+		;
+connectAttr "R_Upper_Leg_Twist_Aim_Loc.rpt" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.tg[0].trt"
+		;
+connectAttr "R_Upper_Leg_Twist_Aim_Loc.pm" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.tg[0].tpm"
+		;
+connectAttr "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.w0" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.tg[0].tw"
+		;
+connectAttr "R_Upper_Leg_Twist_Target_Loc.t" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.tg[1].tt"
+		;
+connectAttr "R_Upper_Leg_Twist_Target_Loc.rp" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.tg[1].trp"
+		;
+connectAttr "R_Upper_Leg_Twist_Target_Loc.rpt" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.tg[1].trt"
+		;
+connectAttr "R_Upper_Leg_Twist_Target_Loc.pm" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.tg[1].tpm"
+		;
+connectAttr "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.w1" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.tg[1].tw"
+		;
 connectAttr "R_Upper_Leg_Twist_Aim_Loc_Grp.ro" "R_Upper_Leg_Twist_Aim_Loc_Grp_parentConstraint1.cro"
 		;
 connectAttr "R_Upper_Leg_Twist_Aim_Loc_Grp.pim" "R_Upper_Leg_Twist_Aim_Loc_Grp_parentConstraint1.cpim"
@@ -47423,62 +47921,59 @@ connectAttr "R_Leg_01_RK_Jnt.pm" "R_Upper_Leg_Twist_Aim_Loc_Grp_scaleConstraint1
 		;
 connectAttr "R_Upper_Leg_Twist_Aim_Loc_Grp_scaleConstraint1.w0" "R_Upper_Leg_Twist_Aim_Loc_Grp_scaleConstraint1.tg[0].tw"
 		;
-connectAttr "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.ctx" "R_Upper_Leg_Twist_Mid_Loc.tx"
+connectAttr "R_Upper_Leg_Twist_IK_Jnt_Grp_parentConstraint1.ctx" "R_Upper_Leg_Twist_IK_Jnt_Grp.tx"
 		;
-connectAttr "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.cty" "R_Upper_Leg_Twist_Mid_Loc.ty"
+connectAttr "R_Upper_Leg_Twist_IK_Jnt_Grp_parentConstraint1.cty" "R_Upper_Leg_Twist_IK_Jnt_Grp.ty"
 		;
-connectAttr "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.ctz" "R_Upper_Leg_Twist_Mid_Loc.tz"
+connectAttr "R_Upper_Leg_Twist_IK_Jnt_Grp_parentConstraint1.ctz" "R_Upper_Leg_Twist_IK_Jnt_Grp.tz"
 		;
-connectAttr "unitConversion23.o" "R_Upper_Leg_Twist_Mid_Loc.rx";
-connectAttr "R_Upper_Leg_Twist_Mid_Loc.pim" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.cpim"
+connectAttr "R_Upper_Leg_Twist_IK_Jnt_Grp_parentConstraint1.crx" "R_Upper_Leg_Twist_IK_Jnt_Grp.rx"
 		;
-connectAttr "R_Upper_Leg_Twist_Mid_Loc.rp" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.crp"
+connectAttr "R_Upper_Leg_Twist_IK_Jnt_Grp_parentConstraint1.cry" "R_Upper_Leg_Twist_IK_Jnt_Grp.ry"
 		;
-connectAttr "R_Upper_Leg_Twist_Mid_Loc.rpt" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.crt"
+connectAttr "R_Upper_Leg_Twist_IK_Jnt_Grp_parentConstraint1.crz" "R_Upper_Leg_Twist_IK_Jnt_Grp.rz"
 		;
-connectAttr "R_Upper_Leg_Twist_Aim_Loc.t" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.tg[0].tt"
+connectAttr "R_Upper_Leg_Twist_IK_Jnt_Grp_scaleConstraint1.csx" "R_Upper_Leg_Twist_IK_Jnt_Grp.sx"
 		;
-connectAttr "R_Upper_Leg_Twist_Aim_Loc.rp" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.tg[0].trp"
+connectAttr "R_Upper_Leg_Twist_IK_Jnt_Grp_scaleConstraint1.csy" "R_Upper_Leg_Twist_IK_Jnt_Grp.sy"
 		;
-connectAttr "R_Upper_Leg_Twist_Aim_Loc.rpt" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.tg[0].trt"
-		;
-connectAttr "R_Upper_Leg_Twist_Aim_Loc.pm" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.tg[0].tpm"
-		;
-connectAttr "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.w0" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.tg[0].tw"
-		;
-connectAttr "R_Upper_Leg_Twist_Target_Loc.t" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.tg[1].tt"
-		;
-connectAttr "R_Upper_Leg_Twist_Target_Loc.rp" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.tg[1].trp"
-		;
-connectAttr "R_Upper_Leg_Twist_Target_Loc.rpt" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.tg[1].trt"
-		;
-connectAttr "R_Upper_Leg_Twist_Target_Loc.pm" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.tg[1].tpm"
-		;
-connectAttr "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.w1" "R_Upper_Leg_Twist_Mid_Loc_pointConstraint1.tg[1].tw"
-		;
-connectAttr "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.ctx" "R_Upper_Leg_Twist_Ik_Jnt_Grp.tx"
-		;
-connectAttr "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.cty" "R_Upper_Leg_Twist_Ik_Jnt_Grp.ty"
-		;
-connectAttr "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.ctz" "R_Upper_Leg_Twist_Ik_Jnt_Grp.tz"
-		;
-connectAttr "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.crx" "R_Upper_Leg_Twist_Ik_Jnt_Grp.rx"
-		;
-connectAttr "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.cry" "R_Upper_Leg_Twist_Ik_Jnt_Grp.ry"
-		;
-connectAttr "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.crz" "R_Upper_Leg_Twist_Ik_Jnt_Grp.rz"
-		;
-connectAttr "R_Upper_Leg_Twist_Ik_Jnt_Grp_scaleConstraint1.csx" "R_Upper_Leg_Twist_Ik_Jnt_Grp.sx"
-		;
-connectAttr "R_Upper_Leg_Twist_Ik_Jnt_Grp_scaleConstraint1.csy" "R_Upper_Leg_Twist_Ik_Jnt_Grp.sy"
-		;
-connectAttr "R_Upper_Leg_Twist_Ik_Jnt_Grp_scaleConstraint1.csz" "R_Upper_Leg_Twist_Ik_Jnt_Grp.sz"
+connectAttr "R_Upper_Leg_Twist_IK_Jnt_Grp_scaleConstraint1.csz" "R_Upper_Leg_Twist_IK_Jnt_Grp.sz"
 		;
 connectAttr "R_Upper_Leg_Twist_IK_01_Jnt.s" "R_Upper_Leg_Twist_IK_02_Jnt.is";
 connectAttr "R_Upper_Leg_Twist_IK_02_Jnt.tx" "effector12.tx";
 connectAttr "R_Upper_Leg_Twist_IK_02_Jnt.ty" "effector12.ty";
 connectAttr "R_Upper_Leg_Twist_IK_02_Jnt.tz" "effector12.tz";
 connectAttr "R_Upper_Leg_Twist_IK_02_Jnt.opm" "effector12.opm";
+connectAttr "R_Upper_Leg_Twist_IK_Jnt_Grp.ro" "R_Upper_Leg_Twist_IK_Jnt_Grp_parentConstraint1.cro"
+		;
+connectAttr "R_Upper_Leg_Twist_IK_Jnt_Grp.pim" "R_Upper_Leg_Twist_IK_Jnt_Grp_parentConstraint1.cpim"
+		;
+connectAttr "R_Upper_Leg_Twist_IK_Jnt_Grp.rp" "R_Upper_Leg_Twist_IK_Jnt_Grp_parentConstraint1.crp"
+		;
+connectAttr "R_Upper_Leg_Twist_IK_Jnt_Grp.rpt" "R_Upper_Leg_Twist_IK_Jnt_Grp_parentConstraint1.crt"
+		;
+connectAttr "R_Leg_Clav_Jnt.t" "R_Upper_Leg_Twist_IK_Jnt_Grp_parentConstraint1.tg[0].tt"
+		;
+connectAttr "R_Leg_Clav_Jnt.rp" "R_Upper_Leg_Twist_IK_Jnt_Grp_parentConstraint1.tg[0].trp"
+		;
+connectAttr "R_Leg_Clav_Jnt.rpt" "R_Upper_Leg_Twist_IK_Jnt_Grp_parentConstraint1.tg[0].trt"
+		;
+connectAttr "R_Leg_Clav_Jnt.r" "R_Upper_Leg_Twist_IK_Jnt_Grp_parentConstraint1.tg[0].tr"
+		;
+connectAttr "R_Leg_Clav_Jnt.ro" "R_Upper_Leg_Twist_IK_Jnt_Grp_parentConstraint1.tg[0].tro"
+		;
+connectAttr "R_Leg_Clav_Jnt.s" "R_Upper_Leg_Twist_IK_Jnt_Grp_parentConstraint1.tg[0].ts"
+		;
+connectAttr "R_Leg_Clav_Jnt.pm" "R_Upper_Leg_Twist_IK_Jnt_Grp_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "R_Leg_Clav_Jnt.jo" "R_Upper_Leg_Twist_IK_Jnt_Grp_parentConstraint1.tg[0].tjo"
+		;
+connectAttr "R_Leg_Clav_Jnt.ssc" "R_Upper_Leg_Twist_IK_Jnt_Grp_parentConstraint1.tg[0].tsc"
+		;
+connectAttr "R_Leg_Clav_Jnt.is" "R_Upper_Leg_Twist_IK_Jnt_Grp_parentConstraint1.tg[0].tis"
+		;
+connectAttr "R_Upper_Leg_Twist_IK_Jnt_Grp_parentConstraint1.w0" "R_Upper_Leg_Twist_IK_Jnt_Grp_parentConstraint1.tg[0].tw"
+		;
 connectAttr "R_Upper_Leg_Twist_IK_01_Jnt.msg" "R_Upper_Leg_Twist_IK_Handle.hsj";
 connectAttr "effector12.hp" "R_Upper_Leg_Twist_IK_Handle.hee";
 connectAttr "ikRPsolver.msg" "R_Upper_Leg_Twist_IK_Handle.hsv";
@@ -47504,59 +47999,13 @@ connectAttr "R_Leg_02_RK_Jnt.pm" "R_Upper_Leg_Twist_IK_Handle_pointConstraint1.t
 		;
 connectAttr "R_Upper_Leg_Twist_IK_Handle_pointConstraint1.w0" "R_Upper_Leg_Twist_IK_Handle_pointConstraint1.tg[0].tw"
 		;
-connectAttr "R_Upper_Leg_Twist_Ik_Jnt_Grp.ro" "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.cro"
+connectAttr "R_Upper_Leg_Twist_IK_Jnt_Grp.pim" "R_Upper_Leg_Twist_IK_Jnt_Grp_scaleConstraint1.cpim"
 		;
-connectAttr "R_Upper_Leg_Twist_Ik_Jnt_Grp.pim" "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.cpim"
+connectAttr "R_Leg_Clav_Jnt.s" "R_Upper_Leg_Twist_IK_Jnt_Grp_scaleConstraint1.tg[0].ts"
 		;
-connectAttr "R_Upper_Leg_Twist_Ik_Jnt_Grp.rp" "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.crp"
+connectAttr "R_Leg_Clav_Jnt.pm" "R_Upper_Leg_Twist_IK_Jnt_Grp_scaleConstraint1.tg[0].tpm"
 		;
-connectAttr "R_Upper_Leg_Twist_Ik_Jnt_Grp.rpt" "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.crt"
-		;
-connectAttr "R_Leg_Clav_Jnt.t" "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.tg[0].tt"
-		;
-connectAttr "R_Leg_Clav_Jnt.rp" "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.tg[0].trp"
-		;
-connectAttr "R_Leg_Clav_Jnt.rpt" "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.tg[0].trt"
-		;
-connectAttr "R_Leg_Clav_Jnt.r" "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.tg[0].tr"
-		;
-connectAttr "R_Leg_Clav_Jnt.ro" "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.tg[0].tro"
-		;
-connectAttr "R_Leg_Clav_Jnt.s" "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.tg[0].ts"
-		;
-connectAttr "R_Leg_Clav_Jnt.pm" "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "R_Leg_Clav_Jnt.jo" "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.tg[0].tjo"
-		;
-connectAttr "R_Leg_Clav_Jnt.ssc" "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.tg[0].tsc"
-		;
-connectAttr "R_Leg_Clav_Jnt.is" "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.tg[0].tis"
-		;
-connectAttr "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.w0" "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.tg[0].tw"
-		;
-connectAttr "R_Upper_Leg_Twist_Aim_Loc_Grp.t" "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.tg[1].tt"
-		;
-connectAttr "R_Upper_Leg_Twist_Aim_Loc_Grp.rp" "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.tg[1].trp"
-		;
-connectAttr "R_Upper_Leg_Twist_Aim_Loc_Grp.rpt" "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.tg[1].trt"
-		;
-connectAttr "R_Upper_Leg_Twist_Aim_Loc_Grp.r" "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.tg[1].tr"
-		;
-connectAttr "R_Upper_Leg_Twist_Aim_Loc_Grp.ro" "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.tg[1].tro"
-		;
-connectAttr "R_Upper_Leg_Twist_Aim_Loc_Grp.s" "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.tg[1].ts"
-		;
-connectAttr "R_Upper_Leg_Twist_Aim_Loc_Grp.pm" "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.tg[1].tpm"
-		;
-connectAttr "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.w1" "R_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.tg[1].tw"
-		;
-connectAttr "R_Upper_Leg_Twist_Ik_Jnt_Grp.pim" "R_Upper_Leg_Twist_Ik_Jnt_Grp_scaleConstraint1.cpim"
-		;
-connectAttr "R_Leg_Clav_Jnt.s" "R_Upper_Leg_Twist_Ik_Jnt_Grp_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "R_Leg_Clav_Jnt.pm" "R_Upper_Leg_Twist_Ik_Jnt_Grp_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "R_Upper_Leg_Twist_Ik_Jnt_Grp_scaleConstraint1.w0" "R_Upper_Leg_Twist_Ik_Jnt_Grp_scaleConstraint1.tg[0].tw"
+connectAttr "R_Upper_Leg_Twist_IK_Jnt_Grp_scaleConstraint1.w0" "R_Upper_Leg_Twist_IK_Jnt_Grp_scaleConstraint1.tg[0].tw"
 		;
 connectAttr "L_Upper_Leg_Twist_Ik_Jnt_Grp_parentConstraint1.ctx" "L_Upper_Leg_Twist_Ik_Jnt_Grp.tx"
 		;
@@ -48268,7 +48717,6 @@ connectAttr "L_Upper_Leg_Twist_Aim_Loc.rx" "unitConversion20.i";
 connectAttr "L_Upper_Leg_Twist_MD.ox" "unitConversion21.i";
 connectAttr "unitConversion22.o" "R_Upper_Leg_Twist_MD.i1x";
 connectAttr "R_Upper_Leg_Twist_Aim_Loc.rx" "unitConversion22.i";
-connectAttr "R_Upper_Leg_Twist_MD.ox" "unitConversion23.i";
 connectAttr "unitConversion24.o" "R_Upper_Leg_TwistCorrective_MD.i1x";
 connectAttr "R_Upper_Leg_Twist_Aim_Loc.rx" "unitConversion24.i";
 connectAttr "R_Upper_Leg_TwistCorrective_MD.ox" "unitConversion25.i";
@@ -48778,17 +49226,18 @@ connectAttr "R_Upper_Leg_Twist_Corrective_Jnt.bps" "bindPose1.wm[83]";
 connectAttr "skinCluster1.msg" "ngSkinToolsData_skinCluster1.sc";
 connectAttr "skinCluster1.og[0]" "polyMergeVert1.ip";
 connectAttr "Scientist_Body_Geo_ProxyShape.wm" "polyMergeVert1.mp";
-connectAttr "L_Foot_IKFK_Rev.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[0].dn";
-connectAttr "L_Foot_03_RK_Jnt_parentConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"
+connectAttr "unitConversion28.o" "R_Upper_Leg_Twist_MD1.i1x";
+connectAttr "R_Upper_Leg_Twist_Aim_Loc.rx" "unitConversion28.i";
+connectAttr "R_Upper_Leg_Twist_MD1.ox" "unitConversion29.i";
+connectAttr "R_Upper_Leg_Twist_Mid_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[0].dn"
 		;
-connectAttr "TRANSFORM_Ctrl.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[2].dn";
-connectAttr "L_Foot_03_RK_Jnt_scaleConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[3].dn"
+connectAttr "R_Upper_Leg_Twist_MD1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"
 		;
-connectAttr "L_Foot_02_RK_Jnt_scaleConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[1].ni[0].dn"
+connectAttr "R_Upper_Leg_Twist_01_Jnt_parentConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[2].dn"
 		;
-connectAttr "TRANSFORM_Ctrl.msg" "MayaNodeEditorSavedTabsInfo.tgi[1].ni[1].dn";
-connectAttr "L_Foot_IKFK_Rev.msg" "MayaNodeEditorSavedTabsInfo.tgi[1].ni[2].dn";
-connectAttr "L_Foot_02_RK_Jnt_parentConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[1].ni[3].dn"
+connectAttr "R_Upper_Leg_Twist_02_Jnt_parentConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[3].dn"
+		;
+connectAttr "R_Upper_Leg_Twist_Aim_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[4].dn"
 		;
 connectAttr "L_Arm_Upper_Length_PMA.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "L_Arm_Lower_Length_PMA.msg" ":defaultRenderUtilityList1.u" -na;
@@ -48871,6 +49320,7 @@ connectAttr "R_Upper_Leg_Twist_MD.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "R_Upper_Leg_TwistCorrective_MD.msg" ":defaultRenderUtilityList1.u" 
 		-na;
 connectAttr "L_Upper_Leg_Twist_MD1.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "R_Upper_Leg_Twist_MD1.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "defaultRenderLayer.msg" ":defaultRenderingList1.r" -na;
 connectAttr "Scientist_Body_Geo_ProxyShape.iog.og[0]" ":initialShadingGroup.dsm"
 		 -na;
